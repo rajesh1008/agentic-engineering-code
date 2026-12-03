@@ -1,0 +1,16 @@
+== fitted on Mar 2027 - Feb 2029
+  reference tolerance: max |line - invoice| on reference matches = 1p (180 of 2344 at 1p)
+  reference field: invoice number ends by char 18 when matched by reference; ends at char >= 19 when it was in the reference but not used (111 lines)
+  date window, full   calendar: matched up to 7 business days, rejected from 6 -> CONTRADICTED
+  date window, fossil calendar: matched up to 7 business days, rejected from 8 -> consistent
+  matched lines whose payer name is no customer's: 8 from 5 payer accounts
+  lines matched as a same-payer same-day group: 648
+  year-end holds: 9 on days ['03-30', '06-28', '06-30', '12-29']
+== held out: Mar 2029 - Feb 2030
+  reference tolerance: max |line - invoice| on reference matches = 1p (87 of 1250 at 1p)
+  reference field: invoice number ends by char 18 when matched by reference; ends at char >= 19 when it was in the reference but not used (63 lines)
+  date window, full   calendar: matched up to 7 business days, rejected from 7 -> CONTRADICTED
+  date window, fossil calendar: matched up to 7 business days, rejected from 8 -> consistent
+  matched lines whose payer name is no customer's: 4 from 4 payer accounts
+  lines matched as a same-payer same-day group: 278
+  year-end holds: 1 on days ['06-29']

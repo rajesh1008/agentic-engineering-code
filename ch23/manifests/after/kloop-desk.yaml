@@ -1,0 +1,74 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kloop-desk
+  annotations:
+    kestrel.io/max-turn-seconds: "180"
+    kestrel.io/admission-limit: "16 sessions across the pool, enforced by kgate"
+spec:
+  replicas: 3
+  template:
+    metadata:
+      labels:
+        app: kloop-desk
+    spec:
+      terminationGracePeriodSeconds: 210
+      containers:
+        - name: kloop
+          image: registry.kestrel.internal/kloop:2029.12.1
+          env:
+            - name: VENDOR_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: vendor-credentials
+                  key: api-key
+            - name: LEDGER_API_TOKEN
+              valueFrom:
+                secretKeyRef:
+                  name: ledger-credentials
+                  key: token
+          readinessProbe:
+            httpGet:
+              path: /healthz/ready
+              port: 8080
+          livenessProbe:
+            httpGet:
+              path: /healthz/live
+              port: 8080
+          lifecycle:
+            preStop:
+              exec:
+                command: [kloop, drain, --checkpoint]
+          resources:
+            requests:
+              cpu: 500m
+              memory: 1Gi
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: kloop-desk
+  annotations:
+    kestrel.io/admission-limit: "16"
+spec:
+  scaleTargetRef:
+    name: kloop-desk
+  minReplicas: 3
+  maxReplicas: 4
+  metrics:
+    - type: External
+      external:
+        metric:
+          name: kloop_queue_depth
+        target:
+          averageValue: 10
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: kloop-desk-egress
+spec:
+  podSelector:
+    matchLabels:
+      app: kloop-desk
+  policyTypes: [Egress]

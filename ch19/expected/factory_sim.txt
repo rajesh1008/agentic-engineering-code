@@ -1,0 +1,10 @@
+arrivals drawn: 386 contracts in 12 weeks (32.2/week), the same list for every placement
+assumptions: 12 weeks, 30 contracts/week, 3 agent slots 24/7, mix {'new_files': 0.6, 'shared': 0.3, 'dependency': 0.1}
+  hidden-defect rate {'new_files': 0.04, 'shared': 0.2, 'dependency': 0.06} (+0.1 unsigned), attestation catch {'new_files': 0.5, 'shared': 0.8, 'dependency': 0.3}
+  review catch 0.6, review 20 min, sample 8 min at 10%, reviewer budget 150 min/working day, 06:00 sensor catch 0.9
+
+placement              merged/wk  lead p50 h  lead p90 h  escapes   /100  exposure h  human min/wk  waiting
+A attended                  25.9       159.6       310.0       13    4.2         261           850       75
+B dark (plan)               32.1         1.4         2.0       28    7.3         490           193        1
+C lights-on                 31.9         1.7        17.5        7    1.8         131           487        3
+D lights-on, no sign        32.2         1.7        15.6       32    8.3         559           318        0

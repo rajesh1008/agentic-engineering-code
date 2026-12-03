@@ -1,0 +1,14 @@
+held-out year: 994 statements, 1932 lines
+  window 7 -> 6 business days          32 lines differ  killed
+  window 7 -> 8 business days          15 lines differ  killed
+  calendar 2019 list -> full list       2 lines differ  killed
+  reference limit 18 -> none           22 lines differ  killed
+  reference limit 18 -> 20              6 lines differ  killed
+  reference tolerance 1p -> 0p         87 lines differ  killed
+  reference tolerance 1p -> 2p          0 lines differ  SURVIVED: the archive does not pin this rule
+  amount tolerance 1p -> 2p             0 lines differ  SURVIVED: the archive does not pin this rule
+  no payer-day group                  278 lines differ  killed
+  no habits table                       4 lines differ  killed
+  year-end hold 3 days -> 0             1 lines differ  killed
+  year-end hold 3 days -> 4             1 lines differ  killed
+10 of 12 mutants killed by the held-out year

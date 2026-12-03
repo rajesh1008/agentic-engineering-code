@@ -1,0 +1,16 @@
+.F.F..E.
+======================================================================
+ERROR: test_pause_label_stops_before_any_run (test_night.NightBounds.test_pause_label_stops_before_any_run)
+TypeError: night_v1() got an unexpected keyword argument 'paused'
+
+======================================================================
+FAIL: test_budget_check_assumes_the_worst_run_not_the_average (test_night.NightBounds.test_budget_check_assumes_the_worst_run_not_the_average)
+AssertionError: 15.6 not less than or equal to 15.0
+
+======================================================================
+FAIL: test_half_the_runs_failing_pauses_the_loop (test_night.NightBounds.test_half_the_runs_failing_pauses_the_loop)
+AssertionError: None is not true : more than half failed: the loop should label itself paused
+
+Ran 8 tests in 0.001s
+
+FAILED (failures=2, errors=1)

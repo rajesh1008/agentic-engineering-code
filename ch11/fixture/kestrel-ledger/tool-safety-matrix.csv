@@ -1,0 +1,6 @@
+tool,reads,writes,idempotent,scope,approval
+ledger_invoice_get,one invoice,none,yes,ledger:read,
+ledger_statement_lines_search,statement lines (max 50),none,yes,ledger:read,
+ledger_rematch_preview,one customer,none,yes,ledger:read,
+ledger_rematch_apply,preview,matches and adjustments,key,ledger:rematch,human in production
+ledger_customer_merge,two customers,customer records,no,ledger:admin,two operators

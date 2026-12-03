@@ -1,0 +1,57 @@
+[
+ {
+  "src": "matching.engine",
+  "dst": "posting.models",
+  "verdict": "SEAM"
+ },
+ {
+  "src": "matching.engine",
+  "dst": "posting.api",
+  "verdict": "ok"
+ },
+ {
+  "src": "matching.rules",
+  "dst": "posting.money",
+  "verdict": "ok"
+ },
+ {
+  "src": "matching.rules",
+  "dst": "matching.engine",
+  "verdict": "LAYER"
+ },
+ {
+  "src": "posting.api",
+  "dst": "posting.models",
+  "verdict": "ok"
+ },
+ {
+  "src": "importers.monzo",
+  "dst": "posting.api",
+  "verdict": "ok"
+ },
+ {
+  "src": "importers.starling",
+  "dst": "posting.api",
+  "verdict": "ok"
+ },
+ {
+  "src": "importers.starling",
+  "dst": "web.views",
+  "verdict": "ADAPTER"
+ },
+ {
+  "src": "importers.wise",
+  "dst": "posting.api",
+  "verdict": "ok"
+ },
+ {
+  "src": "web.views",
+  "dst": "posting.models",
+  "verdict": "SEAM"
+ },
+ {
+  "src": "web.views",
+  "dst": "matching.rules",
+  "verdict": "ok"
+ }
+]

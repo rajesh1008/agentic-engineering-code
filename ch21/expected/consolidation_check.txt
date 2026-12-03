@@ -1,0 +1,24 @@
+pr-2291 against main: KES-1462: consolidate outstanding-balance helpers
+ payables/ageing.py   | 8 ++------
+ payables/balances.py | 6 +++++-
+ payables/proposal.py | 9 ++-------
+ 3 files changed, 9 insertions(+), 14 deletions(-)
+suite at main    : Ran 8 tests in 0.000s OK
+suite at pr-2291 : Ran 8 tests in 0.000s OK
+
+deleted helpers and what replaced them at their call sites:
+  payables/proposal.py::_open_balance -> payables/balances.py::outstanding_amount  DIFFERS on 26 of 73 cases
+    every differing case has a payment with status 'exported'
+    smallest: invoice 10,000p, payments [(4000, 'exported')]: old 6,000p, new 10,000p
+  payables/ageing.py::remaining -> payables/balances.py::outstanding_amount  same on all 73 cases
+
+replaying the callers on a synthetic Monday 14 May 2029 06:00 (38 payables customers):
+  C1083:  4 invoices already with the bank are proposed again, GBP   8,426.47 to 4 suppliers (largest: Brigg Lighting, GBP 4,695.83)
+  C1089:  2 invoices already with the bank are proposed again, GBP   5,854.20 to 2 suppliers (largest: Saltaire Tiles, GBP 5,441.45)
+  C1092:  6 invoices already with the bank are proposed again, GBP  11,316.83 to 5 suppliers (largest: Medway Timber, GBP 6,837.25)
+  C1095: 13 invoices already with the bank are proposed again, GBP  36,624.43 to 6 suppliers (largest: Wharfe Electrical, GBP 28,955.01)
+  C1096:  7 invoices already with the bank are proposed again, GBP  16,234.38 to 6 suppliers (largest: Kinder Office Supply, GBP 6,069.53)
+  C1102:  7 invoices already with the bank are proposed again, GBP  11,662.11 to 4 suppliers (largest: Alder & Sons, GBP 6,147.78)
+  C1117:  8 invoices already with the bank are proposed again, GBP   6,783.95 to 6 suppliers (largest: Wharfe Electrical, GBP 1,859.07)
+  total: 47 invoices at 7 customers, GBP 96,902.37 proposed twice
+  ageing reports changed for 0 customers

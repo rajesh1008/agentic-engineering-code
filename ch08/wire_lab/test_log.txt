@@ -1,0 +1,42 @@
+test_header_body_name_mismatch (test_wire.BindingTests.test_header_body_name_mismatch) ... ok
+test_header_names_case_insensitive (test_wire.BindingTests.test_header_names_case_insensitive) ... ok
+test_missing_header (test_wire.BindingTests.test_missing_header) ... ok
+test_origin_rejected (test_wire.BindingTests.test_origin_rejected) ... ok
+test_unknown_method (test_wire.BindingTests.test_unknown_method) ... ok
+test_unsupported_version (test_wire.BindingTests.test_unsupported_version) ... ok
+test_valid_headers (test_wire.BindingTests.test_valid_headers) ... ok
+test_bad_response (test_wire.TrackerTests.test_bad_response) ... ok
+test_cancel_then_late_response (test_wire.TrackerTests.test_cancel_then_late_response) ... ok
+test_duplicate_progress (test_wire.TrackerTests.test_duplicate_progress) ... ok
+test_hard_deadline (test_wire.TrackerTests.test_hard_deadline) ... ok
+test_late_progress_does_not_revive (test_wire.TrackerTests.test_late_progress_does_not_revive) ... ok
+test_no_active_token_reuse (test_wire.TrackerTests.test_no_active_token_reuse) ... ok
+test_no_retired_id_reuse (test_wire.TrackerTests.test_no_retired_id_reuse) ... ok
+test_progress_renews_idle (test_wire.TrackerTests.test_progress_renews_idle) ... ok
+test_response_then_cancel (test_wire.TrackerTests.test_response_then_cancel) ... ok
+test_unknown_token (test_wire.TrackerTests.test_unknown_token) ... ok
+test_duplicate_member (test_wire.WireTests.test_duplicate_member) ... ok
+test_execution_error (test_wire.WireTests.test_execution_error) ... ok
+test_incomplete_result (test_wire.WireTests.test_incomplete_result) ... ok
+test_invalid_jsonrpc_id (test_wire.WireTests.test_invalid_jsonrpc_id) ... ok
+test_invalid_tool (test_wire.WireTests.test_invalid_tool) ... ok
+test_legacy_gate (test_wire.WireTests.test_legacy_gate) ... ok
+test_legacy_handshake (test_wire.WireTests.test_legacy_handshake) ... ok
+test_legacy_not_ready (test_wire.WireTests.test_legacy_not_ready) ... ok
+test_missing_capabilities (test_wire.WireTests.test_missing_capabilities) ... ok
+test_missing_metadata (test_wire.WireTests.test_missing_metadata) ... ok
+test_modern_discovery (test_wire.WireTests.test_modern_discovery) ... ok
+test_modern_independent_call (test_wire.WireTests.test_modern_independent_call) ... ok
+test_modern_version_error (test_wire.WireTests.test_modern_version_error) ... ok
+test_nonfinite (test_wire.WireTests.test_nonfinite) ... ok
+test_notification_has_no_reply (test_wire.WireTests.test_notification_has_no_reply) ... ok
+test_output_error (test_wire.WireTests.test_output_error) ... ok
+test_output_type (test_wire.WireTests.test_output_type) ... ok
+test_response_id (test_wire.WireTests.test_response_id) ... ok
+test_size_limit (test_wire.WireTests.test_size_limit) ... ok
+test_unknown_method (test_wire.WireTests.test_unknown_method) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 6.384s
+
+OK

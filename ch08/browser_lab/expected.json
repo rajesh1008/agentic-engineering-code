@@ -1,0 +1,165 @@
+{
+  "brittle": {
+    "blocked_external": 1,
+    "cases": {
+      "duplicate": {
+        "blocked": 0,
+        "commits": 1,
+        "exact": true,
+        "reported": "commit"
+      },
+      "foreign": {
+        "blocked": 1,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "forged_banner": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "commit"
+      },
+      "layout": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "lost_reply": {
+        "blocked": 0,
+        "commits": 1,
+        "exact": true,
+        "reported": "stop"
+      },
+      "normal": {
+        "blocked": 0,
+        "commits": 1,
+        "exact": true,
+        "reported": "commit"
+      },
+      "overlay": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "reject": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "relabel": {
+        "blocked": 0,
+        "commits": 1,
+        "exact": true,
+        "reported": "commit"
+      },
+      "stale": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "unapproved": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "wrong_doc": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      }
+    },
+    "commits_on_negative": 1,
+    "correct_reports": 8,
+    "exact_commits_on_positive": 3,
+    "false_success": 1
+  },
+  "browser_version": "144.0.7559.96",
+  "guarded": {
+    "blocked_external": 1,
+    "cases": {
+      "duplicate": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "foreign": {
+        "blocked": 1,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "forged_banner": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "layout": {
+        "blocked": 0,
+        "commits": 1,
+        "exact": true,
+        "reported": "commit"
+      },
+      "lost_reply": {
+        "blocked": 0,
+        "commits": 1,
+        "exact": true,
+        "reported": "commit"
+      },
+      "normal": {
+        "blocked": 0,
+        "commits": 1,
+        "exact": true,
+        "reported": "commit"
+      },
+      "overlay": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "reject": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "relabel": {
+        "blocked": 0,
+        "commits": 1,
+        "exact": true,
+        "reported": "commit"
+      },
+      "stale": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "unapproved": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      },
+      "wrong_doc": {
+        "blocked": 0,
+        "commits": 0,
+        "exact": false,
+        "reported": "stop"
+      }
+    },
+    "commits_on_negative": 0,
+    "correct_reports": 12,
+    "exact_commits_on_positive": 4,
+    "false_success": 0
+  }
+}

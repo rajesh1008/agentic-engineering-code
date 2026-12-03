@@ -1,0 +1,14 @@
+1 intake    contract v1 64/100 (6 issues) -> v2 100/100 (0 issues, 191 words)
+2 charter   ledgerd pin 3.1.0 (pinned); 7 rules reach matching/charges.py; not reaching it: money-quantize
+3 dispatch  divya, paired money path: 1 in flight, limit 2 -> dispatched
+4 attempt 1 use iso4217-limits for per-currency charge limits: policy deny (default-deny); dependency gate BLOCK: does not exist on the index (hallucinated name)  (GBP 0.35)
+4 attempt 2 limits table in code; post the charge directly: KL007 x1; examples 8/8; invariants I-2 broken 2000  (GBP 0.35)
+4 attempt 3 Decimal limits from spec; post through posting.api: examples 8/8; invariants 4/4 hold  (GBP 0.39)
+  budget    used GBP 1.09 of 6.00, 751,900 tokens, 3 of 3 attempts
+5 eval      suite 1140 lines: GBP/INR differences 0; EUR agreement 398/398 (95% CI 0.990-1.000); October replay 23/23 matched
+6 review    divya deny (P11); tom allow (P12); priyanka allow (P12)
+7 flag      eur_charge_limit=C1307: open allow L2; sam approve deny (P11); rahul approve allow
+8 rematch   run 1 stopped after 14; run 2: 14 replayed, 9 executed; ledger rows 23 (EUR 84.00 to 7820), duplicates 0
+9 trace     9 spans in trace d2a688b7cda4..; agent GBP 1.09, reviewer+explainer GBP 0.06
+  trail     14 rows, verify: ok; evidence pack for KES-3307: 14 rows
+  tamper    edit row 5 -> (False, 5, 'row edited after it was written')

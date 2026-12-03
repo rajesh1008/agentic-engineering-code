@@ -1,0 +1,22 @@
+day 1 queue: 25 pull requests, top 6 by review-risk score
+  #2291  refactor  +31   -84   14.93  money path 3, deletes on money path 2, replaces a function 2, size 3.43, no test change 1.5, claims check failed 3
+  #2214  fix       +78   -20    8.61  money path 3, deletes on money path 2, size 3.31, unneeded hunks 0.3
+  #2200  feature   +81   -27    8.56  money path 3, deletes on money path 2, size 3.38, unneeded hunks 0.18
+  #2223  refactor  +2    -7     6.75  money path 3, deletes on money path 2, size 1.66, unneeded hunks 0.09
+  #2212  feature   +81   -15    6.66  size 3.3, unneeded hunks 0.36, claims check failed 3
+  #2206  docs      +294  -100   5.84  shared surface 1.5, size 4.31, unneeded hunks 0.03
+  #2291 ranks 1 of 25; its first in, first out position was 25 of 25
+
+assumed defect model: 480 PRs over 20 days, 79 with a latent defect (30 on the money path); budget 150 min/day
+  order                   reviewed in full  caught  escaped  money-path escapes
+  first in, first out                  288      40       39                  14
+  smallest first                       344      48       31                   9
+  risk score                           268      49       30                   8
+  risk per minute                      314      50       29                   8
+
+defects by pure chance (null): 480 PRs over 20 days, 43 with a latent defect (9 on the money path); budget 150 min/day
+  order                   reviewed in full  caught  escaped  money-path escapes
+  first in, first out                  288      19       24                   5
+  smallest first                       344      26       17                   4
+  risk score                           268      23       20                   3
+  risk per minute                      314      25       18                   3

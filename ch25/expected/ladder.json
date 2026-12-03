@@ -1,0 +1,58 @@
+[
+ {
+  "hop": "5.0",
+  "mech": 24,
+  "interp_sites": 25,
+  "behaviour": 2,
+  "items": 6
+ },
+ {
+  "hop": "5.1",
+  "mech": 72,
+  "interp_sites": 3,
+  "behaviour": 0,
+  "items": 4
+ },
+ {
+  "hop": "5.2",
+  "mech": 0,
+  "interp_sites": 0,
+  "behaviour": 0,
+  "items": 0
+ },
+ {
+  "hop": "6.0",
+  "mech": 7,
+  "interp_sites": 7,
+  "behaviour": 1,
+  "items": 3
+ },
+ {
+  "hop": "6.1",
+  "mech": 0,
+  "interp_sites": 0,
+  "behaviour": 0,
+  "items": 0
+ },
+ {
+  "hop": "6.2",
+  "mech": 0,
+  "interp_sites": 0,
+  "behaviour": 0,
+  "items": 0
+ },
+ {
+  "hop": "2028",
+  "mech": 13,
+  "interp_sites": 9,
+  "behaviour": 2,
+  "items": 5
+ },
+ {
+  "hop": "2029",
+  "mech": 37,
+  "interp_sites": 3,
+  "behaviour": 0,
+  "items": 3
+ }
+]

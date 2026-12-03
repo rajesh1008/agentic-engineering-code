@@ -1,0 +1,12 @@
+items arriving 2028-01-01 to 2030-04-08: 37 (3 Django, 34 other, synthetic)
+half-year   arrived  reached-90d  raised-at-steering  open-at-end
+2028H1           13            2                   0            4
+2028H2            6            0                   2            2
+2029H1            6            2                   0            4
+2029H2            5            0                   2            7
+2030H1*           7            3                   0            7
+* to 8 Apr 2030; open = arrived and not yet acted on at the end of the period
+Django items under the rule:
+  django 6.2   arrived 2028-01-17  heads report 2028-04-16  first Friday steering Fri 21 Jul 2028  (626 days before 8 Apr 2030)
+  django 2028  arrived 2028-02-07  heads report 2028-05-07  first Friday steering Fri 11 Aug 2028  (605 days before 8 Apr 2030)
+  django 2029  arrived 2029-01-22  heads report 2029-04-22  first Friday steering Fri 27 Jul 2029  (255 days before 8 Apr 2030)

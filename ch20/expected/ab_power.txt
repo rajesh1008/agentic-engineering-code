@@ -1,0 +1,5 @@
+disputes per arm for 80% power at 3% lift on 62%: 4,105 (~21 months of all traffic)
+
+randomise by   mean diff sd of diff     CI above 0 wrong sign  naive CI covers truth
+dispute           +0.030      0.029            19%        14%                    94%
+customer          +0.029      0.059            31%        29%                    70%

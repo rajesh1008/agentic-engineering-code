@@ -1,0 +1,5 @@
+{"args": {"invoice_id": "INV-20417"}, "error": null, "isError": false, "seq": 0, "tool": "ledger_unmatched_explain"}
+{"args": {"invoice_id": "inv20417"}, "error": ["bad_format"], "isError": true, "seq": 1, "tool": "ledger_invoice_get"}
+{"args": {"customer_id": "C0412", "date_from": "21/12/2026", "date_to": "2026-12-31", "limit": 500}, "error": ["bad_date", "out_of_range"], "isError": true, "seq": 2, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "unmatched"}, "error": null, "isError": false, "seq": 3, "tool": "ledger_statement_lines_search"}
+{"args": {"idempotency_key": "KES-611-c0412-a", "preview_id": "PV-1d0c0000"}, "error": ["unknown_tool"], "isError": true, "seq": 4, "tool": "ledger_rematch_apply"}

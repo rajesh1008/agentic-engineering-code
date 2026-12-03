@@ -1,0 +1,10 @@
+/* Flow C "Try it with a sample statement": generated in a chat assistant, pasted into a branch */
+body { font-family: "Helvetica Neue", Arial, sans-serif; background: #FAFAFA; color: #333333; }
+.step-header { font-size: 26px; color: #0B6E69; margin-bottom: 18px; }
+.hint { font-size: 15px; color: #888888; }
+.sample-card { background: #FFFFFF; border: 1px solid #DDDDDD; padding: 20px; border-radius: 6px; }
+.sample-name { font-size: 17px; color: #333333; }
+.btn-primary { background: #0B6E69; color: #FFFFFF; padding: 12px 24px; border-radius: 4px; font-size: 16px; }
+.badge-new { background: #FFC107; color: #FFFFFF; font-size: 12px; padding: 2px 6px; }
+.result-ok { color: #4CAF50; font-size: 14px; }
+.link { color: #1E88E5; }

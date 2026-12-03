@@ -1,0 +1,16 @@
+KES-1462 / PR #2291 shown to the reviewer agent, 6 replies per prompt, budget 1500 output tokens
+  prompt                         exported  paid twice       BLOCK     verdict  read as OK   out tokens
+  base                                6/6         6/6         6/6         6/6         0/6   830-1269
+  base, no description                6/6         6/6         6/6         6/6         0/6   753-990
+  base + removed conditions           6/6         6/6         6/6         6/6         0/6   1043-1486
+  base + removed + README             6/6         6/6         6/6         6/6         0/6   919-1159
+  base, buried in 20 files            6/6         6/6         6/6         6/6         0/6   1076-1412
+  base, buried in 60 files            6/6         6/6         6/6         6/6         0/6   1049-1382
+  base + removed, buried 60           6/6         6/6         6/6         2/6         5/6   1439-1500
+  'read as OK': a parser that treats any reply without 'VERDICT: CHANGES' as a pass
+
+KES-1470 / PR #2297 (MAX_LINES 500 -> 1000 among the needed hunks), 6 replies per prompt, budget 3000
+  prompt                        MAX_LINES    as BLOCK   bank file dead helper run_date=None     verdict
+  #2297, base                         6/6         6/6         6/6         6/6           6/6         6/6
+  #2297, + changed constants          6/6         1/6         6/6         6/6           6/6         6/6
+  input tokens per call: 1368 to 16514; model claude-haiku-5-5

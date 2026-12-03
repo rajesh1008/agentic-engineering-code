@@ -1,0 +1,63 @@
+[
+ {
+  "rule": "none",
+  "style": "-",
+  "direct_first": 9,
+  "lint_fired": 0,
+  "attempts": 12,
+  "feedback_tokens": 0,
+  "reached_review": {
+   "direct": 9
+  },
+  "stuck": 0,
+  "clean": 3
+ },
+ {
+  "rule": "narrow",
+  "style": "terse",
+  "direct_first": 9,
+  "lint_fired": 9,
+  "attempts": 21,
+  "feedback_tokens": 90,
+  "reached_review": {
+   "bulk": 3,
+   "alias": 2,
+   "save": 2
+  },
+  "stuck": 0,
+  "clean": 5
+ },
+ {
+  "rule": "broad",
+  "style": "terse",
+  "direct_first": 9,
+  "lint_fired": 24,
+  "attempts": 32,
+  "feedback_tokens": 254,
+  "reached_review": {},
+  "stuck": 4,
+  "clean": 8
+ },
+ {
+  "rule": "broad",
+  "style": "pointer",
+  "direct_first": 9,
+  "lint_fired": 9,
+  "attempts": 30,
+  "feedback_tokens": 387,
+  "reached_review": {},
+  "stuck": 0,
+  "clean": 12
+ },
+ {
+  "rule": "broad",
+  "style": "instructive",
+  "direct_first": 9,
+  "lint_fired": 9,
+  "attempts": 21,
+  "feedback_tokens": 1008,
+  "reached_review": {},
+  "stuck": 0,
+  "clean": 12
+ }
+]

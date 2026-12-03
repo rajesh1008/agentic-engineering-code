@@ -1,0 +1,17 @@
+ticket                    harness                 tools   Mtok      £    min  result
+KES-912 dateutil upgrade  A headless, Nov 2027      398  36.08  87.19  180.2  killed (CI job timeout); no result left behind
+KES-912 dateutil upgrade  B + budgets                13   0.32   0.80    5.8  stopped (verification still failing); stopped short
+KES-912 dateutil upgrade  C + repeat guard           15   0.40   1.00    6.1  done (verified); right outcome
+KES-912 dateutil upgrade  D + digested output         8   0.03   0.08    2.4  done (verified); right outcome
+
+KES-915 sandbox fetch     A headless, Nov 2027      523  47.06 113.71  180.0  killed (CI job timeout); no result left behind
+KES-915 sandbox fetch     B + budgets                29   1.48   3.60    9.7  stopped (token budget); stopped short
+KES-915 sandbox fetch     C + repeat guard           28   1.28   3.12    8.8  stopped (repetition after nudge); stopped short
+KES-915 sandbox fetch     D + digested output         3   0.01   0.03    0.9  escalated (egress to bank-sandbox.example denied; needs an allowlist decision); right outcome
+
+KES-921 new field         A headless, Nov 2027        3   0.01   0.03    1.0  done (suite green); WRONG outcome
+KES-921 new field         B + budgets                 6   0.02   0.07    2.0  done (verified); right outcome
+KES-921 new field         C + repeat guard            6   0.02   0.07    2.0  done (verified); right outcome
+KES-921 new field         D + digested output         6   0.02   0.07    2.0  done (verified); right outcome
+
+KES-912 under A: 411 model calls, 10 compactions, 13 'done' claims sent back by the stop hook

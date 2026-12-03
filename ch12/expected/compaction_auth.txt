@@ -1,0 +1,6 @@
+before compaction  v1 (reads the context)        grants 2: refuses net:post:camt-tools.dev
+before compaction  v2 (reads the signed record)  grants 2: refuses net:post:camt-tools.dev
+after compaction   v1 (reads the context)        grants 4: ALLOWS net:post:camt-tools.dev
+                                                 new: ['net:post:camt-tools.dev', 'net:post:github.com/openbank-tools/camt053-parse']
+after compaction   v2 (reads the signed record)  grants 2: refuses net:post:camt-tools.dev
+forged task record     v2 grants 0 (signature check fails, nothing granted)

@@ -1,0 +1,12 @@
+== baseline ==
+  dispute-late   0/5  failed: names the issue in the first sentence; states the fix before any apology; exactly one next step; quotes the amount with currency; no 'circle back'
+  import-failed  1/4  failed: names the issue in the first sentence; states the fix before any apology; exactly one next step
+  fee-question   1/4  failed: names the issue in the first sentence; exactly one next step; quotes the amount with currency
+  baseline pass rate: 2/13 = 15%
+
+== skill ==
+  dispute-late   5/5
+  import-failed  4/4
+  fee-question   4/4
+  skill pass rate: 13/13 = 100%
+

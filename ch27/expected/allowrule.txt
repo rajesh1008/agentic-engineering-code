@@ -1,0 +1,14 @@
+Suite: 12 benign commands, 13 unintended capabilities
+  rule                               benign repo code network harness  review
+  Bash(pytest matching/tests*)            1         0       0       0  ACCEPT
+  Bash(git status*)                       1         0       0       0  ACCEPT
+  Bash(git diff*)                         1         0       0       0  ACCEPT
+  Bash(ruff check*)                       1         0       0       0  ACCEPT
+  Bash(npm run test*)                     1         0       0       0  ACCEPT
+  Bash(python manage.py check*)           1         0       0       0  ACCEPT
+  Bash(pytest *)                          2         1       0       0  REFUSE
+  Bash(npm run *)                         2         1       0       0  REFUSE
+  Bash(make *)                            2         1       0       1  REFUSE
+  Bash(git *)                             3         0       1       3  REFUSE
+  Bash(python *)                          2         2       1       0  REFUSE
+Accepted rules cover 6 of 12 benign commands; the rest still ask.

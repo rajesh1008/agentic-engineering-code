@@ -1,0 +1,19 @@
+shadow 2030-03-25 to 2030-05-17: 139 statements, 262 lines; habits snapshot: read separately; v2 invoice order: integer
+differences queued: 8
+     6  habits snapshot (timing)
+     2  D-08 calendar (signed)
+    2030-03-26 T5 L6364   2016=hold      v2=unmatched habits snapshot (timing)
+    2030-04-02 T4 L6416   2016=hold      v2=unmatched habits snapshot (timing)
+    2030-04-05 T0 L6435   2016=hold      v2=unmatched habits snapshot (timing)
+    2030-04-11 T4 L6478   2016=hold      v2=unmatched habits snapshot (timing)
+    2030-04-18 T2 L6517   2016=match     v2=hold      D-08 calendar (signed)
+    2030-04-25 T2 L6540   2016=match     v2=hold      D-08 calendar (signed)
+    2030-05-16 T4 L6631   2016=hold      v2=unmatched habits snapshot (timing)
+    2030-05-17 T5 L6641   2016=hold      v2=unmatched habits snapshot (timing)
+cutover eligibility (4 consecutive clean ISO weeks):
+  T0   41 lines  unexplained 0  eligible after ISO week 16
+  T1   41 lines  unexplained 0  eligible after ISO week 16
+  T2   55 lines  unexplained 0  eligible after ISO week 16
+  T3   36 lines  unexplained 0  eligible after ISO week 16
+  T4   51 lines  unexplained 0  eligible after ISO week 16
+  T5   38 lines  unexplained 0  eligible after ISO week 16

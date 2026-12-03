@@ -1,0 +1,14 @@
+Context budget at session start: charter_sep
+  Always-on: 3,058 tokens
+    AGENTS.md                          1,054
+    rules/celery.md                      148
+    rules/frontend.md                    187
+    rules/importers.md                   212
+    rules/money.md                       133
+    mcp:browser (6 tools)                205
+    mcp:db-explorer (8 tools)            378
+    mcp:tracker (6 tools)                352
+    mcp:wiki (8 tools)                   389
+  Path-scoped: 0 files, 0 tokens if all loaded
+  Transient: 0 tokens (cleared)
+  Total at turn 0: 3,058 / 200,000 (1.5%)

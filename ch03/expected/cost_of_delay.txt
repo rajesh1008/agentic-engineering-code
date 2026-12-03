@@ -1,0 +1,17 @@
+Part 1: Arnold's CD3 example (cost per week, weeks)
+  first in, first out    order ABC  delay cost   69,000  (+0% vs FIFO)
+  shortest first         order BCA  delay cost   27,000  (-61% vs FIFO)
+  CD3 (CoD / duration)   order BCA  delay cost   27,000  (-61% vs FIFO)
+
+Part 2: Kestrel review queue, 63 changes, 53.3 review hours, 6 review hours a day
+  the queue accrues 6,680 a working day while it waits (11.6 engineer-days a day)
+  order                  delay cost  money-path last done (d)  last change done (d)
+  first in, first out        32,198                       8.2                   8.9
+  shortest first             41,981                       8.9                   8.9
+  CD3 (CoD / duration)       16,583                       2.2                   8.9
+  CD3 saves 15,615 against FIFO on this queue alone
+
+Part 3: Little's law, money-path changes (8/week, cost of delay 400/day)
+  July     wait 2.9 d  ->  4.6 waiting on average, delay cost  9,280 a week
+  October  wait 0.4 d  ->  0.6 waiting on average, delay cost  1,280 a week
+  difference 8,000 a week; one engineer costs 2,880 a week

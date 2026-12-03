@@ -1,0 +1,11 @@
+Context budget at session start: charter_oct
+  Always-on: 588 tokens
+    AGENTS.md                            236
+    mcp:tracker (6 tools)                352
+  Path-scoped: 3 files, 543 tokens if all loaded
+    loads for this task: rules/money.md    158
+  On demand (enable per session when needed): mcp:db-explorer (2 tools)
+  Transient: 0 tokens (cleared)
+  Total at turn 0: 746 / 200,000 (0.4%)
+  Since last snapshot: +35 tokens
+    AGENTS.md +35

@@ -1,0 +1,16 @@
+"""Listing 15.3 (output): what the model actually sees after one test run on KES-912, raw versus digested."""
+from tasks import DateutilEnv, TRUNCATE_AT
+env = DateutilEnv()
+env.tool("edit_file", {"path": "requirements/base.txt"}); env.tool("edit_file", {"path": "importers/dates.py", "variant": "A"})
+raw = env.tool("run_tests", {"scope": "importers"})
+seen = env.truncate(raw)
+print(f"pytest wrote {len(raw['text']):,} characters ({len(raw['text']) // 4:,} tokens); the failure is in the last {len(raw['text']) - raw['text'].index('FAILED'):,}")
+print(f"raw view: first {TRUNCATE_AT:,} characters kept, ~{len(seen) // 4:,} tokens; its last two lines:")
+for line in seen.splitlines()[-2:]: print("  " + line[:110])
+print(f"  'FAILED' appears in the raw view: {'FAILED' in seen}")
+d = env.digest(raw)
+print(f"digested view: {len(d)} characters, ~{len(d) // 4} tokens:")
+print("  " + d)
+narrow = env.truncate(env.tool("run_tests", {"scope": "importers/tests/test_dates.py"}))
+print(f"narrowed run (one test file), raw view: {len(narrow):,} characters, nothing truncated; last two lines:")
+for line in narrow.splitlines()[-2:]: print("  " + line[:110])

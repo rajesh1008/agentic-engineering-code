@@ -1,0 +1,12 @@
+ASSUMED: limit 400,000 input tokens/min; sessions {'kbg': 3, 'deps': 9}; 28-45k tokens and 15-40 s per call; one hour
+
+  policy       calls done   kbg  deps   429s wait p50 s wait p95 s
+  retry-now           665   159   506  21563          5        178
+  backoff             663   166   497   1262          2        190
+  full-jitter         666   186   480   1833          2        147
+  semaphore           668   174   494      0          5        159
+  quota               664   330   334      0          0        117
+
+Same hour with the dependency loop capped at 3 sessions (kbg unchanged):
+  retry-now           654   327   327      0          0          0
+  semaphore           654   327   327      0          0          0

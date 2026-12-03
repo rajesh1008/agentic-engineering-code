@@ -1,0 +1,46 @@
+# December 2029: the tick is a loop inside a long-running service. One replica holds a Postgres lease
+# (pg_try_advisory_lock) and ticks; the other waits. Claims are written before dispatch.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kflow
+  annotations:
+    kestrel.io/singleton: "postgres-lease kflow-scheduler"
+    kestrel.io/max-turn-seconds: "120"
+spec:
+  replicas: 2
+  template:
+    metadata:
+      labels:
+        app: kflow
+    spec:
+      terminationGracePeriodSeconds: 150
+      containers:
+        - name: kflow
+          image: registry.kestrel.internal/kflow:2029.12.1
+          readinessProbe:
+            httpGet:
+              path: /healthz/ready
+              port: 8080
+          livenessProbe:
+            httpGet:
+              path: /healthz/live
+              port: 8080
+          lifecycle:
+            preStop:
+              exec:
+                command: [kflow, release-lease]
+          resources:
+            requests:
+              cpu: 250m
+              memory: 512Mi
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: kflow-egress
+spec:
+  podSelector:
+    matchLabels:
+      app: kflow
+  policyTypes: [Egress]

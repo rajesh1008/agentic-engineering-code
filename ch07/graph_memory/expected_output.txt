@@ -1,0 +1,5 @@
+12 19 ANSWER [('ops', ['d', 'o1'])]
+12 21 ANSWER [('core', ['d', 'o3'])]
+9 21 ANSWER [('ops', ['d', 'o2'])]
+capability evidence ANSWER [('post', ['d', 'o3', 'p'])]
+fusion ['o3', 'd', 'p']

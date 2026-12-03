@@ -1,0 +1,10 @@
+area                          lines  press  under stakes  risk  treatment
+posting/legacy                6,400   1.00   0.21    5.0  3.94  RECON NOW
+sync/vendor_accounting        5,200   0.85   0.05    3.0  2.42  RECON NOW
+importers/csv_2017            3,100   0.58   0.46    4.0  1.26  RECON NOW
+matching/engine.py core       1,900   1.00   0.65    3.0  1.05  characterise each change (replay gate)
+ledger-web/legacy_screens     8,800   0.27   0.16    1.0  0.22  leave alone; watch change rate
+reports/aged_debt             2,700   0.32   0.56    1.5  0.21  leave alone; watch change rate
+tasks/schedules                 900   0.17   0.39    1.0  0.10  leave alone; watch change rate
+billing/dunning               1,600   0.03   0.10    2.0  0.06  record inputs now, recon later
+risk = pressure x (1 - understanding) x stakes; inventory is illustrative

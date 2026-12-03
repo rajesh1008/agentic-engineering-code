@@ -1,0 +1,13 @@
+24 documents (12 code, 12 wiki), 8 questions
+
+strategy                                   recall precision tokens/q  misses
+grep (agentic search)                         75%       75%       80  q5,q6
+index top-8                                  100%       17%      493  -
+index top-3                                   94%       42%      191  q2
+by source: grep code + index wiki top-2      100%       46%      192  -
+grep first, index top-2 only on a miss        88%       81%      115  q5
+
+q8 'how does the auth middleware check a session', index top-3 returned:
+   distractor wiki:Support runbook: customer cannot log in
+   RELEVANT  code:ledgerd/accounts/auth.py
+   distractor wiki:Matching tolerances explained

@@ -1,0 +1,24 @@
+manifests/before: 5 objects, 22 findings
+  D3 Deployment/a2a-edge: no kestrel.io/max-turn-seconds: cannot check the grace period against a turn
+  D4 Deployment/a2a-edge: no preStop drain: sessions are killed, not checkpointed, on rollout
+  D6 Deployment/a2a-edge: no egress NetworkPolicy for this app
+  C1 CronJob/cleanup-loop: concurrencyPolicy is Allow (the default): runs may overlap; use Forbid, or a service with a lease
+  C2 CronJob/cleanup-loop: no startingDeadlineSeconds: after >100 missed schedules the controller stops starting jobs
+  C3 CronJob/cleanup-loop: no timeZone: the schedule is read in the controller's zone, not the crontab's
+  C4 CronJob/cleanup-loop: no idempotency statement: a CronJob may create two Jobs for one schedule (docs)
+  C5 CronJob/cleanup-loop: backoffLimit unset (default 6): Kubernetes becomes another retry layer around the loop
+  C6 CronJob/cleanup-loop: no activeDeadlineSeconds: a stuck run holds its slot (and, with Forbid, blocks the next)
+  C1 CronJob/kflow-tick: concurrencyPolicy is Allow (the default): runs may overlap; use Forbid, or a service with a lease
+  C2 CronJob/kflow-tick: no startingDeadlineSeconds: after >100 missed schedules the controller stops starting jobs
+  C3 CronJob/kflow-tick: no timeZone: the schedule is read in the controller's zone, not the crontab's
+  C4 CronJob/kflow-tick: no idempotency statement: a CronJob may create two Jobs for one schedule (docs)
+  C5 CronJob/kflow-tick: backoffLimit unset (default 6): Kubernetes becomes another retry layer around the loop
+  C6 CronJob/kflow-tick: no activeDeadlineSeconds: a stuck run holds its slot (and, with Forbid, blocks the next)
+  D1 Deployment/kloop-desk: readiness probe /v1/selftest exercises the model: it fails when the vendor is slow and costs tokens
+  D2 Deployment/kloop-desk: no liveness probe: a hung loop is never restarted
+  D3 Deployment/kloop-desk: no kestrel.io/max-turn-seconds: cannot check the grace period against a turn
+  D4 Deployment/kloop-desk: no preStop drain: sessions are killed, not checkpointed, on rollout
+  D5 Deployment/kloop-desk: LEDGER_API_TOKEN is a literal value: use secretKeyRef
+  D6 Deployment/kloop-desk: no egress NetworkPolicy for this app
+  H2 HorizontalPodAutoscaler/kloop-desk: scales on agent_inflight_requests with no admission limit: when the model slows, in-flight rises and the autoscaler adds load to a dependency that is already failing
+manifests/after: 8 objects, 0 findings

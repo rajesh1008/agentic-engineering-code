@@ -1,0 +1,21 @@
+verdict stability over 1,000 redraws of interviewer noise (gates are not redrawn)
+  cand  June verdict  same verdict   offer share
+  C04   offer                 100%   100%
+  C06   offer                 100%   100%
+  C07   offer                 100%   100%
+  C09   hold                   98%   2%
+  8 candidates stopped at a gate (verdict fixed by the gate scores, not redrawn)
+
+the same, with the gate stages redrawn too (one interviewer each, noise sd 0.5 points)
+  C03   no: gate               57%   40%
+  C04   offer                  99%   99%
+  C06   offer                  65%   65%
+  C07   offer                  96%   96%
+  C09   hold                   96%   1%
+  C11   no: gate               70%   22%
+  expected offers per round: 3.2 (June: 3)
+
+hires needed to tell a loop-performance correlation from zero (80% power, 5% two-sided)
+  true r = 0.2:  194 hires   at Kestrel's 2-3 hires a year:    78 years
+  true r = 0.3:   85 hires   at Kestrel's 2-3 hires a year:    34 years
+  true r = 0.5:   30 hires   at Kestrel's 2-3 hires a year:    12 years

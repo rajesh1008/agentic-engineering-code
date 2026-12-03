@@ -1,0 +1,9 @@
+400 drafts, 120 with one seeded defect (24 of each kind)
+
+checker        escaped escape % false flags ktok/draft   escaped by kind
+same_context        65    54.2%           9        9.0   misre=22 wrong=11 missi=11 unsup=10 arith=11
+independent         34    28.3%          19        6.5   misre=1 wrong=6 missi=9 unsup=7 arith=11
+det+indep           14    11.7%          19        6.6   misre=1 wrong=6 missi=0 unsup=7 arith=0
+two_samples         82    68.3%          24       12.0   misre=17 wrong=11 missi=20 unsup=17 arith=17
+
+no checker: 120 escaped (100.0%)

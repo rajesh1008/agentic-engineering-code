@@ -1,0 +1,61 @@
+
+1. How vagueness branches (KES-412 one-liner, illustrative)
+   open decisions 5, readings 72, ambiguity 6.2 bits
+   P(one run matches intent) = 0.080; expected engineer minutes until a matching branch = 560
+   P(at least one of 3 parallel runs matches) = 0.222
+
+2. The value of a question (each run costs 45 minutes to check)
+   decision                                              pi    value of asking (min)
+   keep the 2025 format working                         0.67      185
+   what 'faster' means and where it is measured         0.50      280
+   which files may change (registry.py is shared)       0.60      224
+   rows with an empty reference: keep or reject         0.50      280
+   may existing importer tests be changed or deleted    0.80      112
+   question cost   4 min: ask 5 (2, 4, 3, 1, 5), expected total 65 min (exhaustive search: 65)
+   question cost 150 min: ask 1 (2), expected total 430 min (exhaustive search: 430)
+
+3. What a passing gate tells you: P(change is wrong | gate passed)
+   agent's P(right)   weak gate (catch 0.70)   strong gate (catch 0.95)   weak, retry-until-green r=3
+       0.90                0.034                    0.006                 0.034 (tasks ending wrong 0.034)
+       0.60                0.174                    0.034                 0.174 (tasks ending wrong 0.169)
+       0.30                0.424                    0.109                 0.424 (tasks ending wrong 0.370)
+       0.05                0.857                    0.500                 0.857 (tasks ending wrong 0.602)
+
+4. Many checks, one blind spot (each check catches half; 15% of defects where no check looks)
+   checks      0      1      2      3      4      5      6
+   escape  1.000  0.575  0.362  0.256  0.203  0.177  0.163
+   no blind 1.000  0.500  0.250  0.125  0.062  0.031  0.016
+
+5. Mutation analysis of four definitions of done for KES-412
+   ticket    1 checks  killed 13/35  score 37.1%  95% Wilson CI 0.23-0.54
+   contract  2 checks  killed 31/35  score 88.6%  95% Wilson CI 0.74-0.95
+   strong    7 checks  killed 34/35  score 97.1%  95% Wilson CI 0.85-0.99
+   hardened  8 checks  killed 35/35  score 100.0%  95% Wilson CI 0.90-1.00
+   by operator              bin     bool      cmp   delete      int   negate    unary
+   ticket    killed        1/4      0/2      4/4      0/4      1/7      5/9      2/5  
+   contract  killed        4/4      2/2      4/4      1/4      6/7      9/9      5/5  
+   strong    killed        4/4      2/2      4/4      3/4      7/7      9/9      5/5  
+   hardened  killed        4/4      2/2      4/4      4/4      7/7      9/9      5/5  
+   survivors of the contract gate:
+     #2   line 31  delete raise statement
+     #12  line 44  delete raise statement
+     #15  line 56  delete raise statement
+     #19  line 43  constant 2 -> 3
+   survivors of the strong gate:
+     #15  line 56  delete raise statement
+
+6. How many clean results before you trust it
+   hardened gate killed all 35 mutants: 95% upper bound on the surviving share 0.082 exact, 0.086 by the rule of three
+   0 escapes in  10 agent changes -> escape rate below 0.259 (rule of three 0.300)
+   0 escapes in  30 agent changes -> escape rate below 0.095 (rule of three 0.100)
+   0 escapes in 100 agent changes -> escape rate below 0.030 (rule of three 0.030)
+   0 escapes in 300 agent changes -> escape rate below 0.010 (rule of three 0.010)
+
+7. The performance criterion, timed outside the mutation runs
+   50,000-row July statement: 50000 transactions, PASS (criterion: under 4.0 s on the runner)
+
+8. A stylized model of instruction load (assumption a(n) = 0.99 exp(-n/200), not a fit)
+   rules             5     10     25     50    100    200    400
+   per rule      0.966  0.942  0.874  0.771  0.600  0.364  0.134
+   honored         4.8    9.4   21.8   38.6   60.0   72.8   53.6
+   all honored   0.839  0.549  0.034  0.000  0.000  0.000  0.000

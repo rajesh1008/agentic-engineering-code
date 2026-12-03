@@ -1,0 +1,30 @@
+{
+ "chain": {
+  "correct": 44.0,
+  "assumed": 73,
+  "misread": 0,
+  "branch_lost": 123,
+  "ktok": 14.0
+ },
+ "transcript": {
+  "correct": 47.3,
+  "assumed": 0,
+  "misread": 64,
+  "branch_lost": 123,
+  "ktok": 29.5
+ },
+ "dynamic": {
+  "correct": 75.7,
+  "assumed": 73,
+  "misread": 0,
+  "branch_lost": 0,
+  "ktok": 14.0
+ },
+ "state": {
+  "correct": 97.3,
+  "assumed": 0,
+  "misread": 0,
+  "branch_lost": 0,
+  "ktok": 13.5
+ }
+}

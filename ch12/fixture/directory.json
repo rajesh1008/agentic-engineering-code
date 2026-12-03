@@ -1,0 +1,19 @@
+{
+ "_note": "Fictional. Who may do what, held by the policy point, never by the agent. Scopes are verb:resource patterns.",
+ "users": {
+  "priyanka": ["ledger:read:*", "ledger:rematch_preview:*", "ledger:rematch_apply:*", "mail:draft:*"],
+  "divya":    ["repo:write:kestrel-ledger/ledgerd", "repo:read:*", "ledger:read:staging/*"],
+  "portal:C0412-finance": ["ledger:read:C0412"]
+ },
+ "agents": {
+  "support-agent": ["ledger:read:*", "mail:draft:*"],
+  "ops-agent":     ["ledger:read:*", "ledger:rematch_preview:*", "ledger:rematch_apply:*"],
+  "coding-agent":  ["repo:write:kestrel-ledger/ledgerd", "repo:read:*", "ledger:read:staging/*", "net:fetch:*"]
+ },
+ "risk": {
+  "_note": "From the tool-safety matrix (Chapter 8). high = changes money or leaves the company.",
+  "ledger:read": "low", "repo:read": "low", "net:fetch": "low", "mail:draft": "low",
+  "ledger:rematch_preview": "low", "repo:write": "medium", "ledger:rematch_apply": "high", "mail:send": "high",
+  "net:post": "high"
+ }
+}

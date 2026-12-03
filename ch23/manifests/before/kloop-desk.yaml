@@ -1,0 +1,47 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kloop-desk
+spec:
+  replicas: 3
+  template:
+    metadata:
+      labels:
+        app: kloop-desk
+    spec:
+      containers:
+        - name: kloop
+          image: registry.kestrel.internal/kloop:2029.10.2
+          env:
+            - name: VENDOR_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: vendor-credentials
+                  key: api-key
+            - name: LEDGER_API_TOKEN
+              value: "lgr_live_REDACTED"
+          readinessProbe:
+            httpGet:
+              path: /v1/selftest
+              port: 8080
+          resources:
+            requests:
+              cpu: 500m
+              memory: 1Gi
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: kloop-desk
+spec:
+  scaleTargetRef:
+    name: kloop-desk
+  minReplicas: 3
+  maxReplicas: 10
+  metrics:
+    - type: Pods
+      pods:
+        metric:
+          name: agent_inflight_requests
+        target:
+          averageValue: 8

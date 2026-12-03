@@ -1,0 +1,5 @@
+{"title": "KES-412 package 2: header detection and July 2026 parsing (merged 5 Aug 2026)",
+ "files": ["importers/hsbc.py", "importers/registry.py", "tests/importers/test_hsbc.py"],
+ "tests_deleted": [], "tests_skipped": [],
+ "checks": {"test_hsbc_new_format": "pass", "test_hsbc_legacy": "pass", "test_hsbc_large": "pass",
+            "test_registry": "pass", "no_skipped_or_deleted": "pass"}}

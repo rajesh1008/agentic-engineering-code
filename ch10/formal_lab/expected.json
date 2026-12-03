@@ -1,0 +1,70 @@
+{
+  "capacity_1": {
+    "blocked_nonterminal": 6,
+    "edges": 508,
+    "states": 244,
+    "violations": {}
+  },
+  "capacity_2": {
+    "blocked_nonterminal": 11,
+    "edges": 988,
+    "states": 424,
+    "violations": {}
+  },
+  "mutants": {
+    "duplicate": {
+      "blocked_nonterminal": 18,
+      "edges": 640,
+      "states": 308,
+      "violations": {
+        "R-ONCE": [
+          "0:approve",
+          "0:reserve",
+          "0:dispatch",
+          "0:commit",
+          "0:commit"
+        ]
+      }
+    },
+    "false_success": {
+      "blocked_nonterminal": 0,
+      "edges": 602,
+      "states": 276,
+      "violations": {
+        "R-VERIFY": [
+          "0:approve",
+          "0:reserve",
+          "0:dispatch",
+          "0:verify"
+        ]
+      }
+    },
+    "overbook": {
+      "blocked_nonterminal": 11,
+      "edges": 988,
+      "states": 424,
+      "violations": {
+        "R-BUDGET": [
+          "0:approve",
+          "0:reserve",
+          "1:approve",
+          "1:reserve"
+        ]
+      }
+    },
+    "stale": {
+      "blocked_nonterminal": 0,
+      "edges": 592,
+      "states": 280,
+      "violations": {
+        "R-AUTH": [
+          "0:approve",
+          "0:reserve",
+          "0:dispatch",
+          "revoke",
+          "0:commit"
+        ]
+      }
+    }
+  }
+}

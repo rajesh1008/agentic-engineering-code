@@ -1,0 +1,47 @@
+Tue 13 Nov 2029, 09:00-13:00, vendor degraded 09:52-10:30 (synthetic; seed 13; same arrivals for every row)
+configuration                      attempts    GBP    runs  gave  desk p90     dup  dup credit  dup    dup
+                                       sent  spent  failed    up   minutes  emails   notes GBP  A2A  kflow
+as deployed (13 Nov)                 10,763     74     353    87       >60       0       0 / 0    6     10
++ jitter on every wait                8,391     72     265    89       >60       0       0 / 0    3      8
++ one retry layer, budget             3,977     72     485    92       >60       0       0 / 0    3      3
++ breaker, park and resume           24,990     58       0     0       >60      39   3 / 3,276   21      5
+as deployed + admission 16 only       9,655     72     306    89       >60       0       0 / 0    3      9
+December design (all changes)         3,439     69       0     0        33       0       0 / 0    0      0
+desk p90 = arrival to explanation sent, disputes opened 09:45-10:30 (18 of them)
+as deployed: peak 344 attempts in minute 10:13; vendor capacity in the degraded window 18/min; duplicate effects {'email': 0, 'credit_note': 0, 'notify': 3, 'keyed_node': 5}
+December: peak 108 attempts in minute 10:31; vendor capacity in the degraded window 18/min; duplicate effects {'email': 0, 'credit_note': 0, 'notify': 0, 'keyed_node': 0}
+
+as deployed: {'abandoned_desk': 7, 'abandoned_support': 80, 'err_429': 7068, 'err_529': 370, 'err_timeout': 7, 'failed_retries_exhausted': 353, 'kflow_dup_dispatch': 10, 'reruns': 210, 'ticks_overlapping': 39}
+December   : {'budget_refused': 8, 'dups_suppressed': 0, 'err_429': 8, 'err_529': 46, 'err_timeout': 1, 'parked': 180, 'ticks_overlapping': 0, 'ticks_skipped': 18}
+
+minute  attempts/min (as deployed | Dec)  active sessions  backlog
+09:40       16 | 16          3 | 3         0 | 0   
+09:45       22 | 22          4 | 4         0 | 0   
+09:50       14 | 14          3 | 3         0 | 0   
+09:55       60 | 3           9 | 3         0 | 0   
+10:00      209 | 0          12 | 1         0 | 0   
+10:05      221 | 3          18 | 3         1 | 8   
+10:10      272 | 3          16 | 3         5 | 24  
+10:15      314 | 0          22 | 0         9 | 47  
+10:20      230 | 3          19 | 3         7 | 57  
+10:25      218 | 0          17 | 0         8 | 78  
+10:30      216 | 23         21 | 16        8 | 87  
+10:35       21 | 108         4 | 16        0 | 31  
+10:40        1 | 2           1 | 1         0 | 0   
+10:45       19 | 20          3 | 3         0 | 0   
+10:50       16 | 15          3 | 4         0 | 0   
+10:55       14 | 16          3 | 3         0 | 0   
+11:00       11 | 10          2 | 2         0 | 0   
+11:05       17 | 20          3 | 4         0 | 0   
+11:10       14 | 16          3 | 3         0 | 0   
+11:15       23 | 19          4 | 4         0 | 0   
+11:20       10 | 10          3 | 3         0 | 0   
+11:25        8 | 9           4 | 4         0 | 0   
+11:30       13 | 13          3 | 3         0 | 0   
+11:35       43 | 40          6 | 6         0 | 0   
+11:40        0 | 0           0 | 0         0 | 0   
+11:45        7 | 5           1 | 1         0 | 0   
+11:50       16 | 18          3 | 3         0 | 0   
+11:55       15 | 17          4 | 4         0 | 0   
+12:00       18 | 19          3 | 3         0 | 0   
+12:05       26 | 26          5 | 5         0 | 0   

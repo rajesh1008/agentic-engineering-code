@@ -1,0 +1,23 @@
+legacy/matching_engine_2016.py: 143 lines, 8 functions
+functions (file:line, length, branch points, called by)
+  legacy/matching_engine_2016.py:75   match_statement            68 lines  26 branch points  <- NO CALLERS IN MODULE
+  legacy/matching_engine_2016.py:34   business_days_between      10 lines   3 branch points  <- match_statement
+  legacy/matching_engine_2016.py:50   identify                    8 lines   3 branch points  <- match_statement
+  legacy/matching_engine_2016.py:60   match_by_cheque_number      6 lines   2 branch points  <- NO CALLERS IN MODULE
+  legacy/matching_engine_2016.py:27   normalise_ref               5 lines   1 branch points  <- match_statement
+  legacy/matching_engine_2016.py:68   _year_end                   5 lines   0 branch points  <- match_statement
+  legacy/matching_engine_2016.py:23   _d                          2 lines   0 branch points  <- _year_end, business_days_between
+  legacy/matching_engine_2016.py:46   learn_habit                 2 lines   0 branch points  <- NO CALLERS IN MODULE
+module constants and who reads them
+  legacy/matching_engine_2016.py:6    DATE_WINDOW        read by match_statement
+  legacy/matching_engine_2016.py:7    TOLERANCE_PENCE    read by match_statement
+  legacy/matching_engine_2016.py:8    REF_FIELD_LIMIT    read by normalise_ref
+  legacy/matching_engine_2016.py:9    ENABLE_FUZZY_V2    read by match_statement
+  legacy/matching_engine_2016.py:10   YEAR_END_DAYS      read by _year_end
+  legacy/matching_engine_2016.py:12   UK_HOLIDAYS        read by business_days_between  [32 values, 2016-01-01 .. 2019-12-26]
+  legacy/matching_engine_2016.py:19   HABITS             read by identify, learn_habit
+  legacy/matching_engine_2016.py:20   _PAYER_DAY         read by match_statement
+module state written at runtime
+  legacy/matching_engine_2016.py:19   HABITS             written by learn_habit
+  legacy/matching_engine_2016.py:20   _PAYER_DAY         written by match_statement, match_statement (global)
+  flag branch at legacy/matching_engine_2016.py:128: if ENABLE_FUZZY_V2: (value at legacy/matching_engine_2016.py:9)

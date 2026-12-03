@@ -1,0 +1,15 @@
+1. escaped defects from agent changes: H1 9, H2 6
+   exact conditional test (equal exposure): p = 0.61; a fall this size happens by chance often
+   power to see a one-third fall at this rate with 1 half-year(s) each side: 8%
+   power to see a one-third fall at this rate with 2 half-year(s) each side: 14%
+   power to see a one-third fall at this rate with 4 half-year(s) each side: 29%
+   power to see a one-third fall at this rate with 8 half-year(s) each side: 55%
+
+2. merged changes per week: Q1 mean 491.6, H2 mean 464.7 (-5.5%)
+   bootstrap 95% interval for the difference: -45.0 to -10.5 per week (-9.2% to -2.1%)
+
+3. fast approvals (under a third of the approver's median): H1 441/6208 (7.1%), H2 158/6036 (2.6%)
+   difference -4.5%, 95% interval -5.2% to -3.7%
+
+4. what else changed in the same window (from the decisions log): limits held by kflow (28 Apr),
+   review rotation (14 Apr), decisions into contracts (12 May), review windows (June), the ladder (30 May)

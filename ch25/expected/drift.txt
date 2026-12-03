@@ -1,0 +1,15 @@
+month    pinned  latest  releases_behind  months_unsupported  removals_waiting (items/sites)
+2027-01     4.2     6.1                5                   9      13 / 138
+2027-07     4.2     6.2                6                  15      13 / 138
+2028-01     4.2    2028                7                  21      18 / 160
+2028-07     4.2    2028                7                  27      18 / 160
+2029-01     4.2    2029                8                  33      21 / 200
+2029-07     4.2    2029                8                  39      21 / 200
+2030-01     4.2    2029                8                  45      21 / 200
+2030-04     5.1    2029                6                  52      11 / 76
+2030-05     6.0    2029                4                  37       8 / 62
+2030-06     6.2    2029                2                   2       8 / 62
+2030-07    2029    2029                0                   0       0 / 0
+
+March 2030: Django 4.2, out of support for 47 months, 8 feature releases behind;
+  21 deprecated APIs in use have been removed upstream since, at 200 call sites.

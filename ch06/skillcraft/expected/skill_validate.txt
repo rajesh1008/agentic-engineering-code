@@ -1,0 +1,37 @@
+WARN ../skills/add-statement-importer
+     warn:  description says what, not when (no 'Use when ...' trigger)
+WARN ../skills/change-money-path
+     warn:  description says what, not when (no 'Use when ...' trigger)
+WARN ../skills/django-upgrade-step
+     warn:  description says what, not when (no 'Use when ...' trigger)
+WARN ../skills/investigate-rematch
+     warn:  description says what, not when (no 'Use when ...' trigger)
+WARN ../skills/kestrel-helpers
+     warn:  name 'kestrel-helpers' is vague (helper/utils/data...)
+     warn:  description says what, not when (no 'Use when ...' trigger)
+     warn:  description has only 7 words
+WARN ../skills/session-handoff
+     warn:  description says what, not when (no 'Use when ...' trigger)
+WARN ../skills/write-migration
+     warn:  description says what, not when (no 'Use when ...' trigger)
+OK   templates/domain-skill
+OK   templates/integration-skill
+OK   templates/starter-skill
+OK   templates/workflow-skill
+FAIL broken/Kestrel_Helpers
+     error: no SKILL.md (found skill.md: the file name must be upper case)
+FAIL broken/report-writer
+     error: name 'report-writing' does not match folder 'report-writer'
+     error: SKILL.md points to assets/logo.svg, which does not exist
+     error: SKILL.md points to references/style.md, which does not exist
+     warn:  description not in third person
+     warn:  description says what, not when (no 'Use when ...' trigger)
+     warn:  description has only 6 words
+     warn:  README.md: no README inside a skill; put it in SKILL.md or references/
+     warn:  references/old/style-2024.md: nested more than one level below SKILL.md
+FAIL broken/statement-tools
+     error: SKILL.md points to references/camt053.md, which does not exist
+     warn:  name 'statement-tools' is vague (helper/utils/data...)
+     warn:  assets/sample.ofx: never mentioned in SKILL.md, so the agent will not open it
+
+14 skills, 3 failing the spec; always-loaded metadata ~633 tokens in total

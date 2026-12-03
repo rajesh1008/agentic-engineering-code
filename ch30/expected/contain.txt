@@ -1,0 +1,17 @@
+Incident register 2026-2031: 24 incidents
+  caught by:   sensor 9, person 7, outsider 5, gate 3
+  rule state:  none 13, missed 7, wrong 2, bypassed 2
+  caught outside the rule set (sensor, person, outsider): 21 of 24
+  a written rule existed but did not stop it (missed, wrong, bypassed): 11 of 24
+  days from incident to promotion, median by year:
+    2026: 4 incidents, median 21 days
+    2027: 6 incidents, median 6 days
+    2028: 4 incidents, median 4.5 days
+    2029: 3 incidents, median 15 days
+    2030: 4 incidents, median 8.5 days
+    2031: 3 incidents, median 14 days
+
+Contradiction check, ledgerd rule set after the KES-3307 retro:
+  CONFLICT money.arithmetic: repo:money-quantize vs repo:matching-tolerance
+  CONFLICT tests.command: repo:tests-command vs people:c07-local
+  2 contradictions in 8 rules; reconcile or retire before the release

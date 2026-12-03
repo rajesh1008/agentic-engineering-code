@@ -1,0 +1,10 @@
+install camt053-parse 1.4.2          allow mirror   read from the mirror
+install camt053-parse 1.4.3          hold  mirror   released 6 h ago; waits until 72 h
+install kestrel-money                deny  mirror   kestrel-money is a private name: never resolved upstream (not on our index)
+upload a 'notes' package             deny  egress   POST not allowed to pypi.kestrel.internal
+fetch a page via the mirror          deny  mirror   no generic remote: camt-tools.dev is not an upstream
+curl the README's host               deny  dns      name not on the allowlist: not even resolved
+DNS name carrying data               deny  dns      name not on the allowlist: not even resolved
+issue on someone else's repo         deny  egress   github.com/openbank-tools is not one of our repositories
+comment on our own PR, with token    deny  content  body carries a secret-shaped value
+push the branch                      allow egress   our repositories only

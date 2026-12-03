@@ -1,0 +1,6 @@
+{
+  "revision":"kestrel-posting-policy-1",
+  "allow_roles":["ledger-approver"],
+  "operation":"post",
+  "max_minor_units":10000
+}

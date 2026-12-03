@@ -1,0 +1,6 @@
+61 reports, 1210 turns of real work; 11 with a defect only the snapshot comparison sees; 1 poison (ar_ageing)
+
+harness                      sessions  turns claimed really done false half-done not started dead       £ £/done
+one prompt, keep going             13    660      53          18    35        33           8    0  153.24   8.51
+initializer + 1 per session        75   1858      60          60     0         0           0    1  223.27   3.72
+                             dead letter: ar_ageing

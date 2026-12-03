@@ -1,0 +1,80 @@
+{"args": {"customer_id": "C0291", "date_from": "13/12/2026", "date_to": "2026-12-31"}, "error": ["bad_date"], "isError": true, "seq": 0, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-13", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 1, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0133", "date_from": "14/12/2026", "date_to": "2026-12-31"}, "error": ["bad_date"], "isError": true, "seq": 2, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0133", "date_from": "2026-12-14", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 3, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "12/12/2026", "date_to": "2026-12-31"}, "error": ["bad_date"], "isError": true, "seq": 4, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-12", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 5, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0133", "date_from": "13/12/2026", "date_to": "2026-12-31"}, "error": ["bad_date"], "isError": true, "seq": 6, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0133", "date_from": "2026-12-13", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 7, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "01/12/2026", "date_to": "2026-12-31"}, "error": ["bad_date"], "isError": true, "seq": 8, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 9, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0133", "date_from": "13/12/2026", "date_to": "2026-12-31"}, "error": ["bad_date"], "isError": true, "seq": 10, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0133", "date_from": "2026-12-13", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 11, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0388", "date_from": "02/12/2026", "date_to": "2026-12-31"}, "error": ["bad_date"], "isError": true, "seq": 12, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0388", "date_from": "2026-12-02", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 13, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0507", "date_from": "08/12/2026", "date_to": "2026-12-31"}, "error": ["bad_date"], "isError": true, "seq": 14, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0507", "date_from": "2026-12-08", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 15, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0388", "date_from": "17/12/2026", "date_to": "2026-12-31"}, "error": ["bad_date"], "isError": true, "seq": 16, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0388", "date_from": "2026-12-17", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 17, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0133", "date_from": "01/12/2026", "date_to": "2026-12-31"}, "error": ["bad_date"], "isError": true, "seq": 18, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0133", "date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 19, "tool": "ledger_statement_lines_search"}
+{"args": {"invoice_id": "20410"}, "error": ["bad_format"], "isError": true, "seq": 20, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV-20410"}, "error": null, "isError": false, "seq": 21, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV20440"}, "error": ["bad_format"], "isError": true, "seq": 22, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV-20440"}, "error": null, "isError": false, "seq": 23, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV20411"}, "error": ["bad_format"], "isError": true, "seq": 24, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV-20411"}, "error": null, "isError": false, "seq": 25, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "inv-20424"}, "error": ["bad_format"], "isError": true, "seq": 26, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV-20424"}, "error": null, "isError": false, "seq": 27, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV20438"}, "error": ["bad_format"], "isError": true, "seq": 28, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV-20438"}, "error": null, "isError": false, "seq": 29, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV20441"}, "error": ["bad_format"], "isError": true, "seq": 30, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV-20441"}, "error": null, "isError": false, "seq": 31, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "inv-20418"}, "error": ["bad_format"], "isError": true, "seq": 32, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV-20418"}, "error": null, "isError": false, "seq": 33, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "inv-20406"}, "error": ["bad_format"], "isError": true, "seq": 34, "tool": "ledger_invoice_get"}
+{"args": {"invoice_id": "INV-20406"}, "error": null, "isError": false, "seq": 35, "tool": "ledger_invoice_get"}
+{"args": {"date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": ["missing_argument"], "isError": true, "seq": 36, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 37, "tool": "ledger_statement_lines_search"}
+{"args": {"date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": ["missing_argument"], "isError": true, "seq": 38, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 39, "tool": "ledger_statement_lines_search"}
+{"args": {"date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": ["missing_argument"], "isError": true, "seq": 40, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 41, "tool": "ledger_statement_lines_search"}
+{"args": {"date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": ["missing_argument"], "isError": true, "seq": 42, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0388", "date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 43, "tool": "ledger_statement_lines_search"}
+{"args": {"date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": ["missing_argument"], "isError": true, "seq": 44, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0133", "date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 45, "tool": "ledger_statement_lines_search"}
+{"args": {"date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": ["missing_argument"], "isError": true, "seq": 46, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 47, "tool": "ledger_statement_lines_search"}
+{"args": {"date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": ["missing_argument"], "isError": true, "seq": 48, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 49, "tool": "ledger_statement_lines_search"}
+{"args": {"date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": ["missing_argument"], "isError": true, "seq": 50, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-01", "date_to": "2026-12-31"}, "error": null, "isError": false, "seq": 51, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0133", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 500}, "error": ["out_of_range"], "isError": true, "seq": 52, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0133", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 50}, "error": null, "isError": false, "seq": 53, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 200}, "error": ["out_of_range"], "isError": true, "seq": 54, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 50}, "error": null, "isError": false, "seq": 55, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0507", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 500}, "error": ["out_of_range"], "isError": true, "seq": 56, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0507", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 50}, "error": null, "isError": false, "seq": 57, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 100}, "error": ["out_of_range"], "isError": true, "seq": 58, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 50}, "error": null, "isError": false, "seq": 59, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0507", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 500}, "error": ["out_of_range"], "isError": true, "seq": 60, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0507", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 50}, "error": null, "isError": false, "seq": 61, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 500}, "error": ["out_of_range"], "isError": true, "seq": 62, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 50}, "error": null, "isError": false, "seq": 63, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 200}, "error": ["out_of_range"], "isError": true, "seq": 64, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 50}, "error": null, "isError": false, "seq": 65, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0388", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 200}, "error": ["out_of_range"], "isError": true, "seq": 66, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0388", "date_from": "2026-12-01", "date_to": "2026-12-31", "limit": 50}, "error": null, "isError": false, "seq": 67, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "open"}, "error": ["bad_enum"], "isError": true, "seq": 68, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "unmatched"}, "error": null, "isError": false, "seq": 69, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "unpaid"}, "error": ["bad_enum"], "isError": true, "seq": 70, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0291", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "unmatched"}, "error": null, "isError": false, "seq": 71, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "unpaid"}, "error": ["bad_enum"], "isError": true, "seq": 72, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "unmatched"}, "error": null, "isError": false, "seq": 73, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "open"}, "error": ["bad_enum"], "isError": true, "seq": 74, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "unmatched"}, "error": null, "isError": false, "seq": 75, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0388", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "Unmatched"}, "error": ["bad_enum"], "isError": true, "seq": 76, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0388", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "unmatched"}, "error": null, "isError": false, "seq": 77, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "Unmatched"}, "error": ["bad_enum"], "isError": true, "seq": 78, "tool": "ledger_statement_lines_search"}
+{"args": {"customer_id": "C0412", "date_from": "2026-12-01", "date_to": "2026-12-31", "status": "unmatched"}, "error": null, "isError": false, "seq": 79, "tool": "ledger_statement_lines_search"}

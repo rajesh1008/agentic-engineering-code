@@ -1,0 +1,9 @@
+2026-12-01  as the 4.2 upgrade finished: FAIL
+    python  3.9   support ends 2025-10-31  days left   -396  FAIL: out of support
+    django  4.2   support ends 2026-04-07  days left   -238  FAIL: out of support
+2030-04-08  question 14 arrives: FAIL
+    python  3.9   support ends 2025-10-31  days left  -1620  FAIL: out of support
+    django  4.2   support ends 2026-04-07  days left  -1462  FAIL: out of support
+2030-04-17  after Rahul's step zero, ladders open: PASS
+    python  3.12  support ends 2028-10-31  days left   -533  ok: ladder open
+    django  4.2   support ends 2026-04-07  days left  -1471  ok: ladder open

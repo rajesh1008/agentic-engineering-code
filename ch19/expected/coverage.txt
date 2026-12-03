@@ -1,0 +1,30 @@
+== 12 October 2028 (the morning after the shadow night)
+  governed      Money is Decimal pence
+  governed      No edits to applied migrations
+  governed      request_id in every Celery task log
+  governed      PRs carry the evidence template
+  governed      Interrupts go on the ticket, never chat
+  aspirational  Dependencies come only from the mirror (72 h)
+  aspirational  Every importer ships a reconciliation fixture
+  IMITATION     Shared importer helpers change only with a reviewer
+  IMITATION     Every external call carries a timeout
+  IMITATION     Unattended sessions run in the sandbox
+  unexplained   Cancel is refused after the pivot
+  aspirational  Docs loop publishes to preview only
+  IMITATION 3, aspirational 3, governed 5, unexplained 1   coverage 42/100
+
+== 23 October 2028 (first lights-on night)
+  governed      Money is Decimal pence
+  governed      No edits to applied migrations
+  governed      request_id in every Celery task log
+  governed      PRs carry the evidence template
+  governed      Interrupts go on the ticket, never chat
+  governed      Dependencies come only from the mirror (72 h)
+  governed      Every importer ships a reconciliation fixture
+  governed      Shared importer helpers change only with a reviewer
+  governed      Every external call carries a timeout
+  governed      Unattended sessions run in the sandbox
+  governed      Cancel is refused after the pivot
+  aspirational  Docs loop publishes to preview only
+  aspirational 1, governed 11   coverage 92/100
+

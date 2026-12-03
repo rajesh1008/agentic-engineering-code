@@ -1,0 +1,6 @@
+ST-4102  matched  50  after 2 retries
+ST-4104  dead-letter   parse: MT940 :61: line has no amount
+ST-4105  matched  69  flagged: fetch_remittances: no remittance file for this statement
+ST-4107  matched  83  after 2 retries
+ST-4110  matched 102  flagged: fetch_remittances: no remittance file for this statement
+12 statements: 7 clean, 2 retried, 2 flagged, 1 dead-lettered; model calls inside classify_charges: 11

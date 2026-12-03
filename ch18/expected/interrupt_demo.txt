@@ -1,0 +1,11 @@
+process 1 (pid gone after exit): {"status": "waiting", "called": 0, "skipped": 0, "reconciled": 0, "gbp_model": 0.06}
+interrupt record, as filed on the onboarding ticket:
+    question             Sample dates are all <= 12 in both positions (e.g. 03/04/2028). Day-first or month-first?
+    options              ['A: day-first (dd/mm/yyyy), as every UK bank format so far', 'B: month-first (mm/dd/yyyy)', 'C: ask the customer for one statement from the 13th or later']
+    recommendation       C, because A is likely but a wrong guess posts every line in the wrong month
+    cost_of_wrong_guess  every backfilled line dated in the wrong month; 14 months of reversals; customer statements wrong
+    resume_state         {'node': 'detect_format', 'samples': 3}
+process 2 (after Sam's answer): {"status": "done", "called": 695, "skipped": 0, "reconciled": 0, "gbp_model": 2.92}
+    resolution: {'choice': 'C: customer sent a statement dated 14/03/2028; day-first confirmed', 'by': 'Sam'}
+    events: start intake, interrupt detect_format, resolved detect_format, resume detect_format, finished end
+    detect_format output: {'date_format': '%d/%m/%Y', 'decided_by': 'person'}

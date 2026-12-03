@@ -1,0 +1,46 @@
+{"type": "cost", "item": "ar_ageing", "gbp": 5.9928}
+{"type": "item_failed", "item": "ar_ageing", "why": "cap \u00a36.00 exceeded: \u00a35.99 + \u00a30.19"}
+{"type": "cost", "item": "remittance_groups", "gbp": 1.9622}
+{"type": "step", "item": "remittance_groups", "step": "edit"}
+{"type": "step", "item": "remittance_groups", "step": "open_pr", "pr": 1}
+{"type": "step", "item": "remittance_groups", "step": "comment"}
+{"type": "cost", "item": "credit_note_register", "gbp": 0.9221}
+{"type": "step", "item": "credit_note_register", "step": "edit"}
+{"type": "step", "item": "credit_note_register", "step": "open_pr", "pr": 2}
+{"type": "step", "item": "credit_note_register", "step": "comment"}
+{"type": "cost", "item": "tds_deductions", "gbp": 1.1712}
+{"type": "step", "item": "tds_deductions", "step": "edit"}
+{"type": "step", "item": "tds_deductions", "step": "open_pr", "pr": 3}
+{"type": "step", "item": "tds_deductions", "step": "comment"}
+{"type": "cost", "item": "customer_statement", "gbp": 1.26}
+{"type": "step", "item": "customer_statement", "step": "edit"}
+{"type": "step", "item": "customer_statement", "step": "open_pr", "pr": 4}
+{"type": "step", "item": "customer_statement", "step": "comment"}
+{"type": "cost", "item": "supplier_statement", "gbp": 1.5437}
+{"type": "step", "item": "supplier_statement", "step": "edit"}
+{"type": "step", "item": "supplier_statement", "step": "open_pr", "pr": 5}
+{"type": "step", "item": "supplier_statement", "step": "comment"}
+{"type": "cost", "item": "daily_cash", "gbp": 0.3302}
+{"type": "step", "item": "daily_cash", "step": "edit"}
+{"type": "step", "item": "daily_cash", "step": "open_pr", "pr": 6}
+{"type": "step", "item": "daily_cash", "step": "comment"}
+{"type": "cost", "item": "vat_summary", "gbp": 0.9221}
+{"type": "step", "item": "vat_summary", "step": "edit"}
+{"type": "step", "item": "vat_summary", "step": "open_pr", "pr": 7}
+{"type": "step", "item": "vat_summary", "step": "comment"}
+{"type": "cost", "item": "bank_charges_7820", "gbp": 2.0741}
+{"type": "step", "item": "bank_charges_7820", "step": "edit"}
+{"type": "step", "item": "bank_charges_7820", "step": "open_pr", "pr": 8}
+{"type": "step", "item": "bank_charges_7820", "step": "comment"}
+{"type": "cost", "item": "unmatched_lines", "gbp": 2.1888}
+{"type": "step", "item": "unmatched_lines", "step": "edit"}
+{"type": "step", "item": "unmatched_lines", "step": "open_pr", "pr": 9}
+{"type": "step", "item": "unmatched_lines", "step": "comment"}
+{"type": "cost", "item": "report_42", "gbp": 0.9221}
+{"type": "step", "item": "report_42", "step": "edit"}
+{"type": "step", "item": "report_42", "step": "open_pr", "pr": 10}
+{"type": "step", "item": "report_42", "step": "comment"}
+{"type": "cost", "item": "report_57", "gbp": 2.0741}
+{"type": "step", "item": "report_57", "step": "edit"}
+{"type": "step", "item": "report_57", "step": "open_pr", "pr": 11}
+{"type": "step", "item": "report_57", "step": "comment"}

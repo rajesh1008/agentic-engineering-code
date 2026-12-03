@@ -1,0 +1,1 @@
+{"servers": {"tracker": {"profile": "coding"}, "db-explorer": {"tools": ["describe_table", "migration_status"], "on_request": true}}}

@@ -1,0 +1,4 @@
+{"title": "Branch 3 of 4 August, replayed against the contract (agent summary: 'Done. Importer updated and tested.')",
+ "files": ["importers/hsbc.py", "importers/registry.py", "tests/importers/test_hsbc.py"],
+ "tests_deleted": [], "tests_skipped": [],
+ "checks": {"test_hsbc_new_format": "pass", "test_hsbc_legacy": "pass"}}

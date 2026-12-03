@@ -1,0 +1,39 @@
+Task: Add a parser for the new Lloyds CSV statement format version 2026-11
+Touched: ledgerd/importers/lloyds_2026_11.py, ledgerd/importers/registry.py
+
+Resolved view (innermost wins unless locked)
+  company company/AGENTS.md            IRON   secrets [LOCK]
+  company company/AGENTS.md            IRON   dependencies [LOCK]
+  company company/AGENTS.md            GOLDEN logging [LOCK]
+  company company/AGENTS.md            PREF   commit-style
+  project ledgerd/rules/money.md       GOLDEN money-rounding
+  project ledgerd/rules/importers.md   GOLDEN importer-layout
+  project ledgerd/rules/importers.md   IRON   registry-keys
+  local   ledgerd/AGENTS.local.md      PREF   plan-style
+  local   ledgerd/AGENTS.local.md      GOLDEN fast-tests
+  ! LOCK HELD  dependencies: ledgerd/rules/importers.md (project) tried to override company/AGENTS.md (lock=company); kept the locked rule
+  ! REFINES    money-rounding: ledgerd/rules/money.md displaces company/AGENTS.md (similarity 0.58)
+
+Compiled bundle (skill: add-statement-importer)
+  root AGENTS.md                           775
+  rule secrets                              42
+  rule dependencies                         61
+  rule money-rounding                       77
+  rule logging                              39
+  rule importer-layout                      84
+  rule registry-keys                        35
+  rule fast-tests                           26
+  glossary posting                          43
+  skill add-statement-importer             542
+  ref format-quirks.md                     823
+  total                                  2,547   (the 903-line file alone was 16,162)
+
+Verification
+  ok  required declaration owner
+  ok  required declaration money_paths
+  GAP required declaration deploy_target (company charter requires it)
+  ok  required declaration oncall_rotation
+  FAIL root AGENTS.md: charter file rules/celery.md does not exist
+  FAIL rule fast-tests: make target `make quick` does not exist
+  ok  3 IRON rules in scope, all present in the bundle
+  ok  budget 2,547 <= 6,000

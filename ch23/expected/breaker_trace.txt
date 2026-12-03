@@ -1,0 +1,12 @@
+09:54:00  breaker closed -> open (7/10 failed in 60 s)
+09:54:30  breaker open -> half_open (open 30 s elapsed)
+09:54:33  breaker half_open -> open (probe failed; next open 60 s)
+09:55:33  breaker open -> half_open (open 60 s elapsed)
+09:56:02  breaker half_open -> closed (3/3 probes ok)
+09:56:08  breaker closed -> open (10/10 failed in 60 s)
+09:56:38  breaker open -> half_open (open 30 s elapsed)
+   ... 32 more lines, the same two-minute cycle ...
+10:28:43  breaker half_open -> open (probe failed; next open 120 s)
+10:30:43  breaker open -> half_open (open 120 s elapsed)
+10:30:50  breaker half_open -> closed (3/3 probes ok)
+opened 20 times; sessions parked 180 times, retries refused by the budget 8, gateway waits 1132; runs failed 0

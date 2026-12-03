@@ -1,0 +1,10 @@
+test_one_trace_per_dispute_and_tree_is_whole (test_ch22.Spans.test_one_trace_per_dispute_and_tree_is_whole) ... ok
+test_semconv_names_and_required_attributes (test_ch22.Spans.test_semconv_names_and_required_attributes) ... ok
+test_waste_finder_flags_the_changes (test_ch22.Spans.test_waste_finder_flags_the_changes) ... ok
+test_waste_finder_is_quiet_on_a_clean_week (test_ch22.Spans.test_waste_finder_is_quiet_on_a_clean_week) ... ok
+test_errors_are_recorded_and_reraised (test_ch22.Tracing.test_errors_are_recorded_and_reraised) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.142s
+
+OK

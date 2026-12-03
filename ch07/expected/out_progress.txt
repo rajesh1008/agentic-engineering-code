@@ -1,0 +1,34 @@
+
+== mode: chat
+session 1: used 60/60 units, ended by window full
+session 2: used 22/60 units, ended by crash
+session 3: used 55/60 units, ended by window full
+session 4: used 55/60 units, ended by window full
+features truly passing: 6/12   believed done: 9/12
+units spent redoing finished work: 96   duplicate implementations: 10
+features rebuilt without the decision they depend on: 3
+directories under ledgerd/matching/: ['split', 'split_v2', 'split_v3', 'split_v4']
+
+-- protocol, session 3 bearings (after the crash) --
+$ pwd -> work_protocol
+$ git log --oneline -3
+de36698 F07: over-payment on a split creates a customer cre
+135aa48 F06: partial payment leaves the residual open on th
+75c48fe F05: ICICI bank charge on a split becomes an adjust
+$ git status --short
+?? ledgerd/matching/split/f08.py
+$ tail -2 PROGRESS.md
+  - decision D2: a partial payment settles invoices oldest first; the residual stays open on the oldest unpaid invoice (Tom Whitlock, Fri 4 Dec 2026, in the session)
+- S2 F07 verified: over-payment on a split creates a customer credit
+next failing feature: F08
+smoke test: PASS
+
+== mode: protocol
+session 1: used 58/60 units, ended by clean stop
+session 2: used 25/60 units, ended by crash
+session 3: used 45/60 units, ended by clean stop
+session 4: used 20/60 units, ended by end of work
+features truly passing: 12/12   believed done: 12/12
+units spent redoing finished work: 0   duplicate implementations: 0
+features rebuilt without the decision they depend on: 0
+directories under ledgerd/matching/: ['split']

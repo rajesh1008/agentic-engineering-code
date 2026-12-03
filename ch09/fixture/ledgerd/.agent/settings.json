@@ -1,0 +1,6 @@
+{"permissions": {"deny": ["Bash(git push --force*)", "Read(.env*)", "Edit(posting/migrations/*)"],
+                 "ask": ["Bash(pip install*)"]},
+ "hooks": {"SessionStart": ["python tools/bearings.py", "python tools/compile_skill.py"],
+           "PreCompact": ["python tools/reassert_money_rules.py"],
+           "Stop": ["python tools/check_handoff.py"]},
+ "compaction_threshold": 0.60}

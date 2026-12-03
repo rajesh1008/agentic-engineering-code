@@ -1,0 +1,37 @@
+process: kbg-money-path
+owner: Tom Whitlock
+oversight:
+  level: L1
+  dark_steps: []
+  gated_steps: [every_transition]
+enforcement:
+  mode: strict
+  strict_rules: [no_secrets, dependencies_via_mirror, request_id_logging, db_grant_no_ledger_writes]
+  brake: factory/BRAKE file or label factory:manual
+sandbox:
+  profile: kestrel-sbx-2027.3
+  fail_closed: yes
+bounds:
+  quota: {window_seconds: 86400, cap: 6}
+  concurrency_cap: 1
+  external_call_timeout: 120
+gates:
+  policy: deny_overrides
+  attestations: [ci_green, money_rules_loaded, reconciliation_full_suite]
+  output_schemas: [contract, build_report, verify_report]
+touchpoints:
+  - contract_approval
+  - interrupt_resolution
+  - verdict
+  - gate_escalation
+self_improvement:
+  analysis: free
+  change: signer_required
+  history: append_only_versioned
+economics:
+  ledger: per_call_units_by_process
+  rollup: weekly
+  drift_signal: cost_per_merged_item
+observability:
+  audit: append_only_hash_chained
+  dashboard_tested: production_build

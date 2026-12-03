@@ -1,0 +1,16 @@
+7 skills. Inlined into AGENTS.md: 3,683 tokens on every turn. Metadata only: 349 tokens.
+task                                                      loaded                  right?   tokens
+Add a parser for the new Lloyds CSV statement format ver  add-statement-importer  yes       1,714
+Support CAMT.053 XML statements from Wise                 add-statement-importer  yes       1,908
+Investigate why statement line 88213 was re-paired to a   investigate-rematch     yes       1,457
+Matching engine failed to pair a split payment from ICIC  investigate-rematch     yes       1,457
+Add a nullable column to the Adjustment model with a dat  write-migration         yes         613
+Change VAT rounding on credit notes to round per line in  change-money-path       yes         625
+Remove the url() deprecation from the matching app befor  django-upgrade-step     yes         513
+Session is at 58 percent and repeating itself; wrap up a  session-handoff         yes         468
+Customer 4471 disputes their balance for October; reprod  kestrel-helpers         yes         542
+Customer says Kestrel balance differs from their own boo  kestrel-helpers         yes         542
+Rename a misspelt variable in the API serializers         -                       yes         349
+Fix the typo in the README run command                    -                       yes         349
+Mean per task: 878 tokens with progressive disclosure vs 3,683 inlined (76% less). Routed correctly: 12 of 12.
+At 50 skills the metadata tier would cost about 2,493 tokens; inlining them about 26,307.

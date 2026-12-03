@@ -1,0 +1,17 @@
+{
+ "_note": "Kestrel's agent egress policy, May 2027 (fictional). Data, reviewed in kestrel-charter with two approvals.",
+ "dns": "allowlist-only",
+ "allow": [
+  {"host": "pypi.kestrel.internal", "methods": ["GET"], "why": "the package mirror; the only route to packages"},
+  {"host": "github.com", "paths": ["kestrel-ledger/"], "methods": ["GET", "POST"], "why": "our repositories only"},
+  {"host": "raw.githubusercontent.com", "methods": ["GET"], "why": "reading public docs (marks the session external)"},
+  {"host": "sandbox.bank-a.example", "methods": ["GET"], "why": "add-statement-importer skill: sample statements"}
+ ],
+ "mirror": {
+  "agent_credential": "read",
+  "remotes": ["pypi.org", "files.pythonhosted.org"],
+  "generic_remotes": false,
+  "private_prefixes": ["kestrel-", "kmoney"],
+  "min_age_hours": 72
+ }
+}

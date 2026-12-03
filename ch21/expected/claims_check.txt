@@ -1,0 +1,13 @@
+prs/pr2291_agent.md against pr-2291: 4 claims, 4 findings
+  ok   R1  Consolidates three duplicate outstanding-balance helpers into one c...  [payables/balances.py:4: def outstanding_amount(invoice, payments]
+  ok   R4  scope: 3 files touched, 0 outside the ticket's list
+  ok   R5  least sure about: Whether the ageing report rounds differently.
+  FAIL R2  No behaviour change: the three helpers computed the same thing.
+             -> contradicted: payables/proposal.py::_open_balance vs outstanding_amount differ on 26 of 73 cases
+  FAIL R1  The proposal still skips unapproved invoices and held suppliers (pa...
+             -> payables/proposal.py:9 is 'lines = []': nothing the claim talks about
+  FAIL R1  The ageing report still shows payments with the bank in their own c...
+             -> no file:line citation
+  FAIL R3  9 tests pass (python3 -m unittest).
+             -> suite at pr-2291 ran 8 tests
+verdict: NOT READY FOR REVIEW

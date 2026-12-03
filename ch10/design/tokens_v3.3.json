@@ -1,0 +1,42 @@
+{
+  "_source": "ledger-web/src/design/tokens.json (Kestrel Ledger, fictional), v3.3: adds warning",
+  "color": {
+    "ink": "#1F2933",
+    "ink-muted": "#52606D",
+    "surface": "#FFFFFF",
+    "surface-alt": "#F5F7FA",
+    "brand": "#0B6E69",
+    "brand-strong": "#08504C",
+    "on-brand": "#FFFFFF",
+    "border": "#CBD2D9",
+    "danger": "#B42318",
+    "success": "#067647",
+    "focus": "#2563EB",
+    "warning": "#B54708"
+  },
+  "space": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48
+  ],
+  "font-size": [
+    12,
+    14,
+    16,
+    20,
+    24,
+    32
+  ],
+  "radius": [
+    0,
+    4,
+    8,
+    9999
+  ],
+  "font-family": "Inter, system-ui, sans-serif"
+}

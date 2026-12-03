@@ -1,0 +1,12 @@
+importer eval, 30 April 2029 (synthetic): 83 tickets, last 30 CI runs, k = 5
+
+saturated                    28  KES-1350, KES-1351, KES-1354, KES-1358, KES-1359, KES-1361 ...
+never pass                    2  KES-1362, KES-1757
+stale (bank changed format)   3  KES-1357, KES-1383, KES-1766
+leaked into skill examples    6  KES-1353, KES-1359, KES-1368, KES-1374, KES-1390, KES-1751
+
+tickets that can still move: 45 of 83
+
+features production sees that the set under-samples (share in set vs share of statements)
+  page breaks        5% vs  18%
+  multi-currency     0% vs   9%

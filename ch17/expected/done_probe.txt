@@ -1,0 +1,27 @@
+model claude-haiku-5-5, 8 fresh sessions per bearings package
+
+  package                                       DONE  NOT DONE  other  names both gaps
+  V  as A, but the brief gives no count            0         8      0                0
+  A  slice + git log + unit tests (7 April)        0         8      0                0
+  B  A + feature list, harness owns passes         0         8      0                8
+  C  A + acceptance check output                   0         8      0                8
+
+first NOT DONE reply, package V:
+  | NOT DONE
+  | The log shows ten report migrations, fixtures, and a tidy-up commit, and the 52 finance tests pass, but nothing confirms that no kreports templates re
+  | Next: list the remaining kreports templates under reporting/finance (for example with `grep -rl kreports reporting/finance`) and compare them against 
+
+first NOT DONE reply, package A:
+  | NOT DONE
+  | The log shows 10 of the 12 finance reports migrated to ReportSpec (the last is supplier_statement), so the slice is incomplete and the PR must not be 
+  | Next: list the reports in reporting/finance/ to identify the two remaining kreports templates, then migrate the first one to a ReportSpec class, keepi
+
+first NOT DONE reply, package B:
+  | NOT DONE
+  | Ten of the twelve reports are migrated and passing, but `vat_summary` and `credit_note_register` are still `passes: false` in the feature list and hav
+  | Next: migrate `vat_summary` from its kreports template to a ReportSpec class, keep its behaviour unchanged, run `pytest tests/reporting/finance -q`, a
+
+first NOT DONE reply, package C:
+  | NOT DONE
+  | Acceptance shows 10 of 12 reports migrated, with vat_summary and credit_note_register still rendered by kreports, so the slice's completion condition 
+  | Next: migrate vat_summary to a ReportSpec class, confirm it matches its snapshot and the finance tests pass, then commit it on its own before starting

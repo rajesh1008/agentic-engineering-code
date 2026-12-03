@@ -1,0 +1,6 @@
+variant                          merged  runs    cost  wasted  max open  urllib3
+v1 as running (batch 8, cap 2)       68    78   75.90       2         2  night 6
+batch 12                             69    80   82.10       2         2  night 6
+cap 3 open PRs                       69    78   76.50       2         3  night 6
+batch 12 and cap 3                   69    80   82.90       2         2  night 6
+budget £10 a night                   67    78   76.40       2         2  night 6

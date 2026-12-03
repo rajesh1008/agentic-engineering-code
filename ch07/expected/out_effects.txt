@@ -1,0 +1,9 @@
+design                               postings dupes  held  events folded to rebuild
+checkpoint every 25 items                 234    22     0            233 of 233
+checkpoint every item                     213     1     0            212 of 212
+effect records, ledger has no keys        212     0     1            211 of 211
+effect records + idempotency key          212     0     0            212 of 212
+effects + snapshot every 50               212     0     0             12 of 212
+
+crash injected: process killed after ledger accepted item 97
+effect row left behind: [('run-4471:adj:88097', 97, 'in_flight')]

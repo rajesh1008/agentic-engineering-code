@@ -1,0 +1,10 @@
+1 card: Kestrel dispute desk | skills: ['explain_balance', 'open_dispute'] | signature ok: True
+2 client picked skill: explain_balance (from description and tags; skills carry no input schema)
+3 no token: 401 missing or unknown bearer token
+4 wrong version header: 400 unsupported A2A-Version
+5 send: task-1 ctx-1 TASK_STATE_INPUT_REQUIRED | Payment of 1,237.50 on 2 Oct is unmatched. Send the remittance advice as a data part.
+6 other tenant reads it: {'code': -32001, 'message': 'task not found'}
+7 follow-up in same context: TASK_STATE_COMPLETED | artifact: Paid 1,237.50 against 1,250.00; 12.50 is the bank charge, within limit, posted to 7820.
+8 message to a completed task: {'code': -32002, 'message': 'task is TASK_STATE_COMPLETED; terminal tasks accept no messages'}
+9 write request: task-2 ctx-1 TASK_STATE_REJECTED | This agent cannot change the ledger. Ask for open_dispute instead.
+10 method this sketch does not implement: {'code': -32601, 'message': 'method not found: ListTasks'}

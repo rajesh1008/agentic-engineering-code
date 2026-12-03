@@ -1,0 +1,36 @@
+Changes to the statement import path, 2030-01-13 to 2031-01-12: 214
+  interactive PR        104
+  factory dark merge     34
+  deps loop PR           14
+  person-only PR         18
+  config outside PR      44
+
+Can we answer the auditor's five questions? (as the records stood on Mon 13 Jan 2031)
+  field                 exact  inferred   none
+  accountable person       29        26    159
+  agent identity          181         0     33
+  reviewers               136         0     78
+  evidence of review       70       100     44
+  policy version           34         0    180
+
+Can we answer the auditor's five questions? (after reconstruction, Fri 7 Feb 2031)
+  field                 exact  inferred   none
+  accountable person      147        60      7
+  agent identity          207         0      7
+  reviewers               136         0     78
+  evidence of review       70       100     44
+  policy version           34       136     44
+
+Findings the sample raises
+  launcher approved own agent's PR                 26
+    of which the launcher was the only approver    18
+  config changes outside change control            44
+    of which made by an agent                      17
+  dark merges with no person in review             34
+    of which sampled next morning                  4
+  approvals by the most frequent approver (tom)    59 of 169
+
+Charter release in force for three sample changes (inferred from charter history)
+  IMP-001 merged 2030-04-14: kestrel-charter 2.9.0
+  IMP-002 merged 2030-11-27: kestrel-charter 2.9.0
+  IMP-004 merged 2030-06-16: kestrel-charter 2.9.0

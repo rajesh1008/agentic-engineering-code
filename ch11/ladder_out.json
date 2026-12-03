@@ -1,0 +1,193 @@
+{
+ "gates": [
+  {
+   "name": "kl007-posting-api",
+   "layer": "pre-commit",
+   "p95_s": 0.8,
+   "needs": [],
+   "run": [
+    "lint_posting_api.py",
+    "--baseline",
+    "kl007_baseline.txt",
+    "fixture/ledgerd"
+   ]
+  },
+  {
+   "name": "fitness-layers",
+   "layer": "pre-commit",
+   "p95_s": 0.9,
+   "needs": [],
+   "run": [
+    "fitness_layers.py",
+    "--baseline",
+    "fitness_baseline.txt",
+    "fixture/ledgerd"
+   ]
+  },
+  {
+   "name": "ruff",
+   "layer": "pre-commit",
+   "p95_s": 1.9,
+   "needs": []
+  },
+  {
+   "name": "no-float-money",
+   "layer": "pre-commit",
+   "p95_s": 0.6,
+   "needs": []
+  },
+  {
+   "name": "task-request-id",
+   "layer": "pre-commit",
+   "p95_s": 0.5,
+   "needs": []
+  },
+  {
+   "name": "token-lint (ledger-web)",
+   "layer": "pre-commit",
+   "p95_s": 0.9,
+   "needs": []
+  },
+  {
+   "name": "makemigrations --check",
+   "layer": "pre-commit",
+   "p95_s": 24.0,
+   "needs": [
+    "postgres"
+   ]
+  },
+  {
+   "name": "typecheck posting/ matching/",
+   "layer": "post-edit",
+   "p95_s": 4.0,
+   "needs": []
+  },
+  {
+   "name": "reconcile-diff --sample 40",
+   "layer": "post-edit",
+   "p95_s": 90.0,
+   "needs": [
+    "postgres"
+   ],
+   "accepted": "Chapter 9 sensor; runs only after edits to posting/ or matching/, about 90 s, chosen at steering on 5 Feb 2027"
+  },
+  {
+   "name": "contract-gate",
+   "layer": "ci",
+   "p95_s": 2.0,
+   "needs": [],
+   "run": [
+    "contract_gate.py"
+   ]
+  },
+  {
+   "name": "spec_compile + run_checks + drift_check",
+   "layer": "ci",
+   "p95_s": 6.0,
+   "needs": []
+  },
+  {
+   "name": "unit + integration suite",
+   "layer": "ci",
+   "p95_s": 840.0,
+   "needs": [
+    "postgres",
+    "redis"
+   ]
+  },
+  {
+   "name": "reconciliation suite",
+   "layer": "ci",
+   "p95_s": 410.0,
+   "needs": [
+    "postgres"
+   ]
+  },
+  {
+   "name": "axe-core on rendered flows",
+   "layer": "pre-merge",
+   "p95_s": 180.0,
+   "needs": [
+    "browser"
+   ]
+  },
+  {
+   "name": "approvals + evidence template",
+   "layer": "pre-merge",
+   "p95_s": 1.0,
+   "needs": []
+  },
+  {
+   "name": "tool-selection eval (80 questions)",
+   "layer": "ci",
+   "p95_s": 95.0,
+   "needs": [
+    "model"
+   ],
+   "note": "only when a tool description changes"
+  },
+  {
+   "name": "harness_map + audit_charter",
+   "layer": "scheduled",
+   "p95_s": 30.0,
+   "needs": []
+  }
+ ],
+ "budgets": {
+  "post-edit": 10,
+  "pre-commit": 30,
+  "ci": 900,
+  "pre-merge": 1800,
+  "scheduled": null
+ },
+ "weeks": [
+  {
+   "week": "2027-02-15",
+   "p95_s": 5.5,
+   "commits": 156,
+   "top": "ruff"
+  },
+  {
+   "week": "2027-02-22",
+   "p95_s": 5.8,
+   "commits": 172,
+   "top": "ruff"
+  },
+  {
+   "week": "2027-03-01",
+   "p95_s": 5.1,
+   "commits": 190,
+   "top": "ruff"
+  },
+  {
+   "week": "2027-03-08",
+   "p95_s": 6.0,
+   "commits": 156,
+   "top": "ruff"
+  },
+  {
+   "week": "2027-03-15",
+   "p95_s": 7.1,
+   "commits": 182,
+   "top": "ruff"
+  },
+  {
+   "week": "2027-03-22",
+   "p95_s": 50.3,
+   "commits": 183,
+   "top": "makemigrations-check"
+  },
+  {
+   "week": "2027-03-29",
+   "p95_s": 51.1,
+   "commits": 170,
+   "top": "makemigrations-check"
+  },
+  {
+   "week": "2027-04-05",
+   "p95_s": 6.4,
+   "commits": 183,
+   "top": "ruff"
+  }
+ ]
+}

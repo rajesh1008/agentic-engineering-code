@@ -1,0 +1,12 @@
+Synthetic fixture; 8 answerable + 8 must-abstain; edge budget 4
+method            recall complete correct-answer false-answer valid-abstain leaks mean-words
+lexical           0.781        5              5            0             8     0      13.69
+synonym_proxy     0.781        5              5            0             8     0      13.69
+fused_rrf         0.781        5              5            0             8     0      13.69
+graph             1.000        8              8            0             8     0       9.38
+Synthetic fixture; 8 answerable + 8 must-abstain; edge budget 2
+method            recall complete correct-answer false-answer valid-abstain leaks mean-words
+lexical           0.312        1              1            0             8     0       8.50
+synonym_proxy     0.312        1              1            0             8     0       8.50
+fused_rrf         0.312        1              1            0             8     0       8.50
+graph             0.812        5              5            0             8     0       6.00

@@ -1,0 +1,10 @@
+cache share < 0.5 (ticket: prompt owner)
+    first fires Thu 28 Jun 2029 15:58: cache share 0.00 over 20 calls in 30 min
+desk SLO burn: 90% of sessions <= 6 min (page: desk on-call)
+    first fires Tue 03 Jul 2029 12:52: 3 of last 6 and 5 of last 20 sessions over 6 min
+retry wait > 10% of model time (ticket: account owner)
+    first fires Tue 03 Jul 2029 11:48: retry wait 10% of model time over the last hour (13 calls)
+cost per session > 2x baseline (ticket: Rahul)
+    first fires Mon 02 Jul 2029 11:55: mean GBP 0.53 per session over last 20 (baseline 0.26)
+money-moving exception unacknowledged > 1 business hour (page: payments on-call)
+    first fires Wed 16 May 2029 09:07: 6 unacknowledged payment_against_settled_invoice flags, oldest raised Tue 18:07; 268 routine flags that week went to the digest

@@ -1,0 +1,14 @@
+=== Chapter 16 Math Verification ===
+  graham_lower_bound_s: 90.0
+  graham_list_upper_s: 125.0
+  graham_ratio_upper_s: 135.0
+  jain_unfair: 0.470588
+  jain_fair: 1.0
+  retry_amplification_factor: 64.0
+  uct_score_example: 1.659705
+
+=== Simulated Scheduling Strategy Comparison (2 workers, 10-task Kestrel DAG) ===
+  fifo               | makespan= 120.0s | q_delay= 19.5s | util=0.838 | cost=208p | ok=8 canc=2 miss=2 | jain=0.8297 | recov=1
+  critical_path_edf  | makespan= 133.0s | q_delay= 13.2s | util=0.804 | cost=214p | ok=8 canc=2 miss=0 | jain=0.8859 | recov=1
+  weighted_fair      | makespan= 134.0s | q_delay= 11.9s | util=0.750 | cost=208p | ok=8 canc=2 miss=2 | jain=0.8811 | recov=1
+  work_stealing      | makespan= 122.0s | q_delay= 20.1s | util=0.877 | cost=214p | ok=8 canc=2 miss=2 | jain=0.8052 | recov=1

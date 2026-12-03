@@ -1,0 +1,39 @@
+# lights-out.yaml for the importer line (after Johnson, Harness Engineering, Ch 57). Owner answers; kflow runs it.
+process: importer-line
+owner: Sam Okafor
+oversight:
+  level: L2
+  dark_steps: [contract_draft, build, verify, merge_new_files, deploy_shadow]
+  gated_steps: [merge_shared, switch]
+enforcement:
+  mode: strict
+  strict_rules: [no_secrets, dependencies_via_mirror, request_id_logging]
+  brake: factory/BRAKE file or label factory:manual (drops every process to L0)
+sandbox:
+  profile: kestrel-sbx-2027.3
+  fail_closed: yes
+bounds:
+  quota: {window_seconds: 86400, cap: 40}
+  concurrency_cap: 3
+  external_call_timeout: 120
+  session: Ch15 bounds (60 turns, 25 min, GBP 4)
+gates:
+  policy: deny_overrides
+  attestations: [ci_green, reconciliation_touched_parsers, shared_surface_clear, dependency_unchanged]
+  output_schemas: [contract, build_report, verify_report]
+touchpoints:
+  - contract_approval
+  - interrupt_resolution
+  - verdict
+  - gate_escalation
+self_improvement:
+  analysis: free
+  change: signer_required
+  history: append_only_versioned
+economics:
+  ledger: per_call_units_by_process
+  rollup: weekly
+  drift_signal: cost_per_merged_item
+observability:
+  audit: append_only_hash_chained
+  dashboard_tested: production_build

@@ -1,0 +1,28 @@
+== support agent (scope ledger:read) ==
+server/discover                              {"supportedVersions": ["2026-07-28"], "capabilities": {"tools": {"listChanged": false}}, "serverInfo": {"name": "kestrel-ledger", "version": "0.3.0"}}
+tools/list                                   tools: ledger_invoice_get, ledger_unmatched_explain, ledger_statement_lines_search, ledger_rematch_preview
+tools/list, old protocol version             JSON-RPC error -32022: Unsupported protocol version {"supported": ["2026-07-28"], "requested": "2025-06-18"}
+ledger_unmatched_explain INV-20417           ok  total 482300p; nearest lines: SL-09001 -1250p, SL-00214 -31404p, SL-00236 -47141p
+ledger_invoice_get inv20417                  isError=true
+    [ledger_invoice_get] Invalid argument 'invoice_id': must match ^INV-\d{5}$, for example INV-20417. Got: "inv20417".
+    Nothing was searched or changed.
+statement search, two mistakes               isError=true
+    [ledger_statement_lines_search] Invalid argument 'date_from': must be a date in YYYY-MM-DD format, for example 2026-12-21. Got: "21/12/2026".
+    [ledger_statement_lines_search] Invalid argument 'limit': at most 50. Use next_cursor to page through more results. Got: 500.
+    Nothing was searched or changed.
+statement search, fixed                      ok  20 of 25 lines, next_cursor='20', has_more=True
+ledger_rematch_apply (not granted)           JSON-RPC error -32602: Unknown tool: ledger_rematch_apply
+malformed line                               JSON-RPC error -32700: Parse error
+
+== operator session (scopes ledger:read, ledger:rematch) ==
+tools/list                                   tools: ledger_invoice_get, ledger_unmatched_explain, ledger_statement_lines_search, ledger_rematch_preview, ledger_rematch_apply
+ledger_rematch_preview C0412                 ok  {"preview_id":"PV-1d0c0000","would_create":8,"would_reverse":1,"changed":false}
+ledger_rematch_apply, no key                 isError=true
+    [ledger_rematch_apply] Missing required argument 'idempotency_key'.
+    Nothing was changed.
+ledger_rematch_apply, key K1                 ok  {"posted":8,"reversed":1,"preview_id":"PV-1d0c0000","replayed":false}
+same call again (a retry after a timeout)    ok  {"posted":8,"reversed":1,"preview_id":"PV-1d0c0000","replayed":true}
+
+audit_support.jsonl: 5 tool calls, 3 returned isError; last: {"args": {"idempotency_key": "KES-611-c0412-a", "preview_id": "PV-1d0c0000"}, "error": ["unknown_tool"], "isError": true, "seq": 4, "tool": "ledger_rematch_apply"}
+
+audit_operator.jsonl: 4 tool calls, 1 returned isError; last: {"args": {"idempotency_key": "KES-611-c0412-a", "preview_id": "PV-1d0c0000"}, "error": null, "isError": false, "seq": 3, "tool": "ledger_rematch_apply"}

@@ -1,0 +1,15 @@
+full skill: pass@1 0.75 on 48 tickets, k = 5
+
+A/A (full vs full, new seeds)                       +0.013  [-0.058, +0.088]  noise floor
+
+line removed                                          lift  95% interval      true tokens  reading
+L1 read the separator from the header               +0.021  [-0.058, +0.100] +0.00     38  within noise
+L2 run the guess on both samples, fix what fails    +0.100  [+0.017, +0.183] +0.11     61  earns its place
+L3 DR/CR flags carry the sign                       +0.038  [-0.037, +0.117] +0.05     44  within noise
+L4n prefer ISO 8601 if ambiguous, separators only   +0.004  [-0.071, +0.083] +0.02     35  within noise
+L5 stop at blank line only if samples show a footer +0.046  [-0.021, +0.113] +0.02     52  within noise
+L6 use the shared amount parser                     +0.008  [-0.067, +0.088] +0.01     31  within noise
+L7 write the parser's tests first                   +0.100  [+0.021, +0.179] +0.02     27  earns its place
+L4 (27 Feb wording) instead of L4n                  +0.029  [-0.075, +0.129] -0.05     29  within noise
+
+slice yyyymmdd (4 tickets): full 0.85, 27 Feb wording 0.25

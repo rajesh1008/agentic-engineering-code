@@ -1,0 +1,7 @@
+615 logged lines (75 decisions/corrections); 60 questions: 30 stored, 15 changed later, 15 never recorded
+
+strategy  correct  stale  invented  abstained  (on never)  tokens/q
+summary        27      0         0         33  (15/15)          772
+similar        29     15        16          0  (0/15)            65
+grep           41      0         0         19  (15/15)          136
+notes          40      0         0         20  (15/15)           24

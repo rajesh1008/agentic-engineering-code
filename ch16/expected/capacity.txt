@@ -1,0 +1,12 @@
+15 nights, 78 passable releases; v0 and v1 as in Listing 16.4, review capacity varied
+
+approvals/day | v0 merged  open  wasted   runs     cost  urllib3 | v1 merged  open  wasted  runs    cost  urllib3
+            1 |         0    72      14    831   637.65       no |        42     1       1    57   47.40  night 7
+            2 |        15    57       0    726   600.90       no |        68     0       0    78   75.90  night 6
+            3 |        15    57      14    726   600.90       no |        68     0       1    78   75.90  night 6
+            4 |        15    57      28    726   600.90       no |        68     0       2    78   75.90  night 6
+            5 |        15    57      42    726   600.90       no |        68     0       2    78   75.90  night 6
+            8 |        15    57      84    726   600.90       no |        68     0       2    78   75.90  night 6
+           10 |        15    57     112    726   600.90       no |        68     0       2    78   75.90  night 6
+           15 |        15    57     182    726   600.90       no |        68     0       2    78   75.90  night 6
+           20 |        15    57     252    726   600.90       no |        68     0       2    78   75.90  night 6

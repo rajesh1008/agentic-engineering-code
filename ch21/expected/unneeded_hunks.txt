@@ -1,0 +1,14 @@
+pr-2297: KES-1470: hold suppliers whose bank details changed
+suite at head: Ran 10 tests in 0.000s OK; test files in the patch: 1 (not reverted)
+
+hunk             first added line                                 suite w/o it  verdict
+ageing.py:12     total = 0                                        pass          unneeded: cosmetic
+balances.py:22   def format_sort_code(raw):                       pass          unneeded: dead (no callers)
+models.py:19     @dataclass(frozen=True)                          FAIL          needed
+proposal.py:3    from datetime import date                        FAIL          needed
+proposal.py:5    MAX_LINES = 1000                                 pass          unneeded: BEHAVIOUR (proposal_lines, proposal_total change)
+proposal.py:14   HOLD_DAYS = 14                                   FAIL          needed
+proposal.py:29   if not inv.approved or inv.supplier in held:     FAIL          needed
+proposal.py:38   return sum(line[2] for line in lines)            pass          unneeded: cosmetic
+
+summary: 4 needed, 1 unneeded: BEHAVIOUR, 2 unneeded: cosmetic, 1 unneeded: dead

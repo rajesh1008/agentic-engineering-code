@@ -1,0 +1,6 @@
+2000 open_dispute requests; process killed at a random point in ~3% of them (seed 23)
+design                disputes  never worked  ghost work  worked twice  repeats skipped
+write-then-publish        2000            29           0             0                0
+publish-then-write        1971             0          29             0                0
+outbox, no inbox          2000             0           0            30                0
+outbox + inbox            2000             0           0             0               30

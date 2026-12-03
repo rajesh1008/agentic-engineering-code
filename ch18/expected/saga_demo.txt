@@ -1,0 +1,31 @@
+A: verify fails before the pivot -> status compensated
+    failed           verify       ledger £1,534,727.90 vs last CSV statement £1,536,402.67 (gap £1,674.77); duplicates 0
+    compensated      backfill     reverse_lines
+    compensated      expand_feed  disable_feed
+    saga_compensated verify       
+    ledger: feeds live 0 shadow 0 disabled 1; csv on; rows 4,818, active lines 0; balance £0.00; matches 0; emails 0
+B: verify fails, ledger 503 twice while undoing -> status compensated
+    failed           verify       ledger £1,534,727.90 vs last CSV statement £1,536,402.67 (gap £1,674.77); duplicates 0
+    transient        backfill     reverse_line: 503 from ledger
+    transient        backfill     reverse_line: 503 from ledger
+    compensated      backfill     reverse_lines
+    compensated      expand_feed  disable_feed
+    saga_compensated verify       
+    ledger: feeds live 0 shadow 0 disabled 1; csv on; rows 4,818, active lines 0; balance £0.00; matches 0; emails 0
+C: verify fails, ledger refuses to disable the feed -> status stuck
+    failed           verify       ledger £1,534,727.90 vs last CSV statement £1,536,402.67 (gap £1,674.77); duplicates 0
+    compensated      backfill     reverse_lines
+    stuck            expand_feed  disable_feed: refused by ledger
+    dead letter: {'node': 'expand_feed', 'compensation': 'disable_feed', 'error': 'disable_feed: refused by ledger', 'action': 'a person must finish this undo by hand; the run will not guess'}
+    ledger: feeds live 0 shadow 1 disabled 0; csv on; rows 4,818, active lines 0; balance £0.00; matches 0; emails 0
+D: rematch fails after the pivot -> status parked
+    failed           rematch      month-end freeze: no bulk matching in the last two working days
+    parked           rematch      
+    dead letter: {'node': 'rematch', 'error': 'month-end freeze: no bulk matching in the last two working days', 'action': 'fix the cause, then resume forward'}
+    ledger: feeds live 1 shadow 0 disabled 0; csv off; rows 2,412, active lines 2,412; balance £1,536,402.67; matches 0; emails 1
+  D: freeze lifted on 3 July, resumed forward -> done
+    failed           rematch      month-end freeze: no bulk matching in the last two working days
+    parked           rematch      
+    unparked         rematch      Priyanka
+    finished         end          
+    ledger: feeds live 1 shadow 0 disabled 0; csv off; rows 2,412, active lines 2,412; balance £1,536,402.67; matches 380; emails 2

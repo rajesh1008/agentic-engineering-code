@@ -1,0 +1,20 @@
+samples/kes412_ticket.md  score 30/100  (16 words, 7 issues)
+   - missing section: outcome
+   - missing section: signal
+   - missing section: scope in
+   - missing section: scope out
+   - missing section: acceptance criteria
+   - missing section: risk surface
+   - missing section: open questions
+
+samples/kes412_draft.md  score 62/100  (108 words, 7 issues)
+   - unfalsifiable criterion: 'The importer works correctly with the new format.'
+   - unfalsifiable criterion: 'Import is fast enough for large statements.'
+   - criterion can pass without solving the problem: 'All tests pass.'
+   - Fact without a pointer (really an Assumption): 'Fact: four customers emailed support about failed HSBC uploa'
+   - untagged claim in signal: 'HSBC changed the export format, apparently in July.'
+   - risk names no place to look: 'Could affect other importers.'
+   - open question without a default: 'Should we keep supporting the old format?'
+
+samples/kes412_contract.md  score 100/100  (243 words, 0 issues)
+

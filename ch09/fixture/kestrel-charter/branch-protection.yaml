@@ -1,0 +1,1 @@
+ledgerd: {required_checks: [lint, unit, reconciliation, charter-audit], approvals: 1, money_paths_approvals: 2}

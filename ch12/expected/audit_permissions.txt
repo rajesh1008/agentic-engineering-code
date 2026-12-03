@@ -1,0 +1,9 @@
+fixture/session_3may.json: 7 findings
+  HIGH read rules guard the read tool only; the shell can `cat` the same files (no OS sandbox)
+  HIGH egress open: any process can reach any host (Bash(curl*), WebFetch(*) pre-approved)
+  HIGH credential `github` reachable by the agent: personal token in ~/.config/gh (all of Divya's repos and orgs)
+  HIGH credential `ledger_staging` reachable by the agent: .env.staging in the working tree (LEDGER_TOKEN, scope ledger:rematch)
+  MED  a secret file sits inside the workspace the agent is meant to read
+  MED  11 approvals in the last hour: a prompt that frequent is a rubber stamp
+  LOW  no canary: a leak would be silent
+fixture/session_may.json: 0 findings

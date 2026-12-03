@@ -1,0 +1,28 @@
+agent              granted  used  flags
+deps-loop                8     7  3
+                                  [functionality] actions.write granted, never used
+                                  [functionality] shell is open-ended (902 calls); narrow to a list of named commands
+                                  [functionality] fetch_url is open-ended (57 calls); narrow to allowlisted hosts only
+docs-loop                4     4  1
+                                  [functionality] shell is open-ended (75 calls); narrow to a list of named commands
+cleanup-loop             5     5  1
+                                  [autonomy] branch.delete used 14 times with no approval step
+kbg-nightly              6     6  1
+                                  [functionality] shell is open-ended (1310 calls); narrow to a list of named commands
+dispute-desk             7     5  3
+                                  [autonomy] email.send granted, never used
+                                  [functionality] ledger.read.all_tenants granted, never used
+                                  [permissions] ledger.read.all_tenants granted beside a tenant-scoped read
+support-agent            6     5  3
+                                  [functionality] fetch_url is open-ended (310 calls); narrow to allowlisted hosts only
+                                  [autonomy] account.update_contact granted, never used
+                                  [permissions] identity reads every tenant; should act in the requesting customer's context
+onboarding-chain         6     6  1
+                                  [functionality] shell is open-ended (260 calls); narrow to a list of named commands
+reviewer-agent           4     3  1
+                                  [autonomy] pr.approve granted, never used
+shadow-explainer         2     0  1
+                                  [functionality] no use in 30 days: retire the identity, not just the agent
+
+capabilities granted 48, used in 30 days 41 (85%)
+flags by root cause: functionality 9, permissions 2, autonomy 4

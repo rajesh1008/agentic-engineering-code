@@ -1,0 +1,8 @@
+{"server": "browser", "tools": [
+ {"name": "navigate", "description": "Open a URL in a headless browser and wait for the page to load. Returns the final URL and page title."},
+ {"name": "screenshot", "description": "Take a screenshot of the current page or of an element selected by CSS selector, returned as an image."},
+ {"name": "click", "description": "Click the element matching a CSS selector or visible text. Waits for navigation if the click triggers one."},
+ {"name": "type", "description": "Type text into the input matching a CSS selector, optionally pressing Enter afterwards."},
+ {"name": "get_text", "description": "Return the visible text of the page or of a selected element, with layout whitespace collapsed."},
+ {"name": "evaluate", "description": "Run a JavaScript expression in the page context and return the JSON-serialisable result."}
+]}

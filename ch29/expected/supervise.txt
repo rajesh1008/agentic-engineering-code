@@ -1,0 +1,31 @@
+importer features (solo)
+  agents  merged/day  day used*  agents waiting  rework/day  approvals without understanding
+       1         2.3         25%              0%         0.0            0.0%
+       2         4.2         51%              5%         0.2            0.0%
+       3         5.5         76%             12%         0.6            0.0%
+       4         6.8         92%             21%         1.2            8.3%
+       5         7.5        101%             28%         1.9           27.7%
+       6         8.2        105%             35%         2.2           53.5%
+       7         8.4        108%             42%         3.0           80.6%
+  limit (unread <= 5%, next agent adds >= 0.5 merged/day): 3
+
+deps and docs (autopilot)
+  agents  merged/day  day used*  agents waiting  rework/day  approvals without understanding
+       1         7.2         10%              0%         0.0            0.0%
+       2        13.1         20%              1%         0.2            0.0%
+       3        20.0         34%              1%         0.5            0.0%
+       4        25.8         49%              3%         0.9            0.5%
+       5        31.2         64%              5%         1.1            2.6%
+       6        35.4         78%              9%         1.6            7.8%
+       7        37.9         89%             14%         2.2           20.9%
+  limit (unread <= 5%, next agent adds >= 0.5 merged/day): 5
+
+* share of a 7-hour supervised day spent switching and reviewing; over 100% means reviews ran past the day
+
+Divya's trail, 12 weeks to Fri 28 Mar 2031 (synthetic): approvals by agents in flight that day
+  in flight  days  approvals  under 4 min  median review
+          1     2          4           0%       11.5 min
+          2    19         76           3%       10.1 min
+          3    24        144           1%       10.3 min
+          4    10         80           6%        8.5 min
+          5     5         55          31%        5.2 min

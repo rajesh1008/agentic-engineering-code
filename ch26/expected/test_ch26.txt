@@ -1,0 +1,16 @@
+test_budget_throws (test_ch26.Ch26.test_budget_throws) ... ok
+test_cache_multipliers (test_ch26.Ch26.test_cache_multipliers) ... ok
+test_distillation_needs_large_volume (test_ch26.Ch26.test_distillation_needs_large_volume) ... ok
+test_ladder_beats_static_table_on_correctness (test_ch26.Ch26.test_ladder_beats_static_table_on_correctness) ... ok
+test_ladder_trades_tail_latency_for_correctness (test_ch26.Ch26.test_ladder_trades_tail_latency_for_correctness) ... ok
+test_ledger_reconciles_with_residual (test_ch26.Ch26.test_ledger_reconciles_with_residual) ... ok
+test_procurement_winner_and_flip (test_ch26.Ch26.test_procurement_winner_and_flip) ... ok
+test_session_tail_and_cap (test_ch26.Ch26.test_session_tail_and_cap) ... ok
+test_slice_floor_blocks_adoption (test_ch26.Ch26.test_slice_floor_blocks_adoption) ... ok
+test_timestamp_in_prefix_costs_more_than_no_cache (test_ch26.Ch26.test_timestamp_in_prefix_costs_more_than_no_cache) ... ok
+test_unit_forecast_reconciles_and_trend_diverges (test_ch26.Ch26.test_unit_forecast_reconciles_and_trend_diverges) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.139s
+
+OK

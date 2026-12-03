@@ -1,0 +1,7 @@
+# path glob                          approvals  must include
+matching/spec/**                     2          tom
+posting/spec/**                      2          tom
+kestrel-charter/profiles/**          2          anjali
+kestrel-ledger/tool-safety-matrix.csv 2         anjali
+kestrel-ledger/server.py             1          -
+**                                   1          -

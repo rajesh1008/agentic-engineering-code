@@ -1,0 +1,11 @@
+  ok  desk-v41: 5 prefixes in 1393 calls; cache share 0.73
+PREFIX_CHURN  first seen Thu 28 Jun 2029 15:33  -> desk prompt template (Divya)
+      desk-v42: 4290 distinct prompt prefixes in 4292 calls across 5 agents; cache share 0.00
+PAGINATION_THRASH  first seen Mon 02 Jul 2029 10:22  -> ledger tool wrapper (Rahul)
+      ledger_lines page_size 200 -> 50; pages per session 2.3 -> 10.0 (max 11 -> 48); each page is one more ledger-reader model call over a longer history
+RATE_LIMIT_CONTENTION  first seen Mon 02 Jul 2029  -> vendor account and loop schedules (Rahul + Anjali)
+      retry wait share of model time 09-14: 0% (baseline)
+      retry wait share of model time 14-19: 0% (baseline)
+      retry wait share of model time 09-14: 25% (incident)
+      retry wait share of model time 14-19: 30% (incident)
+      account load 09-19, uncached tokens/min: kestrel-desk baseline 1k; kestrel-other baseline 60k; kestrel-desk incident 8k; kestrel-other incident 347k

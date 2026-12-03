@@ -1,0 +1,35 @@
+--- today (main)
+drift check: spec 2.0.0, 6 rules, 10 scenarios, 6 decisions
+  linked: every rule and decision traced, every scenario compiled and current
+    exit 0
+--- change 1: boundary scenario added, version bumped, tests not recompiled
+drift check: spec 2.1.0, 6 rules, 11 scenarios, 6 decisions
+  stale       generated tests are for spec 2.0.0; spec is 2.1.0
+  uncompiled  MR-02c is in the spec but has no generated test
+  2 finding(s)
+    exit 1
+--- change 2: MR-07 added to the spec
+drift check: spec 2.1.0, 7 rules, 11 scenarios, 6 decisions
+  stale       generated tests are for spec 2.0.0; spec is 2.1.0
+  uncompiled  MR-02c is in the spec but has no generated test
+  unexampled  MR-07 has no scenario, so nothing tests it
+  untraced    MR-07 has no '# spec:' tag in impl/final.py
+  4 finding(s)
+    exit 1
+--- change 3: MR-04 tag dropped in a code tidy
+drift check: spec 2.1.0, 7 rules, 11 scenarios, 6 decisions
+  stale       generated tests are for spec 2.0.0; spec is 2.1.0
+  uncompiled  MR-02c is in the spec but has no generated test
+  unexampled  MR-07 has no scenario, so nothing tests it
+  untraced    MR-04 has no '# spec:' tag in impl/final.py
+  untraced    MR-07 has no '# spec:' tag in impl/final.py
+  5 finding(s)
+    exit 1
+--- after recompiling the tests
+drift check: spec 2.1.0, 7 rules, 11 scenarios, 6 decisions
+  unexampled  MR-07 has no scenario, so nothing tests it
+  untraced    MR-04 has no '# spec:' tag in impl/final.py
+  untraced    MR-07 has no '# spec:' tag in impl/final.py
+  3 finding(s)
+    exit 1
+--- recompiled tests against impl/final.py: Ran 11 tests in 0.000s OK

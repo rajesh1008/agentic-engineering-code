@@ -1,0 +1,30 @@
+{
+ "prose": {
+  "examples_failed": [
+   "MR-03a",
+   "MR-03b",
+   "MR-03c",
+   "MR-06a"
+  ],
+  "examples_run": 10,
+  "invariants": {
+   "I-2": 302,
+   "I-5": 52,
+   "I-6": 133
+  }
+ },
+ "examples": {
+  "examples_failed": [],
+  "examples_run": 10,
+  "invariants": {
+   "I-5": 52,
+   "I-1": 268,
+   "I-6": 16
+  }
+ },
+ "final": {
+  "examples_failed": [],
+  "examples_run": 10,
+  "invariants": {}
+ }
+}

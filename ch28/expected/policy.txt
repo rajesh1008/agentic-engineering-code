@@ -1,0 +1,15 @@
+Policy kestrel-charter 3.1.0 / policies/actions.yaml: 12 rules
+Policy tests: 10/10 passed
+
+Sample decisions
+  divya                        pr.approve      PR#3102                -> deny  L0 (P11)
+  tom                          pr.approve      PR#3102                -> allow L2 (P12)
+  agent:desk:7 for C1092:u1    payrun.approve  payables:C1092:w3      -> deny  L0 (P10)
+  C1092:u2                     payrun.approve  payables:C1092:w3      -> allow L1 (P09)
+  agent:onboard:3 for sam      config.write    registry:format/C1188  -> allow L1 (P04)
+
+Segregation of duties on 480 synthetic pay runs (40 customers x 12 weeks)
+  per-conversation check (same chat, same principal) flags: 27
+  principal-keyed check (same human, any chat, agent or not) flags: 142
+    of which customers with a single finance user (needs a second approver or a recorded waiver): 120
+    of which customers with two or more users, missed by the per-conversation check: 18 of 22

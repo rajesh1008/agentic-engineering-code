@@ -1,0 +1,592 @@
+[
+ {
+  "name": "divya: AGENTS.local.md",
+  "kind": "guide",
+  "layer": "personal",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "home/divya/.agent/AGENTS.local.md",
+  "note": ""
+ },
+ {
+  "name": "rahul: defaultMode=bypassPermissions",
+  "kind": "guard",
+  "layer": "personal",
+  "lever": "output",
+  "when": "session",
+  "mode": "computational",
+  "src": "home/rahul/.agent/settings.json",
+  "note": "LOOSENS"
+ },
+ {
+  "name": "branch protection (required checks, 2 approvals on money paths)",
+  "kind": "check",
+  "layer": "policy",
+  "lever": "output",
+  "when": "CI",
+  "mode": "computational",
+  "src": "kestrel-charter/branch-protection.yaml",
+  "note": ""
+ },
+ {
+  "name": "company rule 1 (locked): no secrets in prompts, tool output or lo",
+  "kind": "guard",
+  "layer": "policy",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "kestrel-charter/company-rules.md",
+  "note": ""
+ },
+ {
+  "name": "company rule 2 (locked): new dependencies need two approvals; pri",
+  "kind": "guard",
+  "layer": "policy",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "kestrel-charter/company-rules.md",
+  "note": ""
+ },
+ {
+  "name": "company rule 3 (locked): every service logs request_id.",
+  "kind": "guard",
+  "layer": "policy",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "kestrel-charter/company-rules.md",
+  "note": ""
+ },
+ {
+  "name": "company rule 4: every repo declares owner, money_paths, ",
+  "kind": "guard",
+  "layer": "policy",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "kestrel-charter/company-rules.md",
+  "note": ""
+ },
+ {
+  "name": "company rule 5: agents never merge.",
+  "kind": "guard",
+  "layer": "policy",
+  "lever": "output",
+  "when": "session",
+  "mode": "inferential",
+  "src": "kestrel-charter/company-rules.md",
+  "note": ""
+ },
+ {
+  "name": "tool-safety matrix",
+  "kind": "guard",
+  "layer": "policy",
+  "lever": "output",
+  "when": "session",
+  "mode": "inferential",
+  "src": "kestrel-charter/tool-safety-matrix.csv",
+  "note": ""
+ },
+ {
+  "name": "gateway pins + definition snapshots",
+  "kind": "guard",
+  "layer": "policy",
+  "lever": "input",
+  "when": "session",
+  "mode": "computational",
+  "src": "kestrel-charter/gateway/pins.yaml",
+  "note": ""
+ },
+ {
+  "name": "tool profile coding",
+  "kind": "guard",
+  "layer": "policy",
+  "lever": "input",
+  "when": "session",
+  "mode": "computational",
+  "src": "kestrel-charter/profiles/coding.yaml",
+  "note": ""
+ },
+ {
+  "name": "tool profile operator",
+  "kind": "guard",
+  "layer": "policy",
+  "lever": "input",
+  "when": "session",
+  "mode": "computational",
+  "src": "kestrel-charter/profiles/operator.yaml",
+  "note": ""
+ },
+ {
+  "name": "profile operator: person approves applies",
+  "kind": "guard",
+  "layer": "policy",
+  "lever": "output",
+  "when": "session",
+  "mode": "inferential",
+  "src": "kestrel-charter/profiles/operator.yaml",
+  "note": ""
+ },
+ {
+  "name": "tool profile support",
+  "kind": "guard",
+  "layer": "policy",
+  "lever": "input",
+  "when": "session",
+  "mode": "computational",
+  "src": "kestrel-charter/profiles/support.yaml",
+  "note": ""
+ },
+ {
+  "name": "pre-commit ruff",
+  "kind": "check",
+  "layer": "repo",
+  "lever": "output",
+  "when": "pre-commit",
+  "mode": "computational",
+  "src": "ledgerd/.pre-commit-config.yaml",
+  "note": "3 s"
+ },
+ {
+  "name": "pre-commit migrations-applied",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "output",
+  "when": "pre-commit",
+  "mode": "computational",
+  "src": "ledgerd/.pre-commit-config.yaml",
+  "note": "refuses edits to files in MIGRATIONS_APPLIED.txt"
+ },
+ {
+  "name": "pre-commit no-float-money",
+  "kind": "check",
+  "layer": "repo",
+  "lever": "output",
+  "when": "pre-commit",
+  "mode": "computational",
+  "src": "ledgerd/.pre-commit-config.yaml",
+  "note": "custom lint, 2 s"
+ },
+ {
+  "name": "AGENTS.md (root map)",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/AGENTS.md",
+  "note": ""
+ },
+ {
+  "name": "glossary.md",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/glossary.md",
+  "note": ""
+ },
+ {
+  "name": "MCP config (trimmed tracker, 2-tool db explorer)",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "computational",
+  "src": "ledgerd/.agent/mcp.json",
+  "note": ""
+ },
+ {
+  "name": "deny Bash(git push --force*)",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "output",
+  "when": "session",
+  "mode": "computational",
+  "src": "ledgerd/.agent/settings.json",
+  "note": ""
+ },
+ {
+  "name": "deny Read(.env*)",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "output",
+  "when": "session",
+  "mode": "computational",
+  "src": "ledgerd/.agent/settings.json",
+  "note": ""
+ },
+ {
+  "name": "deny Edit(posting/migrations/*)",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "output",
+  "when": "session",
+  "mode": "computational",
+  "src": "ledgerd/.agent/settings.json",
+  "note": ""
+ },
+ {
+  "name": "ask Bash(pip install*)",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "output",
+  "when": "session",
+  "mode": "computational",
+  "src": "ledgerd/.agent/settings.json",
+  "note": ""
+ },
+ {
+  "name": "hook SessionStart: bearings",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "computational",
+  "src": "ledgerd/.agent/settings.json",
+  "note": ""
+ },
+ {
+  "name": "hook SessionStart: compile_skill",
+  "kind": "check",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "computational",
+  "src": "ledgerd/.agent/settings.json",
+  "note": ""
+ },
+ {
+  "name": "hook PreCompact: reassert_money_rules",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "computational",
+  "src": "ledgerd/.agent/settings.json",
+  "note": ""
+ },
+ {
+  "name": "hook Stop: check_handoff",
+  "kind": "check",
+  "layer": "repo",
+  "lever": "recovery",
+  "when": "session",
+  "mode": "computational",
+  "src": "ledgerd/.agent/settings.json",
+  "note": ""
+ },
+ {
+  "name": "compaction at 60%",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "computational",
+  "src": "ledgerd/.agent/settings.json",
+  "note": ""
+ },
+ {
+  "name": "PR evidence template (5 fields)",
+  "kind": "check",
+  "layer": "contracts",
+  "lever": "output",
+  "when": "review",
+  "mode": "inferential",
+  "src": "ledgerd/.github/pull_request_template.md",
+  "note": ""
+ },
+ {
+  "name": "CI lint",
+  "kind": "check",
+  "layer": "repo",
+  "lever": "output",
+  "when": "CI",
+  "mode": "computational",
+  "src": "ledgerd/.github/workflows/ci.yml",
+  "note": "ruff check . && python tools/lint_no_float_money.py && pytho"
+ },
+ {
+  "name": "CI unit",
+  "kind": "check",
+  "layer": "repo",
+  "lever": "output",
+  "when": "CI",
+  "mode": "computational",
+  "src": "ledgerd/.github/workflows/ci.yml",
+  "note": "38 min, ~6% flaky"
+ },
+ {
+  "name": "CI reconciliation",
+  "kind": "check",
+  "layer": "repo",
+  "lever": "output",
+  "when": "CI",
+  "mode": "computational",
+  "src": "ledgerd/.github/workflows/ci.yml",
+  "note": "1,140 anonymised statements"
+ },
+ {
+  "name": "CI charter-audit",
+  "kind": "check",
+  "layer": "repo",
+  "lever": "output",
+  "when": "CI",
+  "mode": "computational",
+  "src": "ledgerd/.github/workflows/ci.yml",
+  "note": "python tools/audit_charter.py"
+ },
+ {
+  "name": "CI tool-eval",
+  "kind": "check",
+  "layer": "repo",
+  "lever": "output",
+  "when": "CI",
+  "mode": "computational",
+  "src": "ledgerd/.github/workflows/ci.yml",
+  "note": "python tools/tool_eval.py --profile support"
+ },
+ {
+  "name": "ADR-0004-money-is-decimal-pence",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "on request",
+  "mode": "inferential",
+  "src": "ledgerd/docs/adr/ADR-0004-money-is-decimal-pence.md",
+  "note": ""
+ },
+ {
+  "name": "ADR-0007-remittance-groups",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "on request",
+  "mode": "inferential",
+  "src": "ledgerd/docs/adr/ADR-0007-remittance-groups.md",
+  "note": ""
+ },
+ {
+  "name": "escaped_defects.csv",
+  "kind": "sensor",
+  "layer": "repo",
+  "lever": "recovery",
+  "when": "monthly",
+  "mode": "inferential",
+  "src": "ledgerd/ops/escaped_defects.csv",
+  "note": ""
+ },
+ {
+  "name": "weekly_drift_report.md",
+  "kind": "sensor",
+  "layer": "repo",
+  "lever": "recovery",
+  "when": "weekly",
+  "mode": "inferential",
+  "src": "ledgerd/ops/weekly_drift_report.md",
+  "note": ""
+ },
+ {
+  "name": "importers.md GOLDEN: one importer per bank format; copy importers/r",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/rules/importers.md",
+  "note": ""
+ },
+ {
+  "name": "matching.md IRON: re-match writes need an idempotency key run-id",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/rules/matching.md",
+  "note": "enforced-by=test:test_rematch_idempotent"
+ },
+ {
+  "name": "matching.md GOLDEN: explain a non-match before changing tolerance.",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/rules/matching.md",
+  "note": ""
+ },
+ {
+  "name": "migrations.md IRON: never edit an applied migration.",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/rules/migrations.md",
+  "note": "enforced-by=hook:migrations-applied"
+ },
+ {
+  "name": "migrations.md GOLDEN: one migration per PR; name it after the ticket",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/rules/migrations.md",
+  "note": ""
+ },
+ {
+  "name": "money.md IRON: money is Decimal pence; never float.",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/rules/money.md",
+  "note": "enforced-by=lint:no-float-money"
+ },
+ {
+  "name": "money.md IRON: VAT rounds per line, half-up.",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/rules/money.md",
+  "note": "enforced-by=test:test_vat_rounding"
+ },
+ {
+  "name": "money.md IRON: ICICI bank charges post as an adjustment to 78",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/rules/money.md",
+  "note": "UNENFORCED"
+ },
+ {
+  "name": "money.md GOLDEN: prefer money.quantize() over local rounding he",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/rules/money.md",
+  "note": ""
+ },
+ {
+  "name": "tasks.md IRON: Celery tasks must be idempotent and carry requ",
+  "kind": "guard",
+  "layer": "repo",
+  "lever": "input",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/rules/tasks.md",
+  "note": "enforced-by=lint:task-request-id"
+ },
+ {
+  "name": "skill add-statement-importer",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "on request",
+  "mode": "inferential",
+  "src": "ledgerd/skills/add-statement-importer/SKILL.md",
+  "note": ""
+ },
+ {
+  "name": "skill change-money-path",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "on request",
+  "mode": "inferential",
+  "src": "ledgerd/skills/change-money-path/SKILL.md",
+  "note": ""
+ },
+ {
+  "name": "skill django-upgrade-step",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "on request",
+  "mode": "inferential",
+  "src": "ledgerd/skills/django-upgrade-step/SKILL.md",
+  "note": ""
+ },
+ {
+  "name": "skill investigate-rematch",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "recovery",
+  "when": "on request",
+  "mode": "inferential",
+  "src": "ledgerd/skills/investigate-rematch/SKILL.md",
+  "note": ""
+ },
+ {
+  "name": "skill reproduce-disputed-balance",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "on request",
+  "mode": "inferential",
+  "src": "ledgerd/skills/reproduce-disputed-balance/SKILL.md",
+  "note": ""
+ },
+ {
+  "name": "skill session-handoff",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "recovery",
+  "when": "on request",
+  "mode": "inferential",
+  "src": "ledgerd/skills/session-handoff/SKILL.md",
+  "note": ""
+ },
+ {
+  "name": "skill start-ticket",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "on request",
+  "mode": "inferential",
+  "src": "ledgerd/skills/start-ticket/SKILL.md",
+  "note": ""
+ },
+ {
+  "name": "skill write-migration",
+  "kind": "guide",
+  "layer": "repo",
+  "lever": "input",
+  "when": "on request",
+  "mode": "inferential",
+  "src": "ledgerd/skills/write-migration/SKILL.md",
+  "note": ""
+ },
+ {
+  "name": "KES-640 PROGRESS.md",
+  "kind": "guide",
+  "layer": "contracts",
+  "lever": "recovery",
+  "when": "session",
+  "mode": "inferential",
+  "src": "ledgerd/work/KES-640/PROGRESS.md",
+  "note": ""
+ },
+ {
+  "name": "KES-640 feature_list.json",
+  "kind": "check",
+  "layer": "contracts",
+  "lever": "input",
+  "when": "session",
+  "mode": "computational",
+  "src": "ledgerd/work/KES-640/feature_list.json",
+  "note": "only the harness flips passes"
+ }
+]

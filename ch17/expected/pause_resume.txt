@@ -1,0 +1,25 @@
+run KES-1233, item C0689 (all times UK local, fictional)
+  Fri 26 May 17:40  approval_requested     {"action": "switch_export", "effect": "40c4b7a8", "approver": "priyanka"}
+  Fri 26 May 18:20  world: main moved      {"head": "d07f3b8", "by": "KES-1236"}
+  Fri 26 May 18:31  world: token expired   {"scope": "kbg:exports:write"}
+  Sat 27 May 10:12  world: recipients      {"count": 1}
+  Tue 30 May 09:05  approved               {"by": "priyanka", "effect": "40c4b7a8"}
+
+naive resume
+  Tue 30 May 09:06  token_refreshed        {"scope": "kbg:exports:write"}
+  Tue 30 May 09:06  EFFECT switch_export   {"args_effect": "40c4b7a8", "recipients": 2, "built_on": "a41c9e2"}
+  => switched, on an approval for an export that no longer exists
+
+revalidating resume
+    ok   caller owns the run
+    ok   events rebuild the checkpoint
+    ok   approval names this effect
+    FAIL built_on unchanged since request
+    FAIL recipients unchanged since request
+    FAIL sample_diffs unchanged since request
+    FAIL credential still valid
+  Tue 30 May 09:06  token_minted           {"scope": "kbg:exports:write", "ttl": "15m", "note": "fresh, never reused"}
+  Tue 30 May 09:06  approval_requested     {"action": "switch_export", "effect": "d060e599", "approver": "priyanka", "reason": "main moved a41c9e2->d07f3b8; 3 sample diffs; recipients 2->1"}
+  => re-asked: the approved effect and the effect it would run now differ
+
+paused 3 d 15 h 26 min; 3 outside changes and 1 expiry; approved effect 40c4b7a8, effect it would run now d060e599

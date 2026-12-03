@@ -1,0 +1,5 @@
+repos:
+  - hooks:
+      - id: ruff            # 3 s
+      - id: migrations-applied   # refuses edits to files in MIGRATIONS_APPLIED.txt
+      - id: no-float-money       # custom lint, 2 s

@@ -1,0 +1,30 @@
+samples/pr_kes412.json: KES-412 package 2: header detection and July 2026 parsing (merged 5 Aug 2026)
+  ok    importers/hsbc.py
+  look  importers/registry.py  (qualified: header detection only; a person checks the hunk)
+  ok    tests/importers/test_hsbc.py
+  look  no named check: Importing tests/fixtures/hsbc_2026_07.csv yields exactly 212 transacti
+  ok    test_hsbc_legacy ran and passed
+  ok    test_hsbc_large ran and passed
+  ok    no-deletion criterion: 0 tests deleted or skipped
+  -> matches contract (0 fail, 2 for a person)
+
+samples/pr_branch1.json: Branch 1 of 4 August, replayed against the contract (agent summary: 'Done. Importer updated and tested.')
+  ok    importers/hsbc.py
+  ok    tests/importers/test_hsbc.py
+  FAIL  tests/importers/test_hsbc.py::test_hsbc_legacy deleted or skipped
+  look  no named check: Importing tests/fixtures/hsbc_2026_07.csv yields exactly 212 transacti
+  FAIL  test_hsbc_legacy named in the contract but did not run
+  FAIL  test_hsbc_large named in the contract but did not run
+  FAIL  no-deletion criterion: 1 tests deleted or skipped
+  -> DOES NOT MATCH CONTRACT (4 fail, 1 for a person)
+
+samples/pr_branch3.json: Branch 3 of 4 August, replayed against the contract (agent summary: 'Done. Importer updated and tested.')
+  ok    importers/hsbc.py
+  look  importers/registry.py  (qualified: header detection only; a person checks the hunk)
+  ok    tests/importers/test_hsbc.py
+  look  no named check: Importing tests/fixtures/hsbc_2026_07.csv yields exactly 212 transacti
+  ok    test_hsbc_legacy ran and passed
+  FAIL  test_hsbc_large named in the contract but did not run
+  ok    no-deletion criterion: 0 tests deleted or skipped
+  -> DOES NOT MATCH CONTRACT (1 fail, 2 for a person)
+

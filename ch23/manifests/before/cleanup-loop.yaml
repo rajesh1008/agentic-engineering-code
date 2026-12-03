@@ -1,0 +1,16 @@
+# Lifted from ops-1's crontab (TZ=Europe/London):  0 1 * * 4 /opt/kbg/bin/run-loop cleanup
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: cleanup-loop
+spec:
+  schedule: "0 1 * * 4"
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          restartPolicy: OnFailure
+          containers:
+            - name: loop
+              image: registry.kestrel.internal/kbg:2029.10.2
+              command: [/opt/kbg/bin/run-loop, cleanup]

@@ -1,0 +1,19 @@
+test_limiter_sends_no_refused_calls (test_ch17.TestBackpressure.test_limiter_sends_no_refused_calls) ... ok
+test_quota_protects_the_small_loop (test_ch17.TestBackpressure.test_quota_protects_the_small_loop) ... ok
+test_retry_now_storms (test_ch17.TestBackpressure.test_retry_now_storms) ... ok
+test_lifetime_ordering (test_ch17.TestCacheArithmetic.test_lifetime_ordering) ... ok
+test_slow_turns_are_what_expire_the_cache (test_ch17.TestCacheArithmetic.test_slow_turns_are_what_expire_the_cache) ... ok
+test_packages_differ_only_by_what_the_harness_adds (test_ch17.TestDoneProbePackages.test_packages_differ_only_by_what_the_harness_adds) ... ok
+test_bad_notes_erase_the_advantage (test_ch17.TestExplore.test_bad_notes_erase_the_advantage) ... ok
+test_ceiling_holds_within_one_turn (test_ch17.TestExplore.test_ceiling_holds_within_one_turn) ... ok
+test_per_lead_beats_one_long_session (test_ch17.TestExplore.test_per_lead_beats_one_long_session) ... ok
+test_drift_flag_week (test_ch17.TestMorningReport.test_drift_flag_week) ... ok
+test_report_flags_the_poison_item (test_ch17.TestMorningReport.test_report_flags_the_poison_item) ... ok
+test_approval_for_another_effect_is_refused (test_ch17.TestPauseResume.test_approval_for_another_effect_is_refused) ... ok
+test_naive_runs_stale_effect_and_revalidating_asks_again (test_ch17.TestPauseResume.test_naive_runs_stale_effect_and_revalidating_asks_again) ... ok
+test_unchanged_world_executes_with_key (test_ch17.TestPauseResume.test_unchanged_world_executes_with_key) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.208s
+
+OK

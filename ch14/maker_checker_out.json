@@ -1,0 +1,50 @@
+{
+ "same_context": {
+  "escaped": 65,
+  "escape_pct": 54.2,
+  "false_flags": 9,
+  "by_kind": {
+   "misread_fact": 22,
+   "wrong_rule": 11,
+   "missing_item": 11,
+   "unsupported": 10,
+   "arithmetic": 11
+  }
+ },
+ "independent": {
+  "escaped": 34,
+  "escape_pct": 28.3,
+  "false_flags": 19,
+  "by_kind": {
+   "misread_fact": 1,
+   "wrong_rule": 6,
+   "missing_item": 9,
+   "unsupported": 7,
+   "arithmetic": 11
+  }
+ },
+ "det+indep": {
+  "escaped": 14,
+  "escape_pct": 11.7,
+  "false_flags": 19,
+  "by_kind": {
+   "misread_fact": 1,
+   "wrong_rule": 6,
+   "missing_item": 0,
+   "unsupported": 7,
+   "arithmetic": 0
+  }
+ },
+ "two_samples": {
+  "escaped": 82,
+  "escape_pct": 68.3,
+  "false_flags": 24,
+  "by_kind": {
+   "misread_fact": 17,
+   "wrong_rule": 11,
+   "missing_item": 20,
+   "unsupported": 17,
+   "arithmetic": 17
+  }
+ }
+}

@@ -1,0 +1,15 @@
+test_archive_is_deterministic (test_ch24.TestCh24.test_archive_is_deterministic) ... ok
+test_cite_check_counts_uncited_claims (test_ch24.TestCh24.test_cite_check_counts_uncited_claims) ... ok
+test_effect_shape_ignores_ids_and_order_but_not_commit_boundaries (test_ch24.TestCh24.test_effect_shape_ignores_ids_and_order_but_not_commit_boundaries) ... ok
+test_group_rule_is_pinned_by_held_out_year (test_ch24.TestCh24.test_group_rule_is_pinned_by_held_out_year) ... ok
+test_hand_made_case_pins_string_ordering (test_ch24.TestCh24.test_hand_made_case_pins_string_ordering) ... ok
+test_intended_change_only_moves_holiday_cases (test_ch24.TestCh24.test_intended_change_only_moves_holiday_cases) ... ok
+test_january_prototype_breaks_groups (test_ch24.TestCh24.test_january_prototype_breaks_groups) ... ok
+test_regenerated_engine_matches_legacy_everywhere (test_ch24.TestCh24.test_regenerated_engine_matches_legacy_everywhere) ... ok
+test_shadow_with_one_snapshot_leaves_only_signed_calendar (test_ch24.TestCh24.test_shadow_with_one_snapshot_leaves_only_signed_calendar) ... ok
+test_triage_puts_posting_legacy_first (test_ch24.TestCh24.test_triage_puts_posting_legacy_first) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.370s
+
+OK

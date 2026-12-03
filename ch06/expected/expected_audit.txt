@@ -1,0 +1,38 @@
+Audit of charter_nov/AGENTS.md against kestrel_repo
+  903 lines, 11,320 words, ~16,162 tokens on every turn
+  289 bullet lines; 0 carry a strength marker (IRON/GOLDEN/PREF)
+  path that does not exist                    12
+      line 230 [Money] tests/fixtures/statements/
+      line 262 [Money] deploy/heroku.yml
+      line 308 [Matching] docs/importers/ONBOARDING.md
+  make target that does not exist              2
+      line 72  [Setup] make quick
+      line 529 [API] make quick
+  package not in requirements.txt              4
+      line 237 [Money] black
+      line 242 [Money] kmoney
+      line 276 [Money] kmoney
+  conflict (same topic, different answers)     3
+      line 242 [money arithmetic] kmoney @ [242, 276]; money.quantize @ [655, 814]
+      line 72  [fast test command] make quick @ [72, 529]; make test-fast @ [735, 777]
+      line 237 [formatter] black @ [237, 808]; ruff @ [765, 861]
+  aspirational (repo does not do this)         2
+      line 114 1 of 4 importers untested
+      line 231 1 of 4 importers untested
+  exact duplicate                             46
+      line 7   lines 7, 272, 383: Follow best practices for Django.
+      line 19  lines 19, 155, 284: Be careful when touching matching.
+      line 31  lines 31, 470: Celery tasks must be safe to retry: derive an id
+  belongs to another repository               12
+      line 67  [Overview] ledger-web: run `npm run storybook` to check a component.
+      line 94  [Setup] React components in ledger-web use CSS modules, not styled
+      line 135 [Setup] React components in ledger-web use CSS modules, not styled
+  describes what the code already shows       28
+      line 52  [Overview] `ledgerd/posting/` contains the posting code.
+      line 110 [Setup] `tests/` is where test lives.
+      line 122 [Setup] `scripts/` is where script lives.
+  unfalsifiable (no check could fail it)      24
+      line 7   [Overview] Follow best practices for Django.
+  history, not instruction                   173
+      line 10  [Overview] Note (Jul 2025): import broke because of an unpinned depen
+  Bullet lines with no finding: 16 of 289; distinct true instructions once duplicates are merged: 16

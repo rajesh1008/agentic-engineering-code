@@ -1,0 +1,31 @@
+54 entries; #1 Copilot Fusion (max) / GitHub Copilot 71.2% +/- 2.9
+
+entries whose interval overlaps #1's (68.3-74.1%): 3
+  # 1 Copilot Fusion (max) / GitHub Copilot                 71.2 +/- 2.9  $  2,000
+  # 2 Opus 5.5 (max) / Claude Code                          65.8 +/- 3.1  $  4,700
+  # 2 Fable 5.2 (max) / Claude Code                         65.8 +/- 2.8  $ 16,500
+
+joint #2 at 65.8%: Opus 5.5 (max) / Claude Code $4,700 vs Fable 5.2 (max) / Claude Code $16,500 (3.5x the cost, 2.0x the tokens)
+entries whose interval reaches joint #2's (63.0%): 10, published ranks 2 to 11
+
+cost-rate frontier (nothing on the board is both cheaper and better):
+  $      0   11.8%  #46 Hy4 Flash (none) / mini-swe-agent
+  $    100   15.2%  #40 GPT-6 Luna (max) / Codex
+  $    200   38.5%  #23 DeepSeek V4.1 Flash 1017 (max) / Claude Code
+  $    300   61.5%  # 7 GPT-6.2 Sol (max) / Codex
+  $  1,400   64.5%  # 4 Gemini 4 Carbon (high) / Antigravity CLI
+  $  2,000   71.2%  # 1 Copilot Fusion (max) / GitHub Copilot
+
+top 10 by published rank, with dollars per percentage point resolved:
+  # 1 Copilot Fusion (max) / GitHub Copilot                 71.2%  $    28/pt
+  # 2 Opus 5.5 (max) / Claude Code                          65.8%  $    71/pt
+  # 2 Fable 5.2 (max) / Claude Code                         65.8%  $   251/pt
+  # 4 Gemini 4 Carbon (high) / Antigravity CLI              64.5%  $    22/pt
+  # 5 Sonnet 5.5 (max) / Claude Code                        63.9%  $   114/pt
+  # 6 GPT-6.2 Astra (max) / Codex                           62.1%  $    23/pt
+  # 7 GPT-6.2 Sol (max) / Codex                             61.5%  $     5/pt
+  # 8 Gemini 4 Neon (xhigh) / Antigravity CLI               61.2%  $    31/pt
+  # 9 GPT-6.1 Sol (max) / Codex                             60.9%  $    10/pt
+  #10 GPT-6 Astra (max) / Codex                             60.3%  $    55/pt
+
+entries running another lab's model inside Claude Code: 10 (e.g. Kimi K3.1 Pro (max) / Claude Code, 59.7%); entries on the open mini-swe-agent harness: 12

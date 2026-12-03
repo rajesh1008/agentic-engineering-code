@@ -1,0 +1,8 @@
+300 clients refused together at t=0; dependency admits 20/s; base 1 s, cap 32 s; median of 20 seeds
+policy         done after (s)  attempts  peak/s after t=0  seconds under capacity
+fixed 2 s                  43      2400               280                      28
+none                      334      2400               280                     319
+equal                      31      1380               280                      22
+full                       31      1256               280                      19
+decorrelated               30       976               144                      18
+lower bound: 15 s and 300 attempts (every client admitted at the first chance)

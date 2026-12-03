@@ -1,0 +1,2 @@
+{"batch": "MEC-YYYY-MM", "expected_total": "0.00",
+ "adjustments": [{"key": "INV-0000-WRITE_OFF-20261231", "invoice": "INV-0000", "reason": "WRITE_OFF", "amount": "0.00"}]}

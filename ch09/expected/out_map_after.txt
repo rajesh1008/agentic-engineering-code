@@ -1,0 +1,15 @@
+63 controls found in fixture/  guide 16  guard 31  check 13  sensor 3  | computational 28, inferential 35
+
+layer-by-lever grid (count, then kinds present)
+           input                      output                     recovery                   
+personal   1 guide                    -- empty --                -- empty --                
+repo       25 check/guard/guide       14 check/guard/sensor      5 check/guide/sensor       
+policy     8 guard                    5 check/guard              1 guard                    
+contracts  1 check                    1 check                    1 guide                    
+
+when the control runs
+  session 40  on request 10  CI 6  pre-commit 4  review 1  monthly 1  weekly 1
+
+findings
+   1. empty cell: personal x output
+   2. empty cell: personal x recovery

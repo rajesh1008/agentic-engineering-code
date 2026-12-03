@@ -1,0 +1,10 @@
+{"server": "wiki", "tools": [
+ {"name": "search_pages", "description": "Full-text and semantic search across all wiki spaces, including Engineering, Support, Product, Finance Operations and the archived spaces from before 2023. Returns page titles, space, last editor, last updated date and a 300-character excerpt for up to 25 results. Use this when you need background on a design decision, an incident or a process."},
+ {"name": "get_page", "description": "Fetch a wiki page by id or title, including its full body converted to Markdown, attachments list, labels, page tree ancestors and the last ten versions with their authors and change notes."},
+ {"name": "get_page_children", "description": "List the child pages of a page, with ids and titles, recursively up to a given depth (default 2)."},
+ {"name": "create_page", "description": "Create a new page in a space under an optional parent. The body is Markdown. Use this to record runbooks, decisions or investigation notes."},
+ {"name": "update_page", "description": "Replace the body of an existing page. A version note is required. Use carefully: edits are visible immediately to the whole company."},
+ {"name": "get_space", "description": "Return a space's metadata: key, name, description, owners and home page id."},
+ {"name": "list_recent_changes", "description": "List pages changed in a space within a time range, with editor and change note, newest first."},
+ {"name": "get_attachment", "description": "Download an attachment from a page and return its text content when the file type is supported (PDF, DOCX, XLSX, CSV, TXT)."}
+]}

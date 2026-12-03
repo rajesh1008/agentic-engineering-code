@@ -1,0 +1,27 @@
+== naive: first run, CRASH_AT=vat_summary:open_pr
+  item ar_ageing failed: cap £6.00 exceeded: £5.99 + £0.19
+  !! SIGKILL after vat_summary:open_pr
+  exit code -9
+== naive: resume
+  per-item cost, top 3:
+    ar_ageing              £ 5.99  <- POISON: 3.5x the median
+    unmatched_lines        £ 2.19
+    bank_charges_7820      £ 2.07
+    ... 12 items, total £22.29, median £1.69
+  code host: 12 PRs, duplicates {'kbg/vat_summary': 2}, 11 ticket comments
+
+== durable: first run, CRASH_AT=vat_summary:open_pr
+  rebuilt state: snapshot at event 0, replayed 0 events
+  item ar_ageing failed: cap £6.00 exceeded: £5.99 + £0.19
+  !! SIGKILL after vat_summary:open_pr
+  exit code -9
+== durable: resume
+  rebuilt state: snapshot at event 25, replayed 3 events
+  vat_summary: open_pr reconciled (PR #7), not repeated
+  per-item cost, top 3:
+    ar_ageing              £ 5.99  <- POISON: 4.3x the median
+    unmatched_lines        £ 2.19
+    bank_charges_7820      £ 2.07
+    ... 12 items, total £21.36, median £1.40
+  code host: 11 PRs, duplicates none, 11 ticket comments
+

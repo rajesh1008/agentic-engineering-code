@@ -1,0 +1,7 @@
+40 faulty calls: uk_date 10, id_format 8, missing 8, limit 8, enum 6
+
+error style recovered  gave up  wrong, unaware  calls  repeats  error tokens
+swallow            0        0              40     40        0             0
+terse             18       22               0    120       62           510
+trace             40        0               0     80        0         10580
+friendly          40        0               0     80        0          1469

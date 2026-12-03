@@ -1,0 +1,398 @@
+[
+ {
+  "month": "2027-01",
+  "pinned": "4.2",
+  "behind": 5,
+  "months_unsupported": 9,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.1"
+ },
+ {
+  "month": "2027-02",
+  "pinned": "4.2",
+  "behind": 5,
+  "months_unsupported": 10,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.1"
+ },
+ {
+  "month": "2027-03",
+  "pinned": "4.2",
+  "behind": 5,
+  "months_unsupported": 11,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.1"
+ },
+ {
+  "month": "2027-04",
+  "pinned": "4.2",
+  "behind": 6,
+  "months_unsupported": 12,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.2"
+ },
+ {
+  "month": "2027-05",
+  "pinned": "4.2",
+  "behind": 6,
+  "months_unsupported": 13,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.2"
+ },
+ {
+  "month": "2027-06",
+  "pinned": "4.2",
+  "behind": 6,
+  "months_unsupported": 14,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.2"
+ },
+ {
+  "month": "2027-07",
+  "pinned": "4.2",
+  "behind": 6,
+  "months_unsupported": 15,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.2"
+ },
+ {
+  "month": "2027-08",
+  "pinned": "4.2",
+  "behind": 6,
+  "months_unsupported": 16,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.2"
+ },
+ {
+  "month": "2027-09",
+  "pinned": "4.2",
+  "behind": 6,
+  "months_unsupported": 17,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.2"
+ },
+ {
+  "month": "2027-10",
+  "pinned": "4.2",
+  "behind": 6,
+  "months_unsupported": 18,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.2"
+ },
+ {
+  "month": "2027-11",
+  "pinned": "4.2",
+  "behind": 6,
+  "months_unsupported": 19,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.2"
+ },
+ {
+  "month": "2027-12",
+  "pinned": "4.2",
+  "behind": 6,
+  "months_unsupported": 20,
+  "removal_items": 13,
+  "removal_sites": 138,
+  "latest": "6.2"
+ },
+ {
+  "month": "2028-01",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 21,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2028-02",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 22,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2028-03",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 23,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2028-04",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 24,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2028-05",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 25,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2028-06",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 26,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2028-07",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 27,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2028-08",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 28,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2028-09",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 29,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2028-10",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 30,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2028-11",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 31,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2028-12",
+  "pinned": "4.2",
+  "behind": 7,
+  "months_unsupported": 32,
+  "removal_items": 18,
+  "removal_sites": 160,
+  "latest": "2028"
+ },
+ {
+  "month": "2029-01",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 33,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2029-02",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 34,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2029-03",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 35,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2029-04",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 36,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2029-05",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 37,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2029-06",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 38,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2029-07",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 39,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2029-08",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 40,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2029-09",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 41,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2029-10",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 42,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2029-11",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 43,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2029-12",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 44,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2030-01",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 45,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2030-02",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 46,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2030-03",
+  "pinned": "4.2",
+  "behind": 8,
+  "months_unsupported": 47,
+  "removal_items": 21,
+  "removal_sites": 200,
+  "latest": "2029"
+ },
+ {
+  "month": "2030-04",
+  "pinned": "5.1",
+  "behind": 6,
+  "months_unsupported": 52,
+  "removal_items": 11,
+  "removal_sites": 76,
+  "latest": "2029"
+ },
+ {
+  "month": "2030-05",
+  "pinned": "6.0",
+  "behind": 4,
+  "months_unsupported": 37,
+  "removal_items": 8,
+  "removal_sites": 62,
+  "latest": "2029"
+ },
+ {
+  "month": "2030-06",
+  "pinned": "6.2",
+  "behind": 2,
+  "months_unsupported": 2,
+  "removal_items": 8,
+  "removal_sites": 62,
+  "latest": "2029"
+ },
+ {
+  "month": "2030-07",
+  "pinned": "2029",
+  "behind": 0,
+  "months_unsupported": 0,
+  "removal_items": 0,
+  "removal_sites": 0,
+  "latest": "2029"
+ },
+ {
+  "month": "2030-08",
+  "pinned": "2029",
+  "behind": 0,
+  "months_unsupported": 0,
+  "removal_items": 0,
+  "removal_sites": 0,
+  "latest": "2029"
+ }
+]

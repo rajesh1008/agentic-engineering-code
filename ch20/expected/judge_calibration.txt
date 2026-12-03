@@ -1,0 +1,16 @@
+120 explanations; consensus FAIL 26 (22%)
+Priyanka vs Tom: agree 95.0%, kappa 0.87, 6 settled by discussion
+
+grader       decided  agree  kappa    caught  catch 95% CI false FAIL UNKNOWN
+always PASS      120  78.3%   0.00    0/26       0- 13%     0/94          0
+judge v1         120  81.7%   0.35    9/26      19- 54%     5/94          0
+judge v2         112  92.0%   0.76   20/25      61- 91%     4/87          8
+
+by defect kind (caught / present):
+  misread_fact  v1 1/7   v2 6/7   (v2 UNKNOWN 0)
+  wrong_rule    v1 0/5   v2 4/5   (v2 UNKNOWN 1)
+  missing_item  v1 2/4   v2 3/4   (v2 UNKNOWN 0)
+  unsupported   v1 6/7   v2 4/7   (v2 UNKNOWN 0)
+  arithmetic    v1 0/3   v2 3/3   (v2 UNKNOWN 0)
+judge v1: passes 5/7 long defective explanations, 12/19 short ones
+judge v2: passes 2/7 long defective explanations, 3/19 short ones

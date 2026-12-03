@@ -1,0 +1,44 @@
+{
+ "none (sliding window)": {
+  "peak": 0.9996717500000001,
+  "billed": 7.8839343825,
+  "recall": 0.5825,
+  "viol": 25.325,
+  "events": 19.425
+ },
+ "auto-compact at 90%": {
+  "peak": 0.89767225,
+  "billed": 3.5701051025,
+  "recall": 0.5862499999999999,
+  "viol": 18.55,
+  "events": 2.0
+ },
+ "focused at 60% + pins": {
+  "peak": 0.598713125,
+  "billed": 2.8520746375000003,
+  "recall": 0.7675,
+  "viol": 4.325,
+  "events": 4.8
+ },
+ "+ mask every turn": {
+  "peak": 0.59791525,
+  "billed": 2.58160709,
+  "recall": 0.8675,
+  "viol": 3.275,
+  "events": 1.0
+ },
+ "+ mask every 8 turns": {
+  "peak": 0.596174875,
+  "billed": 2.5738767625000003,
+  "recall": 0.8637499999999999,
+  "viol": 3.275,
+  "events": 1.0
+ },
+ "reset + handoff/phase": {
+  "peak": 0.497551625,
+  "billed": 2.2742121749999997,
+  "recall": 0.8574999999999999,
+  "viol": 2.15,
+  "events": 6.0
+ }
+}

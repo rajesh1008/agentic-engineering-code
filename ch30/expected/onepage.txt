@@ -1,0 +1,33 @@
+Kestrel Ledger: how we build software (board, Thursday 27 November 2031)
+Intent         contracts + spec (examples, invariants)               sam      Ch 4, 10, 29
+Charter        kestrel-charter 3.10 (7 iron laws, rules, 7+ skills)  anjali   Ch 5, 6, 28
+Harness        session harness: sandbox, hooks, handoff              anjali   Ch 2, 7, 9, 12, 13
+               MCP gateway and tool profiles                         rahul    Ch 8
+Gates          CI: tests, KL007, fitness, dependency gate            tom      Ch 11, 27
+Loops          deps loop, cleanup loop (kbg)                         rahul    Ch 15, 16, 21, 25
+Orchestration  kflow: dispatch, limits, sagas, factory               rahul    Ch 17, 18, 19, 29
+               effect store (business keys)                          rahul    Ch 7, 23
+Evaluation     replay evals, reviewer agent                          priyanka Ch 13, 20
+Observation    traces, SLOs, usage ledger                            anjali   Ch 22, 26
+Governance     kgate policy + hash-chained trail                     rahul    Ch 28
+               authority map, governance review                      meera    Ch 28
+People         ladder, rotation, interview loop                      meera    Ch 29
+Product agents support agent, dispute desk, onboarding               sam      Ch 8, 14, 18
+
+checks: 14 components, 2 issues
+  - nothing watches it: ladder, rotation, interview loop
+  - key person: rahul owns 5 of 14 components
+
+Monday plan for Kestrel, March 2026 (CI only):
+  1. name a harness owner
+  2. one-page working contract
+  3. short root charter + path rules
+  4. sandbox, secrets out, egress allowlist
+  5. gates that refuse the top review comment
+
+Monday plan for a team with agents in CI, a sandbox and traces:
+  1. one-page working contract
+  2. short root charter + path rules
+  3. gates that refuse the top review comment
+  4. intent contracts with falsifiable criteria
+  5. idempotency keys on every effect

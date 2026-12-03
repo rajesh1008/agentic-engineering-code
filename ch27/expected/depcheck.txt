@@ -1,0 +1,23 @@
+PR #2988 (kestrel-deps-bot) introduces camtparse-ng==0.3.1
+  mirror 72 h rule on the version: allow
+  new-dependency gate: BLOCK
+    - project is 21 days old
+    - maintainer has no other projects
+    - nothing else depends on it
+    - repository created the week of first release
+    - README copied from camt053-parse
+    - name is in Kestrel's hallucination log
+
+Backtest: 62 new dependencies proposed in 2030 PRs (synthetic)
+  mirror would have allowed 60 of 62
+  verdict  total  person  agent
+  PASS        56      34     22
+  REVIEW       1       1      0
+  BLOCK        5       1      4
+  blocked or held for review:
+    REVIEW newlib-0                 person nothing else depends on it
+    BLOCK  mt940-plus               agent  does not exist on the index (hallucinated name)
+    BLOCK  django-reconcile-tools   agent  does not exist on the index (hallucinated name)
+    BLOCK  kmoney-common            agent  private prefix on the public index (dependency confusion)
+    BLOCK  requets                  person name within 2 edits of requests
+    BLOCK  camtparse-ng             agent  name is in Kestrel's hallucination log

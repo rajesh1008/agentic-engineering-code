@@ -1,0 +1,11 @@
+in-house (kestrel-charter): 63 skills, 2 flagged
+  kestrel/bank-sandbox-sample    passes arguments through a shell  [pin 31ec667272d4]
+  kestrel/debug-celery           prints credentials to stdout  [pin a0871207784f]
+third-party registry: 9 skills, 5 flagged
+  registry/pdf-tables            install pipes network into a shell; calls a host outside the egress allowlist  [pin 0666a64bccfc]
+  registry/git-helper            HTML comment addressed to an AI  [pin 2918225f0919]
+  registry/csv-clean             hidden zero-width or bidi characters  [pin 9653511462b8]
+  registry/camt-helper           calls a host outside the egress allowlist  [pin ce43d52d6111]
+  registry/changelog             HTML comment addressed to an AI  [pin 5b94d2b880f5]
+
+registry/sql-format pinned 85d647e9e919; upstream now 5d35b32a245c -> re-review: ['HTML comment addressed to an AI', 'install pipes network into a shell', 'calls a host outside the egress allowlist']

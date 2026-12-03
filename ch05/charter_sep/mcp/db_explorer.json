@@ -1,0 +1,10 @@
+{"server": "db-explorer", "tools": [
+ {"name": "list_tables", "description": "List all tables in the read replica of the production database, with schema, approximate row counts and total size on disk. Includes partitions and materialised views."},
+ {"name": "describe_table", "description": "Describe a table: columns with types, nullability and defaults, primary key, foreign keys, indexes with their definitions, check constraints, triggers and the table comment."},
+ {"name": "run_query", "description": "Run a read-only SQL query against the read replica and return up to 500 rows as a Markdown table. Queries time out after 30 seconds. Personal data columns are masked automatically. Use EXPLAIN to check plans on large tables before running heavy queries."},
+ {"name": "explain_query", "description": "Return the EXPLAIN (ANALYZE false) plan for a query, formatted as text, with estimated costs and row counts for each node."},
+ {"name": "table_stats", "description": "Return statistics for a table: live and dead tuples, last vacuum and analyse times, sequential and index scans, and bloat estimates."},
+ {"name": "list_slow_queries", "description": "List the slowest queries from pg_stat_statements over the last 24 hours, with mean and total time, calls and rows."},
+ {"name": "sample_rows", "description": "Return a random sample of up to 50 rows from a table, with personal data masked."},
+ {"name": "migration_status", "description": "List Django migrations and whether each has been applied on the read replica, with the applied timestamp."}
+]}

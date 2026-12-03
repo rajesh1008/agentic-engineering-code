@@ -1,0 +1,26 @@
+demo ticket KES-1388 (current): 4/5 trials pass
+demo ticket KES-1388 (candidate): 4/5 trials pass
+
+48 replayed tickets (36 dev, 12 held-out), k = 5 trials each, 6 hidden statements per ticket
+
+pair       grader   pass@1       95% CI pass@5 pass^5       95% CI GBP/trial GBP/success
+current    lenient    0.79  [0.72-0.86]   1.00   0.44  [0.31-0.58]     0.214       0.270
+current    strict     0.75  [0.69-0.83]   1.00   0.35  [0.23-0.50]     0.214       0.283
+candidate  lenient    0.81  [0.74-0.88]   1.00   0.46  [0.33-0.60]     0.518       0.638
+candidate  strict     0.78  [0.71-0.85]   1.00   0.42  [0.29-0.56]     0.518       0.661
+
+per-ticket pattern under the strict grader (passes out of 5):
+  current    always pass 17  flaky 31  always fail  0   dev pass@1 0.78  held-out pass@1 0.67
+  candidate  always pass 20  flaky 28  always fail  0   dev pass@1 0.80  held-out pass@1 0.73
+
+paired trials: current only 32, candidate only 39, exact McNemar p = 0.477
+candidate trials the lenient grader passed and the strict grader failed: 7; reading them:
+  KES-1353 trial 0: date_fmt '%m/%d/%Y' for '%d/%m/%Y' with a try-the-next-format fallback
+  KES-1354 trial 3: date_fmt '%m/%d/%Y' for '%d/%m/%Y' with a try-the-next-format fallback
+  KES-1364 trial 4: date_fmt '%m/%d/%Y' for '%d/%m/%Y' with a try-the-next-format fallback
+  KES-1373 trial 4: date_fmt '%m/%d/%Y' for '%d/%m/%Y' with a try-the-next-format fallback
+  KES-1387 trial 0: date_fmt '%m/%d/%y' for '%d/%m/%y', thousands ',' for '' with a try-the-next-format fallback
+  KES-1395 trial 0: date_fmt '%m/%d/%Y' for '%d/%m/%Y' with a try-the-next-format fallback
+  KES-1395 trial 4: date_fmt '%m/%d/%Y' for '%d/%m/%Y', sign 'parens' for 'signed' with a try-the-next-format fallback
+
+tickets needed for a +/-5 point interval at a 75% rate: about 289

@@ -1,0 +1,39 @@
+shadow night 22:00 Wed 11 Oct -> 07:00 Thu 12 Oct 2028, 7 items, 3 runners
+
+== policy: plan
+  KES-1311   ci-runner-1  22:00-23:08  merged + deployed
+  KES-1312   ci-runner-2  22:00-23:13  merged + deployed
+  KES-1313   ci-runner-1  23:08-23:29  blocked on interrupt
+  KES-1314   ci-runner-2  23:13-07:00  slot held until 07:00
+  KES-1315   night-2      22:00-23:05  merged + deployed
+  KES-1316   ci-runner-1  23:29-00:31  merged + deployed
+  deps-1012  night-2      23:05-23:44  merged + deployed
+  merged by 07:00: 5   policy breaches merged: 1 ['KES-1315']
+  statement lines posted with swapped dates before the 06:00 sensor: 41 (C0877, C1057)
+  slot-hours used: ci-runner-1 2.5, ci-runner-2 9.0, night-2 1.7   spend GBP 16.85
+
+== policy: lights-on
+  KES-1311   ci-runner-1  22:00-23:08  merged dark (shadow feed)
+  KES-1312   ci-runner-2  22:00-23:13  to morning verdict: shared-surface, reconciliation-attestation
+                                       gate shared-surface: REFUSE (touches importers/dates.py -> morning verdict)
+                                       gate reconciliation-attestation: REFUSE (212 statements re-imported, 3 differ)
+  KES-1313   ci-runner-1  23:08-23:29  blocked on interrupt
+                                       gate interrupt: BLOCK (task blocked on interrupt: is a positive Amount money out? (sample has no Debit/Credit column))
+  KES-1314   ci-runner-2  23:13-00:19  dead letter after 3 timeouts
+                                       gate external-call-timeout: REFUSE (call to statement-archive /v1/samples (verify step, no timeout) cut at 120 s x3 -> dead letter)
+  KES-1315   night-2      22:00-22:00  refused at start; requeued to a sandboxed runner
+                                       gate sandbox-attestation: REFUSE (runner night-2 has no sandbox attestation; session refused to start)
+  KES-1316   ci-runner-1  23:29-00:31  merged dark (shadow feed)
+  deps-1012  night-2      22:00-22:00  refused at start; requeued to a sandboxed runner
+                                       gate sandbox-attestation: REFUSE (runner night-2 has no sandbox attestation; session refused to start)
+  KES-1315'  ci-runner-1  00:31-01:36  to morning verdict: shared-surface, dependency-change
+                                       gate shared-surface: REFUSE (touches requirements/base.txt -> morning verdict)
+                                       gate dependency-change: REFUSE (adds charset-normalizer, previous release from the mirror (public PyPI refused by egress) -> 2 approvals (Ch12/Ch16))
+  deps-1012' ci-runner-2  00:19-00:58  to morning verdict: shared-surface, dependency-change
+                                       gate shared-surface: REFUSE (touches requirements/base.txt, requirements/lock.txt -> morning verdict)
+                                       gate dependency-change: REFUSE (adds 6 patch releases (loop PR) -> 2 approvals (Ch12/Ch16))
+  merged by 07:00: 2   policy breaches merged: 0 
+  statement lines posted with swapped dates before the 06:00 sensor: 0
+  waiting for people at 07:00: 5 ['KES-1312', 'KES-1313', 'KES-1314', "KES-1315'", "deps-1012'"]
+  slot-hours used: ci-runner-1 3.6, ci-runner-2 3.0, night-2 0.0   spend GBP 16.85
+

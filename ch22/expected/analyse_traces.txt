@@ -1,0 +1,43 @@
+WHERE: the Ch14 trace (names, IDs, times, agent names; no usage, cache or retries)
+  period                 sessions  median min  p90 min
+  baseline 18-22 Jun           76        3.35     3.80
+  incident 2-13 Jul           143        5.29    13.73
+  mean seconds per session, by agent (exclusive time)
+  agent              baseline incident  change
+  principal              91.4    122.3   +30.9
+  statement-reader       25.7     41.5   +15.7
+  ledger-reader          37.6    225.5  +187.9
+  rules-explainer        24.3     36.7   +12.4
+  checker                32.2     38.7    +6.5
+  dashboard: weekly median time from opened to explanation sent (includes reviews and customer waits)
+    week of 18 Jun   1 h 26 min   (n=49)
+    week of 25 Jun   0 h 24 min   (n=50)
+    week of 02 Jul   0 h 34 min   (n=40)
+    week of 09 Jul   0 h 28 min   (n=62)
+    week of 16 Jul   0 h 30 min   (n=50)
+  attributes present: gen_ai.agent.name, gen_ai.conversation.id, kestrel.customer.id, kestrel.dispute.id, kestrel.session, service.name
+
+WHY: the same spans with gen_ai.* and kestrel.* attributes
+  cache reads as a share of input tokens, by prompt version
+    desk-v41:  1393 calls, cache share 0.73, distinct prefixes     5, first call Mon 18 Jun 10:32
+    desk-v42:  4292 calls, cache share 0.00, distinct prefixes  4290, first call Thu 28 Jun 15:33
+  per session (mean)                 baseline incident
+  model calls                           11.42    17.83
+  tool calls                             5.42    11.83
+  ledger_lines pages                     2.42     8.83
+  input tokens (k)                     137.44   286.57
+  uncached input tokens (k)             37.60   286.45
+  429 retries                            0.83    19.24
+  s waiting on retries                   5.41   119.39
+  s prefilling uncached input           15.04   114.58
+  s decoding output                    182.56   218.65
+  s other model time                     5.40     7.13
+  s in tools                             2.85     4.83
+  cost GBP                               0.26     1.00
+  added seconds per session: 253, of which
+    waiting on retries               +114 s  ( 45%)
+    prefilling uncached input        +100 s  ( 39%)
+    decoding output                   +36 s  ( 14%)
+    other model time                   +2 s  (  1%)
+    in tools                           +2 s  (  1%)
+  ledger_lines page_size seen: Jun 200: 342, Jul 50: 2121

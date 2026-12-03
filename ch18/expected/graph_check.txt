@@ -1,0 +1,8 @@
+chain-v0: 5 nodes, 4 edges, back edges none
+    reducible: one entry per loop, every loop bounded, every bound has an exit hatch
+onboard-draft (Rahul, 30 May): 12 nodes, 14 edges, back edges none
+    IRREDUCIBLE: cycle ['build_importer', 'reconcile'] is entered at ['build_importer', 'reconcile']; no single header dominates it
+onboard-v1 without the loop bound: 12 nodes, 13 edges, back edges [('reconcile', 'build_importer')]
+    back edge reconcile->build_importer: header build_importer has no bound
+onboard-v1: 12 nodes, 13 edges, back edges [('reconcile', 'build_importer')]
+    reducible: one entry per loop, every loop bounded, every bound has an exit hatch

@@ -1,0 +1,16 @@
+November 2030 (synthetic): 337 decisions; low 68, medium 214, high 55
+
+policy     interrupts  /day  peak  days>=8 sync wait timeouts queue wait
+ALL-SYNC          269  13.4    12        5      12 m       60          -
+GRADUATED          55   2.8     4        0      11 m       13      1.8 h
+
+feedback from approvers' decisions
+  deps: new top-level package (any PR)      high      4   2    50%  rejected often: fix the agent's spec before adding approvers
+  cleanup: delete unmerged branch           medium    9   1    11%  keep
+  kbg: change under matching/ or posting/   high     33   7    21%  rejected often: fix the agent's spec before adding approvers
+  kbg: change elsewhere                     medium  111   5     5%  keep
+  docs: generated page                      medium   47   0     0%  no rejections in 30+: candidate to lower the tier
+  onboarding: message to a customer         medium   28   5    18%  keep
+  onboarding: new parser for a live feed    high     11   2    18%  keep
+  egress: new host requested                high      7   3    43%  rejected often: fix the agent's spec before adding approvers
+  reviewer: rule change proposal            medium   19   4    21%  rejected often: fix the agent's spec before adding approvers

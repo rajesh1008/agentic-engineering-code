@@ -1,0 +1,9 @@
+process 1: exit -9 (SIGKILL) at node rematch; effects {'committed': 2627, 'reserved': 1}
+  ledger: feeds live 1, csv off, lines 2,412, duplicated 0, matches 212, emails 1, balance £1,536,402.67
+process 2 (resume): exit 0 {"status": "done", "called": 169, "skipped": 211, "reconciled": 1, "gbp_model": 2.86}
+  ledger: feeds live 1, csv off, lines 2,412, duplicated 0, matches 380, emails 2, balance £1,536,402.67
+  event resume at rematch 
+  event reconciled at rematch {"key": "C1042:a1:match:INV-1042-0211"}
+  run status done; nodes completed in order: intake > detect_format > build_importer > reconcile > build_importer > reconcile > expand_feed > backfill > verify > switch > rematch > notify_live
+fresh run from step 1 with a new store: exit 0 {"status": "done", "called": 2797, "skipped": 0, "reconciled": 0, "gbp_model": 2.86}
+  ledger: feeds live 1, csv off, lines 2,412, duplicated 0, matches 380, emails 4, balance £1,536,402.67

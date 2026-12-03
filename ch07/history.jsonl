@@ -1,0 +1,615 @@
+{"day": "2026-09-01", "kind": "decision", "subject": "lloyds importer", "field": "owner", "value": "lloyds_importer.owner.v1", "source": "Divya"}
+{"day": "2026-09-01", "kind": "decision", "subject": "icici importer", "field": "file", "value": "icici_importer.file.v1", "source": "Tom"}
+{"day": "2026-09-01", "kind": "observation", "subject": "bank charge", "field": "file", "value": "ran tests near bank charge, 136 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "partial payment", "field": "rule", "value": "ran tests near partial payment, 224 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "vat rounding", "field": "rule", "value": "ran tests near vat rounding, 226 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "icici importer", "field": "threshold", "value": "ran tests near icici importer, 206 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "rematch command", "field": "threshold", "value": "ran tests near rematch command, 289 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "revolut importer", "field": "threshold", "value": "ran tests near revolut importer, 48 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "bank charge", "field": "command", "value": "ran tests near bank charge, 245 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "lloyds importer", "field": "file", "value": "ran tests near lloyds importer, 16 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "bank charge", "field": "rule", "value": "ran tests near bank charge, 194 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "revolut importer", "field": "threshold", "value": "ran tests near revolut importer, 53 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "statement parser", "field": "threshold", "value": "ran tests near statement parser, 213 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "bank charge", "field": "command", "value": "ran tests near bank charge, 256 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "currency check", "field": "rule", "value": "ran tests near currency check, 254 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "revolut importer", "field": "threshold", "value": "ran tests near revolut importer, 18 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "credit note import", "field": "file", "value": "ran tests near credit note import, 114 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "credit note import", "field": "owner", "value": "ran tests near credit note import, 97 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "migration check", "field": "file", "value": "ran tests near migration check, 215 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "lint command", "field": "command", "value": "ran tests near lint command, 1 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "partial payment", "field": "command", "value": "ran tests near partial payment, 31 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "icici importer", "field": "owner", "value": "ran tests near icici importer, 297 passed", "source": "agent"}
+{"day": "2026-09-01", "kind": "observation", "subject": "currency check", "field": "command", "value": "ran tests near currency check, 247 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "decision", "subject": "lloyds importer", "field": "threshold", "value": "lloyds_importer.threshold.v1", "source": "Tom"}
+{"day": "2026-09-04", "kind": "decision", "subject": "rematch command", "field": "command", "value": "rematch_command.command.v1", "source": "Anjali"}
+{"day": "2026-09-04", "kind": "decision", "subject": "lint command", "field": "file", "value": "lint_command.file.v1", "source": "Divya"}
+{"day": "2026-09-04", "kind": "decision", "subject": "currency check", "field": "command", "value": "currency_check.command.v1", "source": "Tom"}
+{"day": "2026-09-04", "kind": "observation", "subject": "partial payment", "field": "file", "value": "ran tests near partial payment, 169 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 246 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "remittance group", "field": "file", "value": "ran tests near remittance group, 156 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "vat rounding", "field": "threshold", "value": "ran tests near vat rounding, 138 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "partial payment", "field": "command", "value": "ran tests near partial payment, 129 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "credit note import", "field": "threshold", "value": "ran tests near credit note import, 119 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 266 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "overpayment credit", "field": "threshold", "value": "ran tests near overpayment credit, 175 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "currency check", "field": "file", "value": "ran tests near currency check, 276 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "currency check", "field": "owner", "value": "ran tests near currency check, 244 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "currency check", "field": "file", "value": "ran tests near currency check, 240 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "test command", "field": "rule", "value": "ran tests near test command, 135 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "posting reversal", "field": "rule", "value": "ran tests near posting reversal, 184 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "bank charge", "field": "rule", "value": "ran tests near bank charge, 110 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "bank charge", "field": "owner", "value": "ran tests near bank charge, 53 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "migration check", "field": "threshold", "value": "ran tests near migration check, 16 passed", "source": "agent"}
+{"day": "2026-09-04", "kind": "observation", "subject": "lint command", "field": "threshold", "value": "ran tests near lint command, 225 passed", "source": "agent"}
+{"day": "2026-09-07", "kind": "observation", "subject": "test command", "field": "threshold", "value": "ran tests near test command, 74 passed", "source": "agent"}
+{"day": "2026-09-07", "kind": "observation", "subject": "statement parser", "field": "command", "value": "ran tests near statement parser, 227 passed", "source": "agent"}
+{"day": "2026-09-07", "kind": "observation", "subject": "audit entry", "field": "threshold", "value": "ran tests near audit entry, 184 passed", "source": "agent"}
+{"day": "2026-09-07", "kind": "observation", "subject": "vat rounding", "field": "file", "value": "ran tests near vat rounding, 134 passed", "source": "agent"}
+{"day": "2026-09-07", "kind": "observation", "subject": "overpayment credit", "field": "command", "value": "ran tests near overpayment credit, 13 passed", "source": "agent"}
+{"day": "2026-09-07", "kind": "observation", "subject": "vat rounding", "field": "owner", "value": "ran tests near vat rounding, 274 passed", "source": "agent"}
+{"day": "2026-09-07", "kind": "observation", "subject": "matching tolerance", "field": "rule", "value": "ran tests near matching tolerance, 250 passed", "source": "agent"}
+{"day": "2026-09-07", "kind": "observation", "subject": "remittance group", "field": "owner", "value": "ran tests near remittance group, 157 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "decision", "subject": "icici importer", "field": "rule", "value": "icici_importer.rule.v1", "source": "Divya"}
+{"day": "2026-09-10", "kind": "decision", "subject": "rematch command", "field": "owner", "value": "rematch_command.owner.v1", "source": "Tom"}
+{"day": "2026-09-10", "kind": "decision", "subject": "migration check", "field": "owner", "value": "migration_check.owner.v1", "source": "Sam"}
+{"day": "2026-09-10", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 48 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "posting reversal", "field": "file", "value": "ran tests near posting reversal, 163 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "statement parser", "field": "threshold", "value": "ran tests near statement parser, 221 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "vat rounding", "field": "command", "value": "ran tests near vat rounding, 39 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "vat rounding", "field": "threshold", "value": "ran tests near vat rounding, 56 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "test command", "field": "owner", "value": "ran tests near test command, 39 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "revolut importer", "field": "rule", "value": "ran tests near revolut importer, 171 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "rematch command", "field": "file", "value": "ran tests near rematch command, 85 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "bank charge", "field": "file", "value": "ran tests near bank charge, 127 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "vat rounding", "field": "threshold", "value": "ran tests near vat rounding, 7 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "rematch command", "field": "owner", "value": "ran tests near rematch command, 234 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "lint command", "field": "rule", "value": "ran tests near lint command, 139 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "audit entry", "field": "file", "value": "ran tests near audit entry, 269 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "wise importer", "field": "file", "value": "ran tests near wise importer, 21 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "lint command", "field": "threshold", "value": "ran tests near lint command, 74 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "icici importer", "field": "rule", "value": "ran tests near icici importer, 46 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "test command", "field": "file", "value": "ran tests near test command, 19 passed", "source": "agent"}
+{"day": "2026-09-10", "kind": "observation", "subject": "currency check", "field": "command", "value": "ran tests near currency check, 220 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "decision", "subject": "vat rounding", "field": "rule", "value": "vat_rounding.rule.v1", "source": "Tom"}
+{"day": "2026-09-13", "kind": "correction", "subject": "lint command", "field": "file", "value": "lint_command.file.v2", "source": "Tom"}
+{"day": "2026-09-13", "kind": "observation", "subject": "migration check", "field": "owner", "value": "ran tests near migration check, 17 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "migration check", "field": "threshold", "value": "ran tests near migration check, 236 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "audit entry", "field": "owner", "value": "ran tests near audit entry, 246 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 61 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "wise importer", "field": "command", "value": "ran tests near wise importer, 138 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "test command", "field": "file", "value": "ran tests near test command, 26 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "lloyds importer", "field": "threshold", "value": "ran tests near lloyds importer, 100 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "credit note import", "field": "threshold", "value": "ran tests near credit note import, 164 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "rematch command", "field": "threshold", "value": "ran tests near rematch command, 110 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "audit entry", "field": "threshold", "value": "ran tests near audit entry, 26 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "credit note import", "field": "rule", "value": "ran tests near credit note import, 153 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "credit note import", "field": "file", "value": "ran tests near credit note import, 65 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "partial payment", "field": "command", "value": "ran tests near partial payment, 205 passed", "source": "agent"}
+{"day": "2026-09-13", "kind": "observation", "subject": "bank charge", "field": "owner", "value": "ran tests near bank charge, 18 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "decision", "subject": "icici importer", "field": "command", "value": "icici_importer.command.v1", "source": "Priyanka"}
+{"day": "2026-09-16", "kind": "decision", "subject": "posting reversal", "field": "file", "value": "posting_reversal.file.v1", "source": "Tom"}
+{"day": "2026-09-16", "kind": "decision", "subject": "celery retry", "field": "owner", "value": "celery_retry.owner.v1", "source": "Sam"}
+{"day": "2026-09-16", "kind": "observation", "subject": "wise importer", "field": "rule", "value": "ran tests near wise importer, 93 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "matching tolerance", "field": "command", "value": "ran tests near matching tolerance, 130 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "overpayment credit", "field": "owner", "value": "ran tests near overpayment credit, 117 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "overpayment credit", "field": "file", "value": "ran tests near overpayment credit, 119 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "rematch command", "field": "file", "value": "ran tests near rematch command, 30 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "icici importer", "field": "command", "value": "ran tests near icici importer, 72 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "audit entry", "field": "threshold", "value": "ran tests near audit entry, 46 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "matching tolerance", "field": "rule", "value": "ran tests near matching tolerance, 133 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "lint command", "field": "file", "value": "ran tests near lint command, 273 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "celery retry", "field": "threshold", "value": "ran tests near celery retry, 282 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "lint command", "field": "command", "value": "ran tests near lint command, 38 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "revolut importer", "field": "file", "value": "ran tests near revolut importer, 215 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "statement parser", "field": "command", "value": "ran tests near statement parser, 265 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "posting reversal", "field": "threshold", "value": "ran tests near posting reversal, 250 passed", "source": "agent"}
+{"day": "2026-09-16", "kind": "observation", "subject": "migration check", "field": "file", "value": "ran tests near migration check, 274 passed", "source": "agent"}
+{"day": "2026-09-19", "kind": "decision", "subject": "partial payment", "field": "threshold", "value": "partial_payment.threshold.v1", "source": "Anjali"}
+{"day": "2026-09-19", "kind": "decision", "subject": "remittance group", "field": "command", "value": "remittance_group.command.v1", "source": "Tom"}
+{"day": "2026-09-19", "kind": "decision", "subject": "audit entry", "field": "command", "value": "audit_entry.command.v1", "source": "Divya"}
+{"day": "2026-09-19", "kind": "decision", "subject": "statement parser", "field": "file", "value": "statement_parser.file.v1", "source": "Divya"}
+{"day": "2026-09-19", "kind": "decision", "subject": "currency check", "field": "owner", "value": "currency_check.owner.v1", "source": "Anjali"}
+{"day": "2026-09-19", "kind": "observation", "subject": "revolut importer", "field": "command", "value": "ran tests near revolut importer, 25 passed", "source": "agent"}
+{"day": "2026-09-19", "kind": "observation", "subject": "icici importer", "field": "command", "value": "ran tests near icici importer, 179 passed", "source": "agent"}
+{"day": "2026-09-19", "kind": "observation", "subject": "remittance group", "field": "file", "value": "ran tests near remittance group, 135 passed", "source": "agent"}
+{"day": "2026-09-19", "kind": "observation", "subject": "wise importer", "field": "file", "value": "ran tests near wise importer, 14 passed", "source": "agent"}
+{"day": "2026-09-19", "kind": "observation", "subject": "matching tolerance", "field": "file", "value": "ran tests near matching tolerance, 146 passed", "source": "agent"}
+{"day": "2026-09-19", "kind": "observation", "subject": "test command", "field": "owner", "value": "ran tests near test command, 218 passed", "source": "agent"}
+{"day": "2026-09-19", "kind": "observation", "subject": "bank charge", "field": "threshold", "value": "ran tests near bank charge, 203 passed", "source": "agent"}
+{"day": "2026-09-19", "kind": "observation", "subject": "audit entry", "field": "threshold", "value": "ran tests near audit entry, 45 passed", "source": "agent"}
+{"day": "2026-09-19", "kind": "observation", "subject": "icici importer", "field": "rule", "value": "ran tests near icici importer, 202 passed", "source": "agent"}
+{"day": "2026-09-19", "kind": "observation", "subject": "bank charge", "field": "threshold", "value": "ran tests near bank charge, 254 passed", "source": "agent"}
+{"day": "2026-09-19", "kind": "observation", "subject": "migration check", "field": "threshold", "value": "ran tests near migration check, 168 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "decision", "subject": "matching tolerance", "field": "command", "value": "matching_tolerance.command.v1", "source": "Tom"}
+{"day": "2026-09-22", "kind": "decision", "subject": "bank charge", "field": "file", "value": "bank_charge.file.v1", "source": "Divya"}
+{"day": "2026-09-22", "kind": "observation", "subject": "partial payment", "field": "threshold", "value": "ran tests near partial payment, 192 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "posting reversal", "field": "threshold", "value": "ran tests near posting reversal, 9 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "bank charge", "field": "command", "value": "ran tests near bank charge, 249 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "wise importer", "field": "rule", "value": "ran tests near wise importer, 230 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "lloyds importer", "field": "owner", "value": "ran tests near lloyds importer, 112 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "vat rounding", "field": "rule", "value": "ran tests near vat rounding, 272 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 73 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 190 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "wise importer", "field": "threshold", "value": "ran tests near wise importer, 184 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "credit note import", "field": "rule", "value": "ran tests near credit note import, 224 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "migration check", "field": "threshold", "value": "ran tests near migration check, 150 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "migration check", "field": "command", "value": "ran tests near migration check, 200 passed", "source": "agent"}
+{"day": "2026-09-22", "kind": "observation", "subject": "remittance group", "field": "file", "value": "ran tests near remittance group, 60 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "decision", "subject": "vat rounding", "field": "owner", "value": "vat_rounding.owner.v1", "source": "Sam"}
+{"day": "2026-09-25", "kind": "decision", "subject": "posting reversal", "field": "owner", "value": "posting_reversal.owner.v1", "source": "Anjali"}
+{"day": "2026-09-25", "kind": "decision", "subject": "test command", "field": "threshold", "value": "test_command.threshold.v1", "source": "Anjali"}
+{"day": "2026-09-25", "kind": "observation", "subject": "audit entry", "field": "command", "value": "ran tests near audit entry, 188 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "test command", "field": "rule", "value": "ran tests near test command, 128 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "revolut importer", "field": "owner", "value": "ran tests near revolut importer, 96 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "lloyds importer", "field": "owner", "value": "ran tests near lloyds importer, 13 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "rematch command", "field": "owner", "value": "ran tests near rematch command, 55 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "celery retry", "field": "file", "value": "ran tests near celery retry, 129 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "posting reversal", "field": "owner", "value": "ran tests near posting reversal, 145 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "rematch command", "field": "file", "value": "ran tests near rematch command, 114 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "vat rounding", "field": "rule", "value": "ran tests near vat rounding, 244 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "statement parser", "field": "rule", "value": "ran tests near statement parser, 209 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "posting reversal", "field": "owner", "value": "ran tests near posting reversal, 191 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "remittance group", "field": "rule", "value": "ran tests near remittance group, 1 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "partial payment", "field": "owner", "value": "ran tests near partial payment, 16 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "lloyds importer", "field": "file", "value": "ran tests near lloyds importer, 150 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "lint command", "field": "command", "value": "ran tests near lint command, 11 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "overpayment credit", "field": "file", "value": "ran tests near overpayment credit, 134 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 28 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "audit entry", "field": "command", "value": "ran tests near audit entry, 46 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "matching tolerance", "field": "owner", "value": "ran tests near matching tolerance, 79 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "remittance group", "field": "command", "value": "ran tests near remittance group, 163 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "lint command", "field": "rule", "value": "ran tests near lint command, 153 passed", "source": "agent"}
+{"day": "2026-09-25", "kind": "observation", "subject": "audit entry", "field": "threshold", "value": "ran tests near audit entry, 76 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "decision", "subject": "revolut importer", "field": "rule", "value": "revolut_importer.rule.v1", "source": "Priyanka"}
+{"day": "2026-09-28", "kind": "decision", "subject": "revolut importer", "field": "threshold", "value": "revolut_importer.threshold.v1", "source": "Tom"}
+{"day": "2026-09-28", "kind": "decision", "subject": "remittance group", "field": "threshold", "value": "remittance_group.threshold.v1", "source": "Sam"}
+{"day": "2026-09-28", "kind": "decision", "subject": "audit entry", "field": "owner", "value": "audit_entry.owner.v1", "source": "Sam"}
+{"day": "2026-09-28", "kind": "decision", "subject": "celery retry", "field": "file", "value": "celery_retry.file.v1", "source": "Priyanka"}
+{"day": "2026-09-28", "kind": "decision", "subject": "statement parser", "field": "owner", "value": "statement_parser.owner.v1", "source": "Sam"}
+{"day": "2026-09-28", "kind": "observation", "subject": "remittance group", "field": "rule", "value": "ran tests near remittance group, 122 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "audit entry", "field": "command", "value": "ran tests near audit entry, 30 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "rematch command", "field": "rule", "value": "ran tests near rematch command, 211 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "test command", "field": "owner", "value": "ran tests near test command, 188 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "statement parser", "field": "file", "value": "ran tests near statement parser, 6 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "revolut importer", "field": "command", "value": "ran tests near revolut importer, 40 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "matching tolerance", "field": "owner", "value": "ran tests near matching tolerance, 91 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "lloyds importer", "field": "file", "value": "ran tests near lloyds importer, 53 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "remittance group", "field": "command", "value": "ran tests near remittance group, 64 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "celery retry", "field": "owner", "value": "ran tests near celery retry, 65 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "credit note import", "field": "command", "value": "ran tests near credit note import, 55 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "partial payment", "field": "file", "value": "ran tests near partial payment, 222 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "remittance group", "field": "rule", "value": "ran tests near remittance group, 55 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "vat rounding", "field": "rule", "value": "ran tests near vat rounding, 161 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "bank charge", "field": "threshold", "value": "ran tests near bank charge, 60 passed", "source": "agent"}
+{"day": "2026-09-28", "kind": "observation", "subject": "statement parser", "field": "threshold", "value": "ran tests near statement parser, 146 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "decision", "subject": "bank charge", "field": "threshold", "value": "bank_charge.threshold.v1", "source": "Divya"}
+{"day": "2026-10-01", "kind": "decision", "subject": "partial payment", "field": "file", "value": "partial_payment.file.v1", "source": "Divya"}
+{"day": "2026-10-01", "kind": "observation", "subject": "currency check", "field": "command", "value": "ran tests near currency check, 215 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "bank charge", "field": "owner", "value": "ran tests near bank charge, 139 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "icici importer", "field": "rule", "value": "ran tests near icici importer, 162 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "statement parser", "field": "threshold", "value": "ran tests near statement parser, 126 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "migration check", "field": "file", "value": "ran tests near migration check, 7 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "statement parser", "field": "owner", "value": "ran tests near statement parser, 148 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "remittance group", "field": "rule", "value": "ran tests near remittance group, 27 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "remittance group", "field": "command", "value": "ran tests near remittance group, 60 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "wise importer", "field": "threshold", "value": "ran tests near wise importer, 161 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "icici importer", "field": "file", "value": "ran tests near icici importer, 246 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "lint command", "field": "rule", "value": "ran tests near lint command, 9 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "icici importer", "field": "rule", "value": "ran tests near icici importer, 152 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "statement parser", "field": "threshold", "value": "ran tests near statement parser, 62 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "statement parser", "field": "file", "value": "ran tests near statement parser, 213 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "credit note import", "field": "file", "value": "ran tests near credit note import, 93 passed", "source": "agent"}
+{"day": "2026-10-01", "kind": "observation", "subject": "icici importer", "field": "file", "value": "ran tests near icici importer, 44 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "decision", "subject": "vat rounding", "field": "file", "value": "vat_rounding.file.v1", "source": "Priyanka"}
+{"day": "2026-10-04", "kind": "decision", "subject": "test command", "field": "rule", "value": "test_command.rule.v1", "source": "Sam"}
+{"day": "2026-10-04", "kind": "correction", "subject": "statement parser", "field": "file", "value": "statement_parser.file.v2", "source": "Tom"}
+{"day": "2026-10-04", "kind": "correction", "subject": "audit entry", "field": "owner", "value": "audit_entry.owner.v2", "source": "Tom"}
+{"day": "2026-10-04", "kind": "observation", "subject": "overpayment credit", "field": "command", "value": "ran tests near overpayment credit, 64 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 255 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "bank charge", "field": "file", "value": "ran tests near bank charge, 29 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "icici importer", "field": "file", "value": "ran tests near icici importer, 169 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 50 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "statement parser", "field": "file", "value": "ran tests near statement parser, 143 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "vat rounding", "field": "owner", "value": "ran tests near vat rounding, 192 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "currency check", "field": "threshold", "value": "ran tests near currency check, 159 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "lloyds importer", "field": "command", "value": "ran tests near lloyds importer, 116 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "statement parser", "field": "owner", "value": "ran tests near statement parser, 163 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "rematch command", "field": "command", "value": "ran tests near rematch command, 34 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "migration check", "field": "command", "value": "ran tests near migration check, 158 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "rematch command", "field": "threshold", "value": "ran tests near rematch command, 119 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "celery retry", "field": "threshold", "value": "ran tests near celery retry, 130 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "celery retry", "field": "owner", "value": "ran tests near celery retry, 199 passed", "source": "agent"}
+{"day": "2026-10-04", "kind": "observation", "subject": "currency check", "field": "rule", "value": "ran tests near currency check, 208 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "decision", "subject": "credit note import", "field": "command", "value": "credit_note_import.command.v1", "source": "Sam"}
+{"day": "2026-10-07", "kind": "decision", "subject": "rematch command", "field": "file", "value": "rematch_command.file.v1", "source": "Anjali"}
+{"day": "2026-10-07", "kind": "decision", "subject": "migration check", "field": "threshold", "value": "migration_check.threshold.v1", "source": "Anjali"}
+{"day": "2026-10-07", "kind": "decision", "subject": "lint command", "field": "rule", "value": "lint_command.rule.v1", "source": "Priyanka"}
+{"day": "2026-10-07", "kind": "observation", "subject": "test command", "field": "file", "value": "ran tests near test command, 260 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "observation", "subject": "audit entry", "field": "owner", "value": "ran tests near audit entry, 146 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "observation", "subject": "revolut importer", "field": "owner", "value": "ran tests near revolut importer, 91 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "observation", "subject": "wise importer", "field": "command", "value": "ran tests near wise importer, 236 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 1 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "observation", "subject": "posting reversal", "field": "file", "value": "ran tests near posting reversal, 221 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "observation", "subject": "overpayment credit", "field": "file", "value": "ran tests near overpayment credit, 88 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "observation", "subject": "bank charge", "field": "threshold", "value": "ran tests near bank charge, 295 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "observation", "subject": "lint command", "field": "threshold", "value": "ran tests near lint command, 42 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "observation", "subject": "vat rounding", "field": "owner", "value": "ran tests near vat rounding, 225 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "observation", "subject": "remittance group", "field": "command", "value": "ran tests near remittance group, 145 passed", "source": "agent"}
+{"day": "2026-10-07", "kind": "observation", "subject": "lloyds importer", "field": "threshold", "value": "ran tests near lloyds importer, 34 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "decision", "subject": "wise importer", "field": "command", "value": "wise_importer.command.v1", "source": "Anjali"}
+{"day": "2026-10-10", "kind": "decision", "subject": "credit note import", "field": "file", "value": "credit_note_import.file.v1", "source": "Tom"}
+{"day": "2026-10-10", "kind": "correction", "subject": "currency check", "field": "owner", "value": "currency_check.owner.v2", "source": "Tom"}
+{"day": "2026-10-10", "kind": "observation", "subject": "bank charge", "field": "command", "value": "ran tests near bank charge, 243 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "revolut importer", "field": "command", "value": "ran tests near revolut importer, 31 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "celery retry", "field": "threshold", "value": "ran tests near celery retry, 290 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "revolut importer", "field": "threshold", "value": "ran tests near revolut importer, 50 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "credit note import", "field": "owner", "value": "ran tests near credit note import, 282 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 35 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "icici importer", "field": "file", "value": "ran tests near icici importer, 32 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "vat rounding", "field": "file", "value": "ran tests near vat rounding, 27 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "icici importer", "field": "owner", "value": "ran tests near icici importer, 201 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "test command", "field": "owner", "value": "ran tests near test command, 30 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "credit note import", "field": "command", "value": "ran tests near credit note import, 53 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "audit entry", "field": "rule", "value": "ran tests near audit entry, 27 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "vat rounding", "field": "file", "value": "ran tests near vat rounding, 69 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "test command", "field": "command", "value": "ran tests near test command, 199 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "currency check", "field": "file", "value": "ran tests near currency check, 70 passed", "source": "agent"}
+{"day": "2026-10-10", "kind": "observation", "subject": "lloyds importer", "field": "rule", "value": "ran tests near lloyds importer, 249 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "decision", "subject": "credit note import", "field": "threshold", "value": "credit_note_import.threshold.v1", "source": "Tom"}
+{"day": "2026-10-13", "kind": "decision", "subject": "lint command", "field": "owner", "value": "lint_command.owner.v1", "source": "Anjali"}
+{"day": "2026-10-13", "kind": "decision", "subject": "celery retry", "field": "command", "value": "celery_retry.command.v1", "source": "Divya"}
+{"day": "2026-10-13", "kind": "correction", "subject": "partial payment", "field": "threshold", "value": "partial_payment.threshold.v2", "source": "Tom"}
+{"day": "2026-10-13", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 44 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "currency check", "field": "rule", "value": "ran tests near currency check, 32 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "matching tolerance", "field": "rule", "value": "ran tests near matching tolerance, 88 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "celery retry", "field": "file", "value": "ran tests near celery retry, 79 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "migration check", "field": "command", "value": "ran tests near migration check, 272 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "lloyds importer", "field": "command", "value": "ran tests near lloyds importer, 104 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "partial payment", "field": "rule", "value": "ran tests near partial payment, 97 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "migration check", "field": "rule", "value": "ran tests near migration check, 142 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "wise importer", "field": "file", "value": "ran tests near wise importer, 79 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "posting reversal", "field": "command", "value": "ran tests near posting reversal, 239 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "currency check", "field": "command", "value": "ran tests near currency check, 71 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "lloyds importer", "field": "threshold", "value": "ran tests near lloyds importer, 139 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "posting reversal", "field": "threshold", "value": "ran tests near posting reversal, 57 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "vat rounding", "field": "command", "value": "ran tests near vat rounding, 169 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "test command", "field": "rule", "value": "ran tests near test command, 222 passed", "source": "agent"}
+{"day": "2026-10-13", "kind": "observation", "subject": "audit entry", "field": "threshold", "value": "ran tests near audit entry, 117 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "decision", "subject": "matching tolerance", "field": "threshold", "value": "matching_tolerance.threshold.v1", "source": "Divya"}
+{"day": "2026-10-16", "kind": "decision", "subject": "overpayment credit", "field": "file", "value": "overpayment_credit.file.v1", "source": "Anjali"}
+{"day": "2026-10-16", "kind": "observation", "subject": "wise importer", "field": "rule", "value": "ran tests near wise importer, 134 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "posting reversal", "field": "command", "value": "ran tests near posting reversal, 135 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "remittance group", "field": "file", "value": "ran tests near remittance group, 176 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "statement parser", "field": "threshold", "value": "ran tests near statement parser, 228 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 248 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "lint command", "field": "owner", "value": "ran tests near lint command, 275 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "overpayment credit", "field": "threshold", "value": "ran tests near overpayment credit, 219 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "remittance group", "field": "file", "value": "ran tests near remittance group, 11 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "wise importer", "field": "owner", "value": "ran tests near wise importer, 134 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "credit note import", "field": "threshold", "value": "ran tests near credit note import, 225 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "remittance group", "field": "command", "value": "ran tests near remittance group, 22 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "revolut importer", "field": "file", "value": "ran tests near revolut importer, 69 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "lint command", "field": "owner", "value": "ran tests near lint command, 290 passed", "source": "agent"}
+{"day": "2026-10-16", "kind": "observation", "subject": "rematch command", "field": "threshold", "value": "ran tests near rematch command, 140 passed", "source": "agent"}
+{"day": "2026-10-19", "kind": "decision", "subject": "overpayment credit", "field": "rule", "value": "overpayment_credit.rule.v1", "source": "Divya"}
+{"day": "2026-10-19", "kind": "decision", "subject": "posting reversal", "field": "command", "value": "posting_reversal.command.v1", "source": "Tom"}
+{"day": "2026-10-19", "kind": "correction", "subject": "posting reversal", "field": "file", "value": "posting_reversal.file.v2", "source": "Tom"}
+{"day": "2026-10-19", "kind": "observation", "subject": "rematch command", "field": "file", "value": "ran tests near rematch command, 174 passed", "source": "agent"}
+{"day": "2026-10-19", "kind": "observation", "subject": "statement parser", "field": "threshold", "value": "ran tests near statement parser, 109 passed", "source": "agent"}
+{"day": "2026-10-19", "kind": "observation", "subject": "audit entry", "field": "rule", "value": "ran tests near audit entry, 269 passed", "source": "agent"}
+{"day": "2026-10-19", "kind": "observation", "subject": "test command", "field": "rule", "value": "ran tests near test command, 10 passed", "source": "agent"}
+{"day": "2026-10-19", "kind": "observation", "subject": "statement parser", "field": "command", "value": "ran tests near statement parser, 178 passed", "source": "agent"}
+{"day": "2026-10-19", "kind": "observation", "subject": "migration check", "field": "threshold", "value": "ran tests near migration check, 35 passed", "source": "agent"}
+{"day": "2026-10-19", "kind": "observation", "subject": "bank charge", "field": "file", "value": "ran tests near bank charge, 145 passed", "source": "agent"}
+{"day": "2026-10-19", "kind": "observation", "subject": "currency check", "field": "rule", "value": "ran tests near currency check, 182 passed", "source": "agent"}
+{"day": "2026-10-19", "kind": "observation", "subject": "posting reversal", "field": "file", "value": "ran tests near posting reversal, 252 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "decision", "subject": "partial payment", "field": "command", "value": "partial_payment.command.v1", "source": "Tom"}
+{"day": "2026-10-22", "kind": "decision", "subject": "overpayment credit", "field": "threshold", "value": "overpayment_credit.threshold.v1", "source": "Sam"}
+{"day": "2026-10-22", "kind": "decision", "subject": "statement parser", "field": "rule", "value": "statement_parser.rule.v1", "source": "Priyanka"}
+{"day": "2026-10-22", "kind": "observation", "subject": "remittance group", "field": "owner", "value": "ran tests near remittance group, 189 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "matching tolerance", "field": "file", "value": "ran tests near matching tolerance, 257 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "partial payment", "field": "rule", "value": "ran tests near partial payment, 265 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "rematch command", "field": "file", "value": "ran tests near rematch command, 175 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "test command", "field": "owner", "value": "ran tests near test command, 148 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "vat rounding", "field": "owner", "value": "ran tests near vat rounding, 280 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "rematch command", "field": "file", "value": "ran tests near rematch command, 194 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "lint command", "field": "file", "value": "ran tests near lint command, 14 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "lint command", "field": "owner", "value": "ran tests near lint command, 295 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "partial payment", "field": "command", "value": "ran tests near partial payment, 89 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "currency check", "field": "command", "value": "ran tests near currency check, 277 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "remittance group", "field": "command", "value": "ran tests near remittance group, 75 passed", "source": "agent"}
+{"day": "2026-10-22", "kind": "observation", "subject": "test command", "field": "rule", "value": "ran tests near test command, 295 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "decision", "subject": "remittance group", "field": "file", "value": "remittance_group.file.v1", "source": "Sam"}
+{"day": "2026-10-25", "kind": "observation", "subject": "revolut importer", "field": "file", "value": "ran tests near revolut importer, 208 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "observation", "subject": "test command", "field": "command", "value": "ran tests near test command, 96 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "observation", "subject": "posting reversal", "field": "rule", "value": "ran tests near posting reversal, 62 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 70 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "observation", "subject": "lloyds importer", "field": "file", "value": "ran tests near lloyds importer, 26 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "observation", "subject": "lint command", "field": "owner", "value": "ran tests near lint command, 286 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "observation", "subject": "rematch command", "field": "file", "value": "ran tests near rematch command, 196 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "observation", "subject": "matching tolerance", "field": "command", "value": "ran tests near matching tolerance, 75 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "observation", "subject": "test command", "field": "command", "value": "ran tests near test command, 35 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "observation", "subject": "test command", "field": "threshold", "value": "ran tests near test command, 15 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "observation", "subject": "test command", "field": "file", "value": "ran tests near test command, 252 passed", "source": "agent"}
+{"day": "2026-10-25", "kind": "observation", "subject": "credit note import", "field": "owner", "value": "ran tests near credit note import, 291 passed", "source": "agent"}
+{"day": "2026-10-28", "kind": "decision", "subject": "test command", "field": "command", "value": "test_command.command.v1", "source": "Priyanka"}
+{"day": "2026-10-28", "kind": "observation", "subject": "vat rounding", "field": "rule", "value": "ran tests near vat rounding, 127 passed", "source": "agent"}
+{"day": "2026-10-28", "kind": "observation", "subject": "posting reversal", "field": "threshold", "value": "ran tests near posting reversal, 186 passed", "source": "agent"}
+{"day": "2026-10-28", "kind": "observation", "subject": "partial payment", "field": "command", "value": "ran tests near partial payment, 283 passed", "source": "agent"}
+{"day": "2026-10-28", "kind": "observation", "subject": "matching tolerance", "field": "command", "value": "ran tests near matching tolerance, 185 passed", "source": "agent"}
+{"day": "2026-10-28", "kind": "observation", "subject": "currency check", "field": "command", "value": "ran tests near currency check, 142 passed", "source": "agent"}
+{"day": "2026-10-28", "kind": "observation", "subject": "currency check", "field": "threshold", "value": "ran tests near currency check, 168 passed", "source": "agent"}
+{"day": "2026-10-28", "kind": "observation", "subject": "icici importer", "field": "rule", "value": "ran tests near icici importer, 107 passed", "source": "agent"}
+{"day": "2026-10-28", "kind": "observation", "subject": "statement parser", "field": "threshold", "value": "ran tests near statement parser, 116 passed", "source": "agent"}
+{"day": "2026-10-28", "kind": "observation", "subject": "revolut importer", "field": "file", "value": "ran tests near revolut importer, 170 passed", "source": "agent"}
+{"day": "2026-10-28", "kind": "observation", "subject": "rematch command", "field": "file", "value": "ran tests near rematch command, 86 passed", "source": "agent"}
+{"day": "2026-10-28", "kind": "observation", "subject": "overpayment credit", "field": "threshold", "value": "ran tests near overpayment credit, 75 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "decision", "subject": "revolut importer", "field": "owner", "value": "revolut_importer.owner.v1", "source": "Sam"}
+{"day": "2026-11-01", "kind": "decision", "subject": "audit entry", "field": "rule", "value": "audit_entry.rule.v1", "source": "Tom"}
+{"day": "2026-11-01", "kind": "observation", "subject": "migration check", "field": "owner", "value": "ran tests near migration check, 163 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "partial payment", "field": "rule", "value": "ran tests near partial payment, 92 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "revolut importer", "field": "owner", "value": "ran tests near revolut importer, 240 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "partial payment", "field": "command", "value": "ran tests near partial payment, 298 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "celery retry", "field": "threshold", "value": "ran tests near celery retry, 113 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "revolut importer", "field": "owner", "value": "ran tests near revolut importer, 110 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "currency check", "field": "threshold", "value": "ran tests near currency check, 94 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "lloyds importer", "field": "threshold", "value": "ran tests near lloyds importer, 45 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "icici importer", "field": "rule", "value": "ran tests near icici importer, 237 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "partial payment", "field": "threshold", "value": "ran tests near partial payment, 203 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 100 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "celery retry", "field": "file", "value": "ran tests near celery retry, 257 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "currency check", "field": "threshold", "value": "ran tests near currency check, 139 passed", "source": "agent"}
+{"day": "2026-11-01", "kind": "observation", "subject": "matching tolerance", "field": "command", "value": "ran tests near matching tolerance, 32 passed", "source": "agent"}
+{"day": "2026-11-04", "kind": "decision", "subject": "lloyds importer", "field": "command", "value": "lloyds_importer.command.v1", "source": "Divya"}
+{"day": "2026-11-04", "kind": "decision", "subject": "wise importer", "field": "file", "value": "wise_importer.file.v1", "source": "Priyanka"}
+{"day": "2026-11-04", "kind": "decision", "subject": "wise importer", "field": "rule", "value": "wise_importer.rule.v1", "source": "Anjali"}
+{"day": "2026-11-04", "kind": "decision", "subject": "currency check", "field": "file", "value": "currency_check.file.v1", "source": "Sam"}
+{"day": "2026-11-04", "kind": "observation", "subject": "celery retry", "field": "threshold", "value": "ran tests near celery retry, 22 passed", "source": "agent"}
+{"day": "2026-11-04", "kind": "observation", "subject": "lint command", "field": "threshold", "value": "ran tests near lint command, 71 passed", "source": "agent"}
+{"day": "2026-11-04", "kind": "observation", "subject": "remittance group", "field": "threshold", "value": "ran tests near remittance group, 25 passed", "source": "agent"}
+{"day": "2026-11-04", "kind": "observation", "subject": "revolut importer", "field": "file", "value": "ran tests near revolut importer, 187 passed", "source": "agent"}
+{"day": "2026-11-04", "kind": "observation", "subject": "rematch command", "field": "owner", "value": "ran tests near rematch command, 65 passed", "source": "agent"}
+{"day": "2026-11-04", "kind": "observation", "subject": "currency check", "field": "owner", "value": "ran tests near currency check, 11 passed", "source": "agent"}
+{"day": "2026-11-04", "kind": "observation", "subject": "overpayment credit", "field": "owner", "value": "ran tests near overpayment credit, 173 passed", "source": "agent"}
+{"day": "2026-11-04", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 279 passed", "source": "agent"}
+{"day": "2026-11-04", "kind": "observation", "subject": "audit entry", "field": "command", "value": "ran tests near audit entry, 188 passed", "source": "agent"}
+{"day": "2026-11-04", "kind": "observation", "subject": "overpayment credit", "field": "threshold", "value": "ran tests near overpayment credit, 187 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "decision", "subject": "matching tolerance", "field": "rule", "value": "matching_tolerance.rule.v1", "source": "Sam"}
+{"day": "2026-11-07", "kind": "decision", "subject": "migration check", "field": "file", "value": "migration_check.file.v1", "source": "Priyanka"}
+{"day": "2026-11-07", "kind": "correction", "subject": "lint command", "field": "owner", "value": "lint_command.owner.v2", "source": "Tom"}
+{"day": "2026-11-07", "kind": "observation", "subject": "icici importer", "field": "file", "value": "ran tests near icici importer, 33 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "observation", "subject": "rematch command", "field": "file", "value": "ran tests near rematch command, 92 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "observation", "subject": "revolut importer", "field": "rule", "value": "ran tests near revolut importer, 204 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "observation", "subject": "partial payment", "field": "file", "value": "ran tests near partial payment, 246 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "observation", "subject": "icici importer", "field": "owner", "value": "ran tests near icici importer, 243 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "observation", "subject": "credit note import", "field": "rule", "value": "ran tests near credit note import, 111 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "observation", "subject": "statement parser", "field": "threshold", "value": "ran tests near statement parser, 6 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "observation", "subject": "audit entry", "field": "owner", "value": "ran tests near audit entry, 266 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "observation", "subject": "icici importer", "field": "threshold", "value": "ran tests near icici importer, 283 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "observation", "subject": "matching tolerance", "field": "rule", "value": "ran tests near matching tolerance, 174 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "observation", "subject": "currency check", "field": "threshold", "value": "ran tests near currency check, 237 passed", "source": "agent"}
+{"day": "2026-11-07", "kind": "observation", "subject": "remittance group", "field": "command", "value": "ran tests near remittance group, 265 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "decision", "subject": "bank charge", "field": "command", "value": "bank_charge.command.v1", "source": "Sam"}
+{"day": "2026-11-10", "kind": "observation", "subject": "bank charge", "field": "file", "value": "ran tests near bank charge, 7 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "remittance group", "field": "command", "value": "ran tests near remittance group, 98 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "currency check", "field": "command", "value": "ran tests near currency check, 221 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "revolut importer", "field": "owner", "value": "ran tests near revolut importer, 19 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "bank charge", "field": "rule", "value": "ran tests near bank charge, 291 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "wise importer", "field": "command", "value": "ran tests near wise importer, 298 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "revolut importer", "field": "command", "value": "ran tests near revolut importer, 207 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "matching tolerance", "field": "owner", "value": "ran tests near matching tolerance, 54 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "vat rounding", "field": "file", "value": "ran tests near vat rounding, 253 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "overpayment credit", "field": "threshold", "value": "ran tests near overpayment credit, 82 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "test command", "field": "command", "value": "ran tests near test command, 258 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "wise importer", "field": "owner", "value": "ran tests near wise importer, 76 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "vat rounding", "field": "rule", "value": "ran tests near vat rounding, 111 passed", "source": "agent"}
+{"day": "2026-11-10", "kind": "observation", "subject": "test command", "field": "owner", "value": "ran tests near test command, 73 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "bank charge", "field": "file", "value": "ran tests near bank charge, 158 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "icici importer", "field": "threshold", "value": "ran tests near icici importer, 172 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "currency check", "field": "threshold", "value": "ran tests near currency check, 186 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "rematch command", "field": "file", "value": "ran tests near rematch command, 48 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "posting reversal", "field": "command", "value": "ran tests near posting reversal, 219 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "celery retry", "field": "rule", "value": "ran tests near celery retry, 180 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "bank charge", "field": "file", "value": "ran tests near bank charge, 267 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "credit note import", "field": "rule", "value": "ran tests near credit note import, 161 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "icici importer", "field": "threshold", "value": "ran tests near icici importer, 98 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 83 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "statement parser", "field": "threshold", "value": "ran tests near statement parser, 196 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "revolut importer", "field": "command", "value": "ran tests near revolut importer, 13 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "lint command", "field": "owner", "value": "ran tests near lint command, 141 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "vat rounding", "field": "owner", "value": "ran tests near vat rounding, 208 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "partial payment", "field": "owner", "value": "ran tests near partial payment, 125 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "bank charge", "field": "threshold", "value": "ran tests near bank charge, 61 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 21 passed", "source": "agent"}
+{"day": "2026-11-13", "kind": "observation", "subject": "migration check", "field": "command", "value": "ran tests near migration check, 22 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "partial payment", "field": "command", "value": "ran tests near partial payment, 101 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "vat rounding", "field": "file", "value": "ran tests near vat rounding, 167 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "statement parser", "field": "command", "value": "ran tests near statement parser, 44 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "wise importer", "field": "threshold", "value": "ran tests near wise importer, 47 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 93 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "bank charge", "field": "file", "value": "ran tests near bank charge, 234 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "overpayment credit", "field": "rule", "value": "ran tests near overpayment credit, 204 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "audit entry", "field": "file", "value": "ran tests near audit entry, 194 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 25 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 248 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "credit note import", "field": "threshold", "value": "ran tests near credit note import, 105 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "credit note import", "field": "command", "value": "ran tests near credit note import, 160 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 2 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "migration check", "field": "owner", "value": "ran tests near migration check, 56 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "currency check", "field": "rule", "value": "ran tests near currency check, 282 passed", "source": "agent"}
+{"day": "2026-11-16", "kind": "observation", "subject": "celery retry", "field": "owner", "value": "ran tests near celery retry, 19 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "correction", "subject": "overpayment credit", "field": "threshold", "value": "overpayment_credit.threshold.v2", "source": "Tom"}
+{"day": "2026-11-19", "kind": "observation", "subject": "lint command", "field": "file", "value": "ran tests near lint command, 252 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 283 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "statement parser", "field": "file", "value": "ran tests near statement parser, 135 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "icici importer", "field": "file", "value": "ran tests near icici importer, 49 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "migration check", "field": "rule", "value": "ran tests near migration check, 206 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "vat rounding", "field": "command", "value": "ran tests near vat rounding, 286 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "lloyds importer", "field": "threshold", "value": "ran tests near lloyds importer, 292 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "credit note import", "field": "owner", "value": "ran tests near credit note import, 275 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "icici importer", "field": "rule", "value": "ran tests near icici importer, 49 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "bank charge", "field": "file", "value": "ran tests near bank charge, 178 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "audit entry", "field": "file", "value": "ran tests near audit entry, 120 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "lloyds importer", "field": "command", "value": "ran tests near lloyds importer, 13 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "lloyds importer", "field": "command", "value": "ran tests near lloyds importer, 144 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "posting reversal", "field": "rule", "value": "ran tests near posting reversal, 73 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "currency check", "field": "file", "value": "ran tests near currency check, 235 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "overpayment credit", "field": "rule", "value": "ran tests near overpayment credit, 261 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "icici importer", "field": "threshold", "value": "ran tests near icici importer, 197 passed", "source": "agent"}
+{"day": "2026-11-19", "kind": "observation", "subject": "rematch command", "field": "command", "value": "ran tests near rematch command, 2 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "correction", "subject": "overpayment credit", "field": "rule", "value": "overpayment_credit.rule.v2", "source": "Tom"}
+{"day": "2026-11-22", "kind": "observation", "subject": "rematch command", "field": "rule", "value": "ran tests near rematch command, 42 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "audit entry", "field": "threshold", "value": "ran tests near audit entry, 130 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "partial payment", "field": "command", "value": "ran tests near partial payment, 185 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "remittance group", "field": "owner", "value": "ran tests near remittance group, 203 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "overpayment credit", "field": "rule", "value": "ran tests near overpayment credit, 205 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "migration check", "field": "threshold", "value": "ran tests near migration check, 257 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "statement parser", "field": "threshold", "value": "ran tests near statement parser, 24 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "vat rounding", "field": "rule", "value": "ran tests near vat rounding, 228 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "migration check", "field": "command", "value": "ran tests near migration check, 139 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "matching tolerance", "field": "command", "value": "ran tests near matching tolerance, 106 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "overpayment credit", "field": "threshold", "value": "ran tests near overpayment credit, 250 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "audit entry", "field": "file", "value": "ran tests near audit entry, 46 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "celery retry", "field": "owner", "value": "ran tests near celery retry, 102 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 8 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "partial payment", "field": "file", "value": "ran tests near partial payment, 246 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "rematch command", "field": "threshold", "value": "ran tests near rematch command, 268 passed", "source": "agent"}
+{"day": "2026-11-22", "kind": "observation", "subject": "icici importer", "field": "file", "value": "ran tests near icici importer, 38 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "correction", "subject": "posting reversal", "field": "command", "value": "posting_reversal.command.v2", "source": "Tom"}
+{"day": "2026-11-25", "kind": "observation", "subject": "rematch command", "field": "file", "value": "ran tests near rematch command, 68 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "audit entry", "field": "command", "value": "ran tests near audit entry, 42 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "icici importer", "field": "file", "value": "ran tests near icici importer, 222 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "revolut importer", "field": "command", "value": "ran tests near revolut importer, 140 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "overpayment credit", "field": "threshold", "value": "ran tests near overpayment credit, 45 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "lloyds importer", "field": "threshold", "value": "ran tests near lloyds importer, 13 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "wise importer", "field": "command", "value": "ran tests near wise importer, 120 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "migration check", "field": "threshold", "value": "ran tests near migration check, 162 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "vat rounding", "field": "file", "value": "ran tests near vat rounding, 216 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "bank charge", "field": "owner", "value": "ran tests near bank charge, 201 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "bank charge", "field": "owner", "value": "ran tests near bank charge, 32 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "test command", "field": "command", "value": "ran tests near test command, 143 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "celery retry", "field": "file", "value": "ran tests near celery retry, 185 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "overpayment credit", "field": "owner", "value": "ran tests near overpayment credit, 262 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "revolut importer", "field": "threshold", "value": "ran tests near revolut importer, 88 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "test command", "field": "file", "value": "ran tests near test command, 150 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "lloyds importer", "field": "rule", "value": "ran tests near lloyds importer, 165 passed", "source": "agent"}
+{"day": "2026-11-25", "kind": "observation", "subject": "posting reversal", "field": "rule", "value": "ran tests near posting reversal, 97 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "correction", "subject": "celery retry", "field": "command", "value": "celery_retry.command.v2", "source": "Tom"}
+{"day": "2026-11-28", "kind": "observation", "subject": "wise importer", "field": "threshold", "value": "ran tests near wise importer, 37 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "revolut importer", "field": "threshold", "value": "ran tests near revolut importer, 290 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "posting reversal", "field": "rule", "value": "ran tests near posting reversal, 120 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "vat rounding", "field": "rule", "value": "ran tests near vat rounding, 276 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "test command", "field": "command", "value": "ran tests near test command, 234 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "lint command", "field": "rule", "value": "ran tests near lint command, 167 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "partial payment", "field": "file", "value": "ran tests near partial payment, 145 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "vat rounding", "field": "command", "value": "ran tests near vat rounding, 164 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "vat rounding", "field": "owner", "value": "ran tests near vat rounding, 238 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "icici importer", "field": "command", "value": "ran tests near icici importer, 221 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "overpayment credit", "field": "file", "value": "ran tests near overpayment credit, 279 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "currency check", "field": "rule", "value": "ran tests near currency check, 140 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "overpayment credit", "field": "command", "value": "ran tests near overpayment credit, 210 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "lloyds importer", "field": "rule", "value": "ran tests near lloyds importer, 134 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "icici importer", "field": "file", "value": "ran tests near icici importer, 25 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "bank charge", "field": "file", "value": "ran tests near bank charge, 38 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "vat rounding", "field": "file", "value": "ran tests near vat rounding, 68 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "icici importer", "field": "threshold", "value": "ran tests near icici importer, 222 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "migration check", "field": "file", "value": "ran tests near migration check, 22 passed", "source": "agent"}
+{"day": "2026-11-28", "kind": "observation", "subject": "matching tolerance", "field": "file", "value": "ran tests near matching tolerance, 9 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "revolut importer", "field": "rule", "value": "ran tests near revolut importer, 194 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "remittance group", "field": "owner", "value": "ran tests near remittance group, 175 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 167 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "wise importer", "field": "owner", "value": "ran tests near wise importer, 42 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "wise importer", "field": "command", "value": "ran tests near wise importer, 18 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "migration check", "field": "owner", "value": "ran tests near migration check, 207 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "remittance group", "field": "file", "value": "ran tests near remittance group, 257 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "rematch command", "field": "threshold", "value": "ran tests near rematch command, 14 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "test command", "field": "file", "value": "ran tests near test command, 188 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "revolut importer", "field": "file", "value": "ran tests near revolut importer, 134 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "lloyds importer", "field": "threshold", "value": "ran tests near lloyds importer, 149 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "revolut importer", "field": "threshold", "value": "ran tests near revolut importer, 154 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "revolut importer", "field": "owner", "value": "ran tests near revolut importer, 16 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "wise importer", "field": "threshold", "value": "ran tests near wise importer, 169 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "remittance group", "field": "file", "value": "ran tests near remittance group, 235 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "overpayment credit", "field": "file", "value": "ran tests near overpayment credit, 12 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "overpayment credit", "field": "threshold", "value": "ran tests near overpayment credit, 227 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "revolut importer", "field": "rule", "value": "ran tests near revolut importer, 241 passed", "source": "agent"}
+{"day": "2026-12-01", "kind": "observation", "subject": "test command", "field": "file", "value": "ran tests near test command, 99 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "celery retry", "field": "rule", "value": "ran tests near celery retry, 32 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "remittance group", "field": "command", "value": "ran tests near remittance group, 213 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "remittance group", "field": "command", "value": "ran tests near remittance group, 162 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "lint command", "field": "file", "value": "ran tests near lint command, 284 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "celery retry", "field": "owner", "value": "ran tests near celery retry, 225 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "rematch command", "field": "threshold", "value": "ran tests near rematch command, 204 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "partial payment", "field": "rule", "value": "ran tests near partial payment, 79 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "overpayment credit", "field": "command", "value": "ran tests near overpayment credit, 79 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 182 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "lloyds importer", "field": "command", "value": "ran tests near lloyds importer, 119 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "currency check", "field": "rule", "value": "ran tests near currency check, 270 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "bank charge", "field": "rule", "value": "ran tests near bank charge, 89 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "partial payment", "field": "threshold", "value": "ran tests near partial payment, 200 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "overpayment credit", "field": "threshold", "value": "ran tests near overpayment credit, 191 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "audit entry", "field": "owner", "value": "ran tests near audit entry, 29 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "lint command", "field": "rule", "value": "ran tests near lint command, 49 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "wise importer", "field": "owner", "value": "ran tests near wise importer, 186 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "celery retry", "field": "rule", "value": "ran tests near celery retry, 219 passed", "source": "agent"}
+{"day": "2026-12-04", "kind": "observation", "subject": "currency check", "field": "command", "value": "ran tests near currency check, 254 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "overpayment credit", "field": "file", "value": "ran tests near overpayment credit, 178 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "bank charge", "field": "threshold", "value": "ran tests near bank charge, 229 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "audit entry", "field": "command", "value": "ran tests near audit entry, 217 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "audit entry", "field": "file", "value": "ran tests near audit entry, 114 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "test command", "field": "threshold", "value": "ran tests near test command, 275 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "partial payment", "field": "command", "value": "ran tests near partial payment, 221 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "revolut importer", "field": "command", "value": "ran tests near revolut importer, 89 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "revolut importer", "field": "file", "value": "ran tests near revolut importer, 37 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "overpayment credit", "field": "rule", "value": "ran tests near overpayment credit, 85 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "overpayment credit", "field": "rule", "value": "ran tests near overpayment credit, 48 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "lint command", "field": "command", "value": "ran tests near lint command, 41 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "test command", "field": "rule", "value": "ran tests near test command, 171 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "overpayment credit", "field": "file", "value": "ran tests near overpayment credit, 192 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "migration check", "field": "file", "value": "ran tests near migration check, 35 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "matching tolerance", "field": "threshold", "value": "ran tests near matching tolerance, 12 passed", "source": "agent"}
+{"day": "2026-12-07", "kind": "observation", "subject": "overpayment credit", "field": "file", "value": "ran tests near overpayment credit, 64 passed", "source": "agent"}
+{"day": "2026-12-10", "kind": "correction", "subject": "wise importer", "field": "file", "value": "wise_importer.file.v2", "source": "Tom"}
+{"day": "2026-12-10", "kind": "observation", "subject": "credit note import", "field": "threshold", "value": "ran tests near credit note import, 120 passed", "source": "agent"}
+{"day": "2026-12-10", "kind": "observation", "subject": "migration check", "field": "owner", "value": "ran tests near migration check, 133 passed", "source": "agent"}
+{"day": "2026-12-10", "kind": "observation", "subject": "bank charge", "field": "file", "value": "ran tests near bank charge, 119 passed", "source": "agent"}
+{"day": "2026-12-10", "kind": "observation", "subject": "partial payment", "field": "command", "value": "ran tests near partial payment, 157 passed", "source": "agent"}
+{"day": "2026-12-10", "kind": "observation", "subject": "credit note import", "field": "rule", "value": "ran tests near credit note import, 251 passed", "source": "agent"}
+{"day": "2026-12-10", "kind": "observation", "subject": "migration check", "field": "rule", "value": "ran tests near migration check, 297 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "correction", "subject": "partial payment", "field": "command", "value": "partial_payment.command.v2", "source": "Tom"}
+{"day": "2026-12-13", "kind": "observation", "subject": "celery retry", "field": "file", "value": "ran tests near celery retry, 192 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "celery retry", "field": "threshold", "value": "ran tests near celery retry, 212 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "lloyds importer", "field": "command", "value": "ran tests near lloyds importer, 266 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "revolut importer", "field": "file", "value": "ran tests near revolut importer, 211 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "wise importer", "field": "rule", "value": "ran tests near wise importer, 92 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "lint command", "field": "file", "value": "ran tests near lint command, 183 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "credit note import", "field": "threshold", "value": "ran tests near credit note import, 23 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "matching tolerance", "field": "file", "value": "ran tests near matching tolerance, 15 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "matching tolerance", "field": "rule", "value": "ran tests near matching tolerance, 256 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "lint command", "field": "owner", "value": "ran tests near lint command, 285 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "celery retry", "field": "command", "value": "ran tests near celery retry, 124 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "rematch command", "field": "owner", "value": "ran tests near rematch command, 193 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "lint command", "field": "command", "value": "ran tests near lint command, 128 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "vat rounding", "field": "command", "value": "ran tests near vat rounding, 54 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "icici importer", "field": "rule", "value": "ran tests near icici importer, 250 passed", "source": "agent"}
+{"day": "2026-12-13", "kind": "observation", "subject": "revolut importer", "field": "file", "value": "ran tests near revolut importer, 290 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "correction", "subject": "matching tolerance", "field": "rule", "value": "matching_tolerance.rule.v2", "source": "Tom"}
+{"day": "2026-12-16", "kind": "correction", "subject": "icici importer", "field": "file", "value": "icici_importer.file.v2", "source": "Tom"}
+{"day": "2026-12-16", "kind": "observation", "subject": "icici importer", "field": "threshold", "value": "ran tests near icici importer, 120 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "remittance group", "field": "rule", "value": "ran tests near remittance group, 251 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "credit note import", "field": "owner", "value": "ran tests near credit note import, 282 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "partial payment", "field": "threshold", "value": "ran tests near partial payment, 41 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "bank charge", "field": "rule", "value": "ran tests near bank charge, 124 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "icici importer", "field": "rule", "value": "ran tests near icici importer, 114 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "statement parser", "field": "command", "value": "ran tests near statement parser, 44 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "partial payment", "field": "threshold", "value": "ran tests near partial payment, 121 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "partial payment", "field": "command", "value": "ran tests near partial payment, 296 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "remittance group", "field": "owner", "value": "ran tests near remittance group, 215 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "currency check", "field": "threshold", "value": "ran tests near currency check, 131 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "bank charge", "field": "owner", "value": "ran tests near bank charge, 148 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "lloyds importer", "field": "threshold", "value": "ran tests near lloyds importer, 236 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "matching tolerance", "field": "command", "value": "ran tests near matching tolerance, 276 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "revolut importer", "field": "file", "value": "ran tests near revolut importer, 175 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "lloyds importer", "field": "command", "value": "ran tests near lloyds importer, 207 passed", "source": "agent"}
+{"day": "2026-12-16", "kind": "observation", "subject": "currency check", "field": "rule", "value": "ran tests near currency check, 121 passed", "source": "agent"}

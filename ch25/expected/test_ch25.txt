@@ -1,0 +1,25 @@
+test_backtest_accepts_reference_and_catches_case_normalising (test_ch25.Ch25.test_backtest_accepts_reference_and_catches_case_normalising) ... ok
+test_cadence_same_work_different_exposure (test_ch25.Ch25.test_cadence_same_work_different_exposure) ... ok
+test_codemod_idempotent_and_flags (test_ch25.Ch25.test_codemod_idempotent_and_flags) ... ok
+test_codemod_never_touches_other_imports (test_ch25.Ch25.test_codemod_never_touches_other_imports) ... ok
+test_deadletter_rule_raises_django_in_2028 (test_ch25.Ch25.test_deadletter_rule_raises_django_in_2028) ... ok
+test_drift_march_2030 (test_ch25.Ch25.test_drift_march_2030) ... ok
+test_golden_files_catch_the_aggregate_default (test_ch25.Ch25.test_golden_files_catch_the_aggregate_default) ... ok
+test_horizon_fails_on_question_14_day (test_ch25.Ch25.test_horizon_fails_on_question_14_day) ... ok
+test_own_token_format_passes_round_trip_fails_backtest (test_ch25.Ch25.test_own_token_format_passes_round_trip_fails_backtest) ... ok
+test_quadrants_cover_inventory (test_ch25.Ch25.test_quadrants_cover_inventory) ... ok
+test_seams_make_most_removals_local (test_ch25.Ch25.test_seams_make_most_removals_local) ... ok
+test_unit_tests_miss_what_backtest_finds (test_ch25.Ch25.test_unit_tests_miss_what_backtest_finds) ... ok
+test_warngate_new_and_expired_fail (test_ch25.Ch25.test_warngate_new_and_expired_fail) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.035s
+
+OK
+  links/tokens.py line 5: FLAG attribute use functional.cached_property (needs a person or an agent task)
+  matching/context.py line 1: rewrote import
+  posting/journal.py line 1: rewrote import
+  reports/aged_debt.py line 1: rewrote import
+scanned 5 files: 3 rewritten, 1 flagged
+  links/tokens.py line 5: FLAG attribute use functional.cached_property (needs a person or an agent task)
+scanned 5 files: 0 rewritten, 1 flagged

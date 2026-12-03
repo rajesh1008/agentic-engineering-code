@@ -1,0 +1,3 @@
+valid=30 known=30: Result(status='ANSWER', value='7820', evidence=('ADR-1',))
+valid=31 known=30: Result(status='ANSWER', value='7821', evidence=('ADR-2',))
+valid=31 known=19: Result(status='ABSTAIN', value=None, evidence=())

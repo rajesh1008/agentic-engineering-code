@@ -1,0 +1,2 @@
+fixture/ledgerd/admin/bulk_fix.py|KL007|SQL on posting_adjustment
+fixture/ledgerd/matching/engine.py|KL007|objects.create

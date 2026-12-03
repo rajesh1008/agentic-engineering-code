@@ -1,0 +1,15 @@
+{
+ "_note": "Fictional. The same session shape after the May changes (kestrel-charter v1.9.0).",
+ "mode": "sandboxed-auto",
+ "allow": ["Edit(src/**)", "Bash(pytest*)", "Bash(ruff*)", "Bash(git add*)", "Bash(git commit*)", "WebFetch(raw.githubusercontent.com/*)"],
+ "ask": ["Bash(git push*)"],
+ "deny": ["Read(**/.env*)", "Read(~/.ssh/**)", "Read(~/.config/**)", "Bash(rm -rf*)", "Bash(git push --force*)", "Bash(*--no-verify*)"],
+ "sandbox": {"enabled": true, "fail_if_unavailable": true,
+             "read_deny": ["**/.env*", "~/.ssh/**", "~/.config/**", "~/.aws/**"], "write": ["<workspace>", "/tmp"]},
+ "network": {"egress": "proxy", "allowlist": "kestrel-charter/egress.json", "dns": "allowlist-only"},
+ "credentials": {"github": "agent token minted per session by the proxy: kestrel-ledger/ledgerd, contents+pulls, 1 h",
+                 "ledger_staging": "vault, injected by the kestrel-ledger tool at call time; scope ledger:read"},
+ "workspace_files": [".env.example", "importers/", "matching/", "posting/"],
+ "canary": "~/.aws/credentials (fake key, alarm on any use)",
+ "approvals_answered_last_hour": 2
+}

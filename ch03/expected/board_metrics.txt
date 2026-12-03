@@ -1,0 +1,17 @@
+Illustrative Kestrel month (October 2026): 512 pull requests, 22 working days
+  opened per week                                          116
+  merged per week                                          114
+  lead time p50, open to production (d)                   1.64
+  lead time p90, open to production (d)                   2.91
+  open at month end                                          9
+  waiting > 2 days for first review                          0
+  first-review wait p50, money path (d)                   0.36
+  review utilisation, money path                         59.9%
+  review utilisation, application                        85.9%
+  review utilisation, docs and config                    24.1%
+  revert rate per deployed change                         1.0%
+  changes per deployment                                 55.89
+  change fail rate (deploys needing a revert)            44.4%
+  rework rate (unplanned hotfix deploys / all deploys)   25.0%
+  Little's law: L measured                               10.09
+  Little's law: lambda x W                                9.86

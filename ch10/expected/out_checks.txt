@@ -1,0 +1,23 @@
+examples: generated/test_spec.py   properties: I-1..I-6 on 2000 generated cases (seed 10)
+
+implementation    examples  I-1  I-2  I-3  I-4  I-5  I-6
+prose                6/10     0  302    0    0   52  133
+examples            10/10   268    0    0    0   52   16
+final               10/10     0    0    0    0    0    0
+
+[prose]
+  example MR-03a fails: Lists differ: [] != [('2240', Decimal('2000.00'), 'INV-31001')]
+  example MR-03b fails: Lists differ: [] != [('2240', Decimal('5000.00'), 'INV-31007')]
+  example MR-03c fails: Lists differ: [('7820', Decimal('247.00'), 'INV-31012')] != [('2240', 
+  example MR-06a fails: Decimal('1050.00') != Decimal('1000.00') : allocation to INV-20402
+  I-2 first broken by case 21: INR tds 10% | INV-40000 16275.24 2027-01-01 pre_tax 13792.58 | pay 16515.08 ref 'Payment INV-40000'
+  I-5 first broken by case 46: INR tds 10% | INV-40000 16849.33 2027-01-02 pre_tax 14279.09; INV-40001 36951.70 2027-01-02 pre_tax 31315.00 | pay 31742.61 ref 'BACS PAYMENT'
+  I-6 first broken by case 30: INR tds 10% | INV-40000 14278.91 2027-01-02 pre_tax 12100.77 | pay 13068.91 ref 'Payment INV-40000'
+
+[examples]
+  I-1 first broken by case 20: GBP | INV-40000 4120.44 2027-01-02 | pay 4214.53 ref 'BACS PAYMENT'
+  I-5 first broken by case 46: INR tds 10% | INV-40000 16849.33 2027-01-02 pre_tax 14279.09; INV-40001 36951.70 2027-01-02 pre_tax 31315.00 | pay 31742.61 ref 'BACS PAYMENT'
+  I-6 first broken by case 126: INR tds 10% | INV-40000 16219.10 2027-01-02 pre_tax 13745.00 | pay 14844.10 ref 'Payment INV-40000'
+
+[final]
+  all examples pass; no invariant broken

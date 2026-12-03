@@ -1,0 +1,10 @@
+catalogue           tokens    dev (60)  held-out (20)   dangerous picks
+203 tools, vague      7389          12              3                23
+203 tools, sharp     10192          41             11                 9
+11 tools, vague        410          21              5                 0
+11 tools, sharp        843          55             14                 0
+
+203 tools, vague   most common wrong picks: acct_bank_transactions_list x8, acct_payments_list x7, ledger_customer_get x7, ledger_match_reverse x6
+203 tools, sharp   most common wrong picks: acct_payment_match x6, acct_payments_list x5, ledger_customer_get x3, ledger_unmatched_explain x3
+11 tools, vague    most common wrong picks: tracker_issue_create x40, ledger_customer_search x6, ledger_invoice_get x4, ledger_unmatched_explain x2
+11 tools, sharp    most common wrong picks: ledger_invoice_get x3, ledger_unmatched_explain x3, tracker_issue_create x1, email_draft_create x1

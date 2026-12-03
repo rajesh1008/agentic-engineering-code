@@ -1,0 +1,1 @@
+The 4.20 GBP charge is your bank's foreign-exchange fee on the USD payment from Acme on 3 March, passed through unchanged. Kestrel does not add a fee of its own. Next step: if you think the bank's rate was wrong, send us the bank's confirmation and we will check it against the rate on that date.

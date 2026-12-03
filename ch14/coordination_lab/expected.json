@@ -1,0 +1,200 @@
+{
+  "cancel": {
+    "budget_left": 3,
+    "events": [
+      [
+        "CLAIM",
+        "invoice:1"
+      ],
+      [
+        "FACT",
+        "invoice"
+      ],
+      [
+        "CLAIM",
+        "bank:1"
+      ],
+      [
+        "CANCEL",
+        ""
+      ]
+    ],
+    "outcome": "CANCELED"
+  },
+  "complete": {
+    "budget_left": 2,
+    "events": [
+      [
+        "CLAIM",
+        "invoice:1"
+      ],
+      [
+        "FACT",
+        "invoice"
+      ],
+      [
+        "CLAIM",
+        "bank:1"
+      ],
+      [
+        "FACT",
+        "bank"
+      ],
+      [
+        "CLAIM",
+        "rule:1"
+      ],
+      [
+        "FACT",
+        "rule"
+      ],
+      [
+        "VERIFIED",
+        ""
+      ]
+    ],
+    "outcome": "VERIFIED"
+  },
+  "conflict": {
+    "budget_left": 3,
+    "events": [
+      [
+        "CLAIM",
+        "invoice:1"
+      ],
+      [
+        "FACT",
+        "invoice"
+      ],
+      [
+        "CLAIM",
+        "bank:1"
+      ],
+      [
+        "FACT",
+        "bank"
+      ],
+      [
+        "CONFLICT",
+        "bank"
+      ]
+    ],
+    "outcome": "HELD"
+  },
+  "expired_retry": {
+    "budget_left": 1,
+    "events": [
+      [
+        "CLAIM",
+        "invoice:1"
+      ],
+      [
+        "FACT",
+        "invoice"
+      ],
+      [
+        "CLAIM",
+        "bank:1"
+      ],
+      [
+        "CLAIM",
+        "bank:2"
+      ],
+      [
+        "FACT",
+        "bank"
+      ],
+      [
+        "CLAIM",
+        "rule:1"
+      ],
+      [
+        "FACT",
+        "rule"
+      ],
+      [
+        "VERIFIED",
+        ""
+      ]
+    ],
+    "outcome": "VERIFIED"
+  },
+  "missing": {
+    "budget_left": 3,
+    "events": [
+      [
+        "CLAIM",
+        "invoice:1"
+      ],
+      [
+        "FACT",
+        "invoice"
+      ],
+      [
+        "CLAIM",
+        "bank:1"
+      ],
+      [
+        "FACT",
+        "bank"
+      ]
+    ],
+    "outcome": "WAIT"
+  },
+  "revision": {
+    "budget_left": 3,
+    "events": [
+      [
+        "CLAIM",
+        "invoice:1"
+      ],
+      [
+        "FACT",
+        "invoice"
+      ],
+      [
+        "CLAIM",
+        "bank:1"
+      ],
+      [
+        "REVISION",
+        ""
+      ]
+    ],
+    "outcome": "WAIT"
+  },
+  "wrong": {
+    "budget_left": 2,
+    "events": [
+      [
+        "CLAIM",
+        "invoice:1"
+      ],
+      [
+        "FACT",
+        "invoice"
+      ],
+      [
+        "CLAIM",
+        "bank:1"
+      ],
+      [
+        "FACT",
+        "bank"
+      ],
+      [
+        "CLAIM",
+        "rule:1"
+      ],
+      [
+        "FACT",
+        "rule"
+      ],
+      [
+        "HELD",
+        ""
+      ]
+    ],
+    "outcome": "HELD"
+  }
+}

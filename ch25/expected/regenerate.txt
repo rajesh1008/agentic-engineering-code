@@ -1,0 +1,16 @@
+model claude-haiku-5-5; archive 300 links checked on 2030-07-01, 2030-07-20, 2030-07-31 (900 checks per module)
+  full spec        run 1:  27 lines  round trip pass  backtest 900/900 agree
+  full spec        run 2:  29 lines  round trip pass  backtest 900/900 agree
+  full spec        run 3:  28 lines  round trip pass  backtest 900/900 agree
+  full spec        distinct implementations: 3 of 3
+  no case line     run 1:  30 lines  round trip pass  backtest 900/900 agree
+  no case line     run 2:  27 lines  round trip pass  backtest 900/900 agree
+  no case line     run 3:  28 lines  round trip pass  backtest 900/900 agree
+  no case line     distinct implementations: 3 of 3
+  intent only      run 1:  87 lines  round trip FAIL  backtest   0/900 agree
+                      failed to load: SyntaxError x1
+  intent only      run 2:  89 lines  round trip pass  backtest  54/900 agree
+                      differ: bad signature vs ok x555, differ: bad signature vs expired x291
+  intent only      run 3:  69 lines  round trip pass  backtest  54/900 agree
+                      differ: bad signature vs ok x555, differ: bad signature vs expired x291
+  intent only      distinct implementations: 3 of 3

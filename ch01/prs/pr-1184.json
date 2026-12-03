@@ -1,0 +1,3 @@
+{"number": 1184, "title": "Bulk re-match admin action", "author": "tom.whitlock", "generated_by": "agent",
+ "approvals": [], "body": "Adds a bulk re-match button for ops. Works on my machine.", "links": [],
+ "checks": {"ci": "skipped"}, "files_changed": 14, "lines_added": 1312}

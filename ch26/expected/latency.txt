@@ -1,0 +1,5 @@
+policy                    p50 ms  p95 ms  p99 ms   >3 s  pence/explanation  wrong
+all large                   4197    7139    8960  84.7%              2.120  1.00%
+table                       1294    2325    2982   1.0%              0.526  8.00%
+table + ladder              1340    3168    4824   5.8%              0.661  0.08%
+table + ladder + hedge      1348    3137    4606   5.8%              1.082  0.08%

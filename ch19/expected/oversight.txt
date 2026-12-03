@@ -1,0 +1,25 @@
+== who waits for a person (WAIT) at each step, normal running
+process         level         contract_appr build         verify        merge_new_fil merge_shared  deploy_shadow switch        
+kbg-money-path  L1 assisted   WAIT          WAIT          WAIT          WAIT          WAIT          WAIT          WAIT          
+importer-line   L2 supervised WAIT          -             -             -             WAIT          -             WAIT          
+deps-loop       L2 supervised WAIT          -             -             -             WAIT          -             -             
+docs-loop       L4 dark       -             -             -             -             -             -             -             
+
+== the brake pulled (factory:manual)
+process         level         contract_appr build         verify        merge_new_fil merge_shared  deploy_shadow switch        
+kbg-money-path  L1 assisted   WAIT          WAIT          WAIT          WAIT          WAIT          WAIT          WAIT          
+importer-line   L2 supervised WAIT          WAIT          WAIT          WAIT          WAIT          WAIT          WAIT          
+deps-loop       L2 supervised WAIT          WAIT          WAIT          WAIT          WAIT          WAIT          WAIT          
+docs-loop       L4 dark       WAIT          WAIT          WAIT          WAIT          WAIT          WAIT          WAIT          
+
+== approval chain for importer-line merge_shared: [developer, platform], floor platform
+  Divya then Anjali    MERGE    chain complete
+  Anjali twice         REFUSED  anjali signed twice (double-hatting)
+  Divya then Sam       REFUSED  sam (developer) cannot fill a platform slot
+  Divya only           REFUSED  1 of 2 slots signed
+  Tom then Rahul       MERGE    chain complete
+
+== an unsigned gate at night (SLA 4 working hours)
+  signed at 09:40 (1.2 h into the day)   answered
+  signed at 14:30 (5.5 h)                denied (timeout; escalated)
+  never signed                           denied (timeout; escalated)

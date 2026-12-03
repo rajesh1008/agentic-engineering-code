@@ -1,0 +1,28 @@
+30 working days, 4 approvals a day, security fixes on days (9, 22)
+
+shared queue, oldest first
+  deps PRs merged                17
+  deps median days to merge      2
+  security fix days to merge     [0, 0]
+  docs PRs merged                29
+  approvals on stale docs PRs    53
+  docs PRs open at end           4
+  max days docs behind main      4
+
+per-loop budgets (deps 3, docs 1)
+  deps PRs merged                37
+  deps median days to merge      0
+  security fix days to merge     [0, 0]
+  docs PRs merged                2
+  approvals on stale docs PRs    28
+  docs PRs open at end           56
+  max days docs behind main      26
+
+budgets + one docs PR, updated
+  deps PRs merged                37
+  deps median days to merge      0
+  security fix days to merge     [0, 0]
+  docs PRs merged                30
+  approvals on stale docs PRs    0
+  docs PRs open at end           0
+  max days docs behind main      0

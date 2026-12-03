@@ -1,0 +1,11 @@
+[
+ {"pr": 1502, "author": "agent:divya-coding", "title": "MR-07: payments that reference two invoices",
+  "files": ["matching/spec/matching_rules.feature", "matching/spec/decisions.md", "matching/rules.py"],
+  "approvals": ["tom"]},
+ {"pr": 1504, "author": "sam", "title": "support profile: add ledger_invoice_get",
+  "files": ["kestrel-charter/profiles/support.yaml"], "approvals": ["anjali", "meera"]},
+ {"pr": 1507, "author": "agent:rahul-ops", "title": "ledger_writeoff_apply for remainders under 50p",
+  "files": ["kestrel-ledger/server.py"], "approvals": ["rahul"]},
+ {"pr": 1509, "author": "agent:divya-coding", "title": "spec: tighten MR-02 wording",
+  "files": ["matching/spec/matching_rules.feature"], "approvals": ["priyanka", "sam"]}
+]

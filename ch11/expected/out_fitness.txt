@@ -1,0 +1,13 @@
+== 1. on main: record the two leaks that are already there
+baseline: 2 findings recorded in fitness_baseline.txt
+exit 0
+
+matching.engine->posting.models|SEAM
+web.views->posting.models|SEAM
+
+== 2. the branch with PR #1511 and PR #1513
+fixture/ledgerd/matching/rules.py:4 [FF-LAYER] domain module imports matching.engine (service). Dependencies point inward: move the shared logic down into domain or pass it in as an argument; do not import outward
+fixture/ledgerd/importers/starling.py:3 [FF-ADAPTER] importers.starling imports another adapter (web.views). Adapters talk to each other through a service; call the service the other adapter calls
+-- 11 project imports: 7 ok, 4 break a rule; 2 baselined, 2 new, 0 stale
+exit 1
+

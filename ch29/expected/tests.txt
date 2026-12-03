@@ -1,0 +1,11 @@
+test_halo_panel_is_flagged_and_gates_bind (test_ch29.TestLadder.test_halo_panel_is_flagged_and_gates_bind) ... ok
+test_loop_gap_is_governance (test_ch29.TestLadder.test_loop_gap_is_governance) ... ok
+test_old_posting_asks_for_no_harness_or_intent (test_ch29.TestLadder.test_old_posting_asks_for_no_harness_or_intent) ... ok
+test_limits_differ_by_kind_of_work (test_ch29.TestSupervise.test_limits_differ_by_kind_of_work) ... ok
+test_one_agent_is_always_read (test_ch29.TestSupervise.test_one_agent_is_always_read) ... ok
+test_trail_shows_fast_approvals_past_three (test_ch29.TestSupervise.test_trail_shows_fast_approvals_past_three) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.022s
+
+OK

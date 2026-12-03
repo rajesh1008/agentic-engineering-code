@@ -1,0 +1,22 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: cleanup-loop
+  annotations:
+    kestrel.io/idempotent: "effects keyed cleanup:<week>:<item>:<action> in kbg effects.db"
+spec:
+  schedule: "0 1 * * 4"
+  timeZone: "Europe/London"
+  concurrencyPolicy: Forbid
+  startingDeadlineSeconds: 3600
+  jobTemplate:
+    spec:
+      backoffLimit: 0
+      activeDeadlineSeconds: 14400
+      template:
+        spec:
+          restartPolicy: Never
+          containers:
+            - name: loop
+              image: registry.kestrel.internal/kbg:2029.12.1
+              command: [/opt/kbg/bin/run-loop, cleanup]

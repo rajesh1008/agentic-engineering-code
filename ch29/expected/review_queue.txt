@@ -1,0 +1,15 @@
+import path: 7 agent changes/day, ~33 min review each, 60 working days
+
+scenario                         reviewed  left next day+   p90 squeezed  busiest reviewer
+Q1: two trusted (as audited)          440     1      7.3%   0 d    35.9%  Tom 71%
+Q1 + Tom away a fortnight             445     0     36.0%   8 d    63.1%  Tom 64%
+rotation of four (from 14 Apr)        440     1      3.4%   0 d    15.5%  Divya 28%
+rotation, nobody asks by name         439     2      1.1%   0 d    11.6%  Divya 31%
+rotation + two away (Aug)             440     1     11.1%   1 d    19.1%  Divya 30%
+
+capacity: Q1 225 review-min/day, rotation 330; demand at 7/day about 254 (lognormal mean)
+rotation as the import path grows:
+   7 changes/day: next day or later 3.4%, wait p90 0 d, squeezed 15.5%, left waiting at quarter end 1
+   8 changes/day: next day or later 3.5%, wait p90 0 d, squeezed 16.3%, left waiting at quarter end 0
+   9 changes/day: next day or later 8.4%, wait p90 0 d, squeezed 28.4%, left waiting at quarter end 1
+  10 changes/day: next day or later 6.3%, wait p90 0 d, squeezed 36.5%, left waiting at quarter end 28

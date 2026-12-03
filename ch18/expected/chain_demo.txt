@@ -1,0 +1,27 @@
+run-0517-2330 exit -9 (SIGKILL) during step 4, rematch
+ledger for C1042 after the crash (what Thursday morning found):
+    feeds_live               1
+    feeds_shadow             0
+    feeds_disabled           0
+    csv_upload               off
+    rows_in_lines_table      2,412
+    active_lines             2,412
+    duplicated_stmt_lines    0
+    matches_active           212
+    matches_on_a_second_copy 0
+    emails_sent              0
+    balance                  £1,536,402.67
+
+runbook rerun run-0518-0915 exit 0
+ledger for C1042 after the rerun:
+    feeds_live               2
+    feeds_shadow             0
+    feeds_disabled           0
+    csv_upload               off
+    rows_in_lines_table      4,824
+    active_lines             4,824
+    duplicated_stmt_lines    2,412
+    matches_active           380
+    matches_on_a_second_copy 168
+    emails_sent              1
+    balance                  £3,072,805.34

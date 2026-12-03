@@ -1,0 +1,2 @@
+drift check: spec 2.0.0, 6 rules, 10 scenarios, 6 decisions
+  linked: every rule and decision traced, every scenario compiled and current

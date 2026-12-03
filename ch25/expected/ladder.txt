@@ -1,0 +1,43 @@
+21 removals between Django 4.2 and 2029, 200 call sites
+
+  revision         3 items    4 sites
+  transformation   7 items  149 sites
+  rewriting        8 items   21 sites
+  translation      3 items   26 sites
+
+LADDER (one feature release per pull request)
+  -> 5.0    6 removals  mechanical sites  24  interpretive items 4  silent behaviour: pickle-sessions, agg-none
+       tz-utc            transformation   23 sites  django-upgrade fixer utils_timezone  (warns from 4.2)
+       use-l10n          revision          1 sites  django-upgrade fixer USE_L10N  (warns from 4.2)
+       pytz              translation      17 sites  agent task + replay  (warns from 4.2)
+       is-dst            rewriting         3 sites  agent task + replay  (warns from 4.2)
+       pickle-sessions   rewriting         1 sites  agent task + backtest + decision
+       agg-none          rewriting         4 sites  agent task + backtest + decision
+  -> 5.1    4 removals  mechanical sites  72  interpretive items 1
+       index-together    transformation    6 sites  django-upgrade fixer index_together  (warns from 4.2)
+       storages          revision          2 sites  django-upgrade fixer settings_storages  (warns from 4.2)
+       queryset-equal    transformation   64 sites  django-upgrade fixer assert_set_methods  (warns from 4.2)
+       signer-args       rewriting         3 sites  agent task + replay  (warns from 4.2)
+  -> 5.2    0 removals  mechanical sites   0  interpretive items 0
+  -> 6.0    3 removals  mechanical sites   7  interpretive items 2  silent behaviour: urlfield-https
+       format-html       transformation    7 sites  django-upgrade fixer format_html  (warns from 5.1)
+       urlfield-https    rewriting         2 sites  agent task + backtest + decision
+       save-args         translation       5 sites  agent task + replay  (warns from 5.1)
+  -> 6.1    0 removals  mechanical sites   0  interpretive items 0
+  -> 6.2    0 removals  mechanical sites   0  interpretive items 0
+  -> 2028   5 removals  mechanical sites  13  interpretive items 3  silent behaviour: hmac-sha256, jsonfield-none
+       mail-kwargs       transformation   12 sites  django-upgrade fixer mail_api_kwargs  (warns from 6.1)
+       admins            revision          1 sites  django-upgrade fixer settings_admins_managers  (warns from 6.1)
+       hmac-sha256       rewriting         3 sites  agent task + backtest + decision
+       select-related    translation       4 sites  agent task + replay  (warns from 6.1)
+       jsonfield-none    rewriting         2 sites  agent task + backtest + decision
+  -> 2029   3 removals  mechanical sites  37  interpretive items 1
+       cached-property   transformation   31 sites  own codemod  (warns from 6.2)
+       middleware-mixin  transformation    6 sites  own codemod  (warns from 6.2)
+       json-safe         rewriting         3 sites  agent task + replay  (warns from 6.2)
+
+ONE JUMP (4.2 straight to 2029, what the dependency loop tried)
+  one pull request: 21 removals, 200 sites, 5 silent behaviour changes mixed in
+  8 of 16 removals only warn in releases the jump never runs (5.1 to 6.2);
+  the other 8 warned on 4.2 for years, silenced by Python's default filters
+LADDER: 8 pull requests; largest hop 5.1 with 75 sites; at most 2 silent behaviour changes per hop

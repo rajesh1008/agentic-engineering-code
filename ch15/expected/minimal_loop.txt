@@ -1,0 +1,28 @@
+answers after one read:
+  step 1: tool_calls
+    read_file({"path": "importers/dates.py", "start": 1}) -> {"lines": ["from dateutil import parser", "", "def parse_state...
+  step 2: done
+  => done after 2 model call(s): 'Line 4 calls parser.parse with dayfirst=True.'
+recovers from a tool error:
+  step 1: tool_calls
+    read_file({"path": "importers/date.py", "start": 1}) -> {"error": "cannot read importers/date.py: no such file"}
+  step 2: tool_calls
+    read_file({"path": "importers/dates.py", "start": 1}) -> {"lines": ["from dateutil import parser", "", "def parse_state...
+  step 3: done
+  => done after 3 model call(s): 'Found it in importers/dates.py, line 4.'
+output cut off:
+  step 1: truncated
+  => truncated after 1 model call(s): 'The function on line 4 of impo'
+refuses:
+  step 1: refused
+  => refused after 1 model call(s): "I can't help with that request."
+never stops asking:
+  step 1: tool_calls
+    read_file({"path": "requirements/base.txt", "start": 1}) -> {"lines": ["Django==4.2.16", "python-dateutil==2.8.2", "psycop...
+  step 2: tool_calls
+    read_file({"path": "requirements/base.txt", "start": 1}) -> {"lines": ["Django==4.2.16", "python-dateutil==2.8.2", "psycop...
+  step 3: tool_calls
+    read_file({"path": "requirements/base.txt", "start": 1}) -> {"lines": ["Django==4.2.16", "python-dateutil==2.8.2", "psycop...
+  step 4: tool_calls
+    read_file({"path": "requirements/base.txt", "start": 1}) -> {"lines": ["Django==4.2.16", "python-dateutil==2.8.2", "psycop...
+  => step_budget after 4 model call(s)

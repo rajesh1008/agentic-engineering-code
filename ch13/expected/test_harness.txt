@@ -1,0 +1,23 @@
+$ LOOP_V1=1 python3 -m unittest test_harness 2>&1 | grep -E "^(FAIL|AssertionError|Ran|FAILED|OK)"
+FAIL: test_budget_checked_before_the_call_that_crosses_it (test_harness.Bounds.test_budget_checked_before_the_call_that_crosses_it)
+AssertionError: Tuples differ: ('budget', 3) != ('budget', 2)
+FAIL: test_traceback_without_flag_routes_to_recovery (test_harness.Routing.test_traceback_without_flag_routes_to_recovery)
+AssertionError: 'next' != 'recovery'
+Ran 10 tests in 0.001s
+FAILED (failures=2)
+$ python3 -m unittest -v test_harness 2>&1 | sed "s/ (test_harness[^)]*)//"
+test_budget_checked_before_the_call_that_crosses_it ... ok
+test_halts_at_max_steps ... ok
+test_repeated_identical_call_breaks_the_loop ... ok
+test_resume_skips_completed_steps ... ok
+test_error_flag_routes_to_recovery ... ok
+test_ok_routes_forward ... ok
+test_traceback_without_flag_routes_to_recovery ... ok
+test_gives_up_after_max_retries ... ok
+test_retries_then_succeeds ... ok
+test_done_with_failing_tests_is_not_accepted ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.001s
+
+OK

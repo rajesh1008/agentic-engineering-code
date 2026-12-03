@@ -1,0 +1,9 @@
+checkpoints raised after the Leeds launcher has gone home (400, synthetic)
+
+protocol   wait p50 wait p90 sent back  receiver re-load
+wait          10.6h    15.0h        0%           0.0 min
+name-only      8.4h    14.0h       35%          26.4 min
+contract       7.3h    11.6h        6%           7.0 min
+
+who is accountable when the receiver approves: wait -> launcher; name-only -> unclear (two people);
+contract -> the receiver, recorded in the trail at handover

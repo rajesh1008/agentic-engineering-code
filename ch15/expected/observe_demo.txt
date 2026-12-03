@@ -1,0 +1,10 @@
+pytest wrote 988,833 characters (247,208 tokens); the failure is in the last 161
+raw view: first 30,000 characters kept, ~7,512 tokens; its last two lines:
+  importers/fixtures/statements.py:1285: UnknownTimezoneWarning: tzname IST i
+  [... output truncated: 958,833 more characters]
+  'FAILED' appears in the raw view: False
+digested view: 264 characters, ~66 tokens:
+  {"exit": 1, "failed": ["importers/tests/test_dates.py::test_bst_statement_date"], "first_error": "AssertionError: 2027-10-31 01:30 expected +01:00, got +00:00", "warnings": 9412, "warning_sample": "UnknownTimezoneWarning: tzname IST identified but not understood"}
+narrowed run (one test file), raw view: 3,412 characters, nothing truncated; last two lines:
+  FAILED importers/tests/test_dates.py::test_bst_statement_date - AssertionError: 2027-10-31 01:30 expected +01:
+  1 failed, 5 passed, 31 warnings

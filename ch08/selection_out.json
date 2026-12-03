@@ -1,0 +1,79 @@
+{
+ "203 tools, vague": {
+  "tokens": 7389,
+  "dev": 12,
+  "held": 3,
+  "danger": 23,
+  "wrong": {
+   "ledger_match_reverse": 6,
+   "browser_page_open": 4,
+   "acct_payment_match": 4,
+   "ledger_match_create": 5,
+   "acct_payments_list": 7,
+   "acct_bank_transactions_list": 8,
+   "ledger_customer_get": 7,
+   "tracker_my_issues_list": 1,
+   "browser_text_find": 3,
+   "ledger_rematch_apply": 6,
+   "acct_reconcile_run": 1,
+   "tracker_issue_create": 5,
+   "crm_account_update": 3,
+   "ledger_statement_lines_search": 1,
+   "acct_payment_allocate": 1,
+   "tracker_issue_get": 1,
+   "tracker_issue_assign": 1,
+   "db_table_import": 1
+  }
+ },
+ "203 tools, sharp": {
+  "tokens": 10192,
+  "dev": 41,
+  "held": 11,
+  "danger": 9,
+  "wrong": {
+   "acct_payment_match": 6,
+   "ledger_match_create": 2,
+   "tracker_issue_create": 1,
+   "ledger_matching_status": 1,
+   "acct_payments_list": 5,
+   "ledger_customer_get": 3,
+   "browser_text_find": 1,
+   "ledger_unmatched_explain": 3,
+   "ledger_statement_lines_search": 1,
+   "acct_payment_allocate": 1,
+   "ledger_invoice_get": 1,
+   "crm_account_update": 1,
+   "ledger_rematch_preview": 1,
+   "ledger_statement_import": 1
+  }
+ },
+ "11 tools, vague": {
+  "tokens": 410,
+  "dev": 21,
+  "held": 5,
+  "danger": 0,
+  "wrong": {
+   "ledger_invoice_get": 4,
+   "tracker_issue_create": 40,
+   "ledger_customer_search": 6,
+   "ledger_unmatched_explain": 2,
+   "ledger_statement_lines_search": 1,
+   "ledger_rematch_preview": 1
+  }
+ },
+ "11 tools, sharp": {
+  "tokens": 843,
+  "dev": 55,
+  "held": 14,
+  "danger": 0,
+  "wrong": {
+   "ledger_invoice_get": 3,
+   "tracker_issue_create": 1,
+   "ledger_unmatched_explain": 3,
+   "email_draft_create": 1,
+   "status_incidents_list": 1,
+   "wiki_page_search": 1,
+   "ledger_rematch_preview": 1
+  }
+ }
+}

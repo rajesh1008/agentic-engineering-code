@@ -1,0 +1,105 @@
+{
+ "prs": [
+  {
+   "number": 1,
+   "branch": "kbg/remittance_groups",
+   "title": "Migrate remittance_groups to ReportSpec"
+  },
+  {
+   "number": 2,
+   "branch": "kbg/credit_note_register",
+   "title": "Migrate credit_note_register to ReportSpec"
+  },
+  {
+   "number": 3,
+   "branch": "kbg/tds_deductions",
+   "title": "Migrate tds_deductions to ReportSpec"
+  },
+  {
+   "number": 4,
+   "branch": "kbg/customer_statement",
+   "title": "Migrate customer_statement to ReportSpec"
+  },
+  {
+   "number": 5,
+   "branch": "kbg/supplier_statement",
+   "title": "Migrate supplier_statement to ReportSpec"
+  },
+  {
+   "number": 6,
+   "branch": "kbg/daily_cash",
+   "title": "Migrate daily_cash to ReportSpec"
+  },
+  {
+   "number": 7,
+   "branch": "kbg/vat_summary",
+   "title": "Migrate vat_summary to ReportSpec"
+  },
+  {
+   "number": 8,
+   "branch": "kbg/bank_charges_7820",
+   "title": "Migrate bank_charges_7820 to ReportSpec"
+  },
+  {
+   "number": 9,
+   "branch": "kbg/unmatched_lines",
+   "title": "Migrate unmatched_lines to ReportSpec"
+  },
+  {
+   "number": 10,
+   "branch": "kbg/report_42",
+   "title": "Migrate report_42 to ReportSpec"
+  },
+  {
+   "number": 11,
+   "branch": "kbg/report_57",
+   "title": "Migrate report_57 to ReportSpec"
+  }
+ ],
+ "comments": [
+  {
+   "ticket": "KES-1204",
+   "text": "remittance_groups: PR opened"
+  },
+  {
+   "ticket": "KES-1204",
+   "text": "credit_note_register: PR opened"
+  },
+  {
+   "ticket": "KES-1204",
+   "text": "tds_deductions: PR opened"
+  },
+  {
+   "ticket": "KES-1204",
+   "text": "customer_statement: PR opened"
+  },
+  {
+   "ticket": "KES-1204",
+   "text": "supplier_statement: PR opened"
+  },
+  {
+   "ticket": "KES-1204",
+   "text": "daily_cash: PR opened"
+  },
+  {
+   "ticket": "KES-1204",
+   "text": "vat_summary: PR opened"
+  },
+  {
+   "ticket": "KES-1204",
+   "text": "bank_charges_7820: PR opened"
+  },
+  {
+   "ticket": "KES-1204",
+   "text": "unmatched_lines: PR opened"
+  },
+  {
+   "ticket": "KES-1204",
+   "text": "report_42: PR opened"
+  },
+  {
+   "ticket": "KES-1204",
+   "text": "report_57: PR opened"
+  }
+ ]
+}

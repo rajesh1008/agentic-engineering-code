@@ -1,0 +1,1 @@
+Your HSBC upload failed because HSBC added a new column to its July export, which our importer did not yet read. The fix ships on Thursday 13 August and needs nothing from you. Apologies for the delay. Next step: re-upload the same file on Thursday afternoon.

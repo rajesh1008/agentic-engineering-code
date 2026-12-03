@@ -1,0 +1,18 @@
+wrote 8 records to work_provenance/audit.jsonl
+chain check: intact: 8 records, head sha256:8ea87fdcf965f012
+
+Who signed the merge of KES-1342, under which rule?
+  23:14  transition kflow            owner=sam  verify -> merge_shared REFUSED (shared_surface: importers/base.py)
+  10:05  approval   human:divya      owner=sam  verdict slot 1 (developer): changes requested, then accepted
+  10:31  approval   human:anjali     owner=sam  verdict slot 2 (platform): accept
+  10:32  transition kflow            owner=sam  merge_shared (chain complete: divya, anjali)
+
+What did the factory do with nobody watching (actor not human)?
+  seq 2  agent:kflow-build-1:KES-1341   build session 47 min, GBP 3.10
+  seq 3  kflow                          verify -> merge_new_files (attestations: ci_green, reconciliat
+  seq 4  kflow                          verify -> merge_shared REFUSED (shared_surface: importers/base
+  seq 5  kflow:verify:KES-1344          GET /v1/samples timed out at 120 s (attempt 3 of 3) -> dead le
+  seq 8  kflow                          merge_shared (chain complete: divya, anjali)
+
+after editing line 4 in place: BROKEN at line 5 (seq 5): prev does not match the hash of line 4
+payloads stored in the trail: 0 (digests only); bytes on disk: 2691

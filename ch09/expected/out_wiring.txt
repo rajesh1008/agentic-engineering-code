@@ -1,0 +1,9 @@
+12 bank-charge tasks; the model script is identical in every row
+
+variant                            right  wrong,  failed escal- retries re-match denials audit
+                                         shipped verdict   ated             runs  logged lines
+fully wired                           10       0       2      2       4        0       2    34
+no governor in the gateway            10       0       2      2       4        2       0    34
+verifier cut off from evidence         8       4       0      0       0        0       2    26
+orchestrator ignores the verdict       8       4       4      0       0        0       2    26
+recorder not on the gateway           10       0      12     12      12        0       0     0

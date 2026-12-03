@@ -1,0 +1,26 @@
+896 statements, 12 banks; 78 mutants (operator x bank, where the operator applies)
+statements per run: scoped 240, guided 252, full 896
+
+operator             mutants  scoped  guided  full
+swap_dm_fallback          12      12      12    12
+thousands_truncated        6       6       6     6
+leap_day_skipped          12       0      11    11
+stop_at_blank             12      11      12    12
+drop_last_line            12      12      12    12
+ref_truncated             12       0       0     0
+two_digit_century          2       2       2     2
+drcr_inverted              4       4       4     4
+drcr_ignored               4       4       4     4
+parens_positive            2       2       2     2
+
+scoped  killed  53/78 =  67.9%  (95% Wilson 57.0-77.3%)
+guided  killed  65/78 =  83.3%  (95% Wilson 73.5-90.0%)
+full    killed  65/78 =  83.3%  (95% Wilson 73.5-90.0%)
+
+of the 65 mutants the full suite can see: scoped 53 (81.5%), guided 65 (100.0%)
+
+survivors of the scoped attestation:
+  leap_day_skipped   x11 trigger absent from scope: coldharbour, pennant, fenwick, ardent, lyle, quayside, harbour, brennan, wolds, solent, dunmore
+  leap_day_skipped   x1  no statement in the suite exercises it: tamar
+  stop_at_blank      x1  trigger absent from scope: lyle
+  ref_truncated      x12 changes the parse, reconciles anyway: coldharbour, pennant, fenwick, ardent, lyle, quayside, harbour, brennan, tamar, wolds, solent, dunmore

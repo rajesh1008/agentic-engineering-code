@@ -1,0 +1,11 @@
+candidate: perline_jan.py (January prototype)
+  Jan-Feb 2030 sample                333 lines    48 differ (14.4%)
+        44  payer-day group
+         3  18-character reference
+         1  habits table
+  full archive Mar 2027-Feb 2030    5625 lines   984 differ (17.5%)
+       926  payer-day group
+        31  18-character reference
+        12  habits table
+         8  year-end hold
+         7  holiday calendar

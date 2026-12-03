@@ -1,0 +1,81 @@
+1. Ed25519 self-test against RFC 8032 test vector 1: PASS
+
+2. Trust store (publisher, tier, threshold, namespaces, keys)
+   kestrel-platform  first-party  2-of-3  run-*,adr-*,charter-*              cebfdaba, 7310d51d, 0f114b59
+   ledger-team       first-party  1-of-2  ledger-*,write-migration,reconcile-* c2db0f2f, eb00c048 REVOKED
+   acme-docs         partner      1-of-2  pdf-*,docs-*                       01918636, fb7cd7f2 exp 2026-06-30
+   community-hub     community    1-of-1  *                                  58e1df66
+
+3. Admission decisions (policy 2026.12.1)
+   run-fast-tests@1.0.0         ACCEPT     -
+   run-fast-tests@1.1.0         REJECT     THRESHOLD(1/2)
+   run-fast-tests@1.2.0         REJECT     BREAKING_CHANGE_NEEDS_MAJOR(drops test-runner:fast)
+   run-fast-tests@2.0.0         ACCEPT     -
+   write-migration@2.0.0        ACCEPT     -
+   write-migration@2.1.0        HOLD       -; warn: NONINFERIORITY_UNPROVEN(lower bound -0.214 < -0.10)
+   reconcile-statements@1.2.0   ACCEPT     -
+   reconcile-statements@1.3.0   REJECT     REGRESSION(z=-4.00, p=3.1e-05)
+   ledger-hotfix@1.0.0          REJECT     KEY_REVOKED, THRESHOLD(0/1)
+   pdf-report@1.0.0             REJECT     TAMPERED, INJECTION:INJ003, INJECTION:INJ005; warn: SCAN:INJ004
+   pdf-report@1.0.1             REJECT     PERMISSION_CEILING(network:any)
+   ledger-export@1.0.0          REJECT     OUT_OF_SCOPE
+   changelog-helper@0.3.0       REJECT     INJECTION:INJ001, INJECTION:INJ002, INJECTION:INJ003; warn: SCAN:INJ004
+   lint-docs@0.1.0              QUARANTINE -
+   adr-context@1.0.0            ACCEPT     -
+   docs-style@1.0.0             REJECT     KEY_EXPIRED, THRESHOLD(0/1)
+   totals: ACCEPT 5, HOLD 1, QUARANTINE 1, REJECT 9
+
+4. Lifecycle
+   lint-docs@0.1.0 quarantined -> approved by sec-review:priyanka
+   refused: two-person rule: the publisher cannot approve its own release
+   run-fast-tests@1.0.0 approved -> deprecated (still resolvable, with a warning)
+   ledger-hotfix@1.0.0 was never admitted, so there is nothing to approve
+
+5. Discovery for a task needing {db-migration, test-runner:fast} on host ledgerd-ci (harness 2.6.0)
+   coverage 0.50  run-fast-tests@1.0.0 (deprecated)
+   coverage 0.50  write-migration@2.0.0 (approved)
+   excluded run-fast-tests@2.0.0: harness 2.6.0 not in >=3.0.0,<4.0.0
+
+6. Resolution
+   A. host ledgerd-ci, roots {'write-migration': '^2.0.0'}: candidates examined 3
+      try  write-migration@2.0.0
+      try  run-fast-tests@1.0.0
+      lock: run-fast-tests@1.0.0 (deprecated, 885890f2df36); write-migration@2.0.0 (approved, 6e64d99372d3)
+   B. host next-harness, roots {'run-fast-tests': '>=1.0.0', 'write-migration': '^2.0.0'}: candidates examined 4
+      try  run-fast-tests@2.0.0
+      try  write-migration@2.0.0
+      conflict: run-fast-tests@2.0.0 violates >=1.0.0 and ^1.0.0
+      back write-migration@2.0.0
+      no remaining version of write-migration works under ^2.0.0
+      back run-fast-tests@2.0.0
+      try  run-fast-tests@1.0.0
+      try  write-migration@2.0.0
+      lock: run-fast-tests@1.0.0 (deprecated, 885890f2df36); write-migration@2.0.0 (approved, 6e64d99372d3)
+   C. host next-harness, roots {'run-fast-tests': '^2.0.0', 'write-migration': '^2.0.0'}: candidates examined 3
+      try  run-fast-tests@2.0.0
+      try  write-migration@2.0.0
+      conflict: run-fast-tests@2.0.0 violates ^2.0.0 and ^1.0.0
+      back write-migration@2.0.0
+      no remaining version of write-migration works under ^2.0.0
+      back run-fast-tests@2.0.0
+      no remaining version of run-fast-tests works under ^2.0.0
+      CONFLICT: no lockfile
+   write-migration@2.0.0 revoked; re-verifying lock A at session start:
+      run-fast-tests@1.0.0: deprecated (warning)
+      write-migration@2.0.0: REVOKED (unsafe backfill on large tables)
+   re-resolve A: CONFLICT (no remaining version of write-migration works under ^2.0.0)
+
+7. Evidence arithmetic
+   golden tasks per version to detect a drop 0.90 -> 0.80 (alpha 0.05, power 0.8): 155
+   golden tasks per version to detect a drop 0.90 -> 0.85 (alpha 0.05, power 0.8): 538
+   golden tasks per version to detect a drop 0.90 -> 0.88 (alpha 0.05, power 0.8): 3024
+   write-migration 2.0.0 passed 46/50: 95% Wilson interval [0.812, 0.968]
+   2.1.0 vs 2.0.0 (41/50 vs 46/50): z = -1.49, one-sided p = 0.069; Newcombe lower bound -0.214
+   1.3.0 vs 1.2.0 (412/500 vs 455/500): z = -4.00, one-sided p = 0.000031
+   P(at least 1 of 1 keys compromised | q = 0.02 each, independent) = 0.020000
+   P(at least 1 of 3 keys compromised | q = 0.02 each, independent) = 0.058808
+   P(at least 2 of 3 keys compromised | q = 0.02 each, independent) = 0.001184
+   P(at least 3 of 5 keys compromised | q = 0.02 each, independent) = 0.000078
+   revocation exposure, detect 2 d, client refresh every  1 d: expected 2.5 d, worst 3.0 d
+   revocation exposure, detect 2 d, client refresh every  7 d: expected 5.5 d, worst 9.0 d
+   revocation exposure, detect 2 d, client refresh every 30 d: expected 17.0 d, worst 32.0 d

@@ -1,0 +1,13 @@
+Part 1, live (claude-haiku-5-5): usage fields returned by the API
+  call                        input cache write cache read
+  1 first call (writes)          22        3873          0
+  2 same prefix (reads)          22           0       3873
+  3 timestamp at the top         22        3891          0
+  4 original prefix again        22           0       3873
+
+Part 2, arithmetic: one 30-turn session; turns [6, 14, 22, 28] wait 6.5 min for the full suite (ASSUMED)
+  cache                              £ per session hit share
+  no caching                                  3.44        0%
+  5-minute lifetime (write 1.25x)             1.28       79%
+  1-hour lifetime (write 2x)                  0.84       94%
+  5-minute, suite moved to the harness          0.70       94%

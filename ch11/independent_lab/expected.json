@@ -1,0 +1,318 @@
+{
+  "baseline_mismatches": 0,
+  "independent_cases": 3379,
+  "independent_killed": 11,
+  "mutants": [
+    {
+      "independent_witness": {
+        "case": {
+          "limit": 1,
+          "paid": 999,
+          "rate": 10,
+          "reference": "INV-100",
+          "rows": [
+            [
+              "INV-100",
+              1000,
+              "2027-01-01",
+              500
+            ]
+          ]
+        },
+        "case_index": 3055,
+        "reason": "oracle/property/permutation"
+      },
+      "mutation": "strict_charge_limit",
+      "public_errors": 0,
+      "public_failures": 0
+    },
+    {
+      "independent_witness": {
+        "case": {
+          "limit": 0,
+          "paid": 900,
+          "rate": 10,
+          "reference": "INV-100",
+          "rows": [
+            [
+              "INV-100",
+              1000,
+              "2027-01-01",
+              500
+            ]
+          ]
+        },
+        "case_index": 3050,
+        "reason": "oracle/property/permutation"
+      },
+      "mutation": "wrong_tds_rounding",
+      "public_errors": 0,
+      "public_failures": 0
+    },
+    {
+      "independent_witness": null,
+      "mutation": "gross_tax_basis",
+      "public_errors": 0,
+      "public_failures": 3
+    },
+    {
+      "independent_witness": {
+        "case": {
+          "limit": 1,
+          "paid": 999,
+          "rate": 10,
+          "reference": "INV-100",
+          "rows": [
+            [
+              "INV-100",
+              1000,
+              "2027-01-01",
+              500
+            ]
+          ]
+        },
+        "case_index": 3055,
+        "reason": "oracle/property/permutation"
+      },
+      "mutation": "wrong_charge_account",
+      "public_errors": 0,
+      "public_failures": 1
+    },
+    {
+      "independent_witness": {
+        "case": {
+          "limit": 0,
+          "paid": 199,
+          "rate": null,
+          "reference": "INV-100",
+          "rows": [
+            [
+              "INV-100",
+              100,
+              "2027-01-01",
+              null
+            ],
+            [
+              "INV-101",
+              100,
+              "2027-01-01",
+              null
+            ]
+          ]
+        },
+        "case_index": 5,
+        "reason": "oracle/property/permutation"
+      },
+      "mutation": "discard_overpayment",
+      "public_errors": 0,
+      "public_failures": 1
+    },
+    {
+      "independent_witness": {
+        "case": {
+          "limit": 0,
+          "paid": 150,
+          "rate": null,
+          "reference": "invoice INV-100 payment",
+          "rows": [
+            [
+              "INV-100",
+              100,
+              "2027-01-01",
+              null
+            ],
+            [
+              "INV-101",
+              200,
+              "2027-01-02",
+              null
+            ]
+          ]
+        },
+        "case_index": 3378,
+        "reason": "oracle/property/permutation"
+      },
+      "mutation": "wrong_reference",
+      "public_errors": 0,
+      "public_failures": 0
+    },
+    {
+      "independent_witness": {
+        "case": {
+          "limit": 0,
+          "paid": 100,
+          "rate": null,
+          "reference": "ON ACCOUNT",
+          "rows": [
+            [
+              "INV-100",
+              100,
+              "2027-01-01",
+              null
+            ],
+            [
+              "INV-101",
+              100,
+              "2027-01-01",
+              null
+            ]
+          ]
+        },
+        "case_index": 2,
+        "reason": "oracle/property/permutation"
+      },
+      "mutation": "pick_ambiguous",
+      "public_errors": 0,
+      "public_failures": 1
+    },
+    {
+      "independent_witness": {
+        "case": {
+          "limit": 0,
+          "paid": 1,
+          "rate": null,
+          "reference": "ON ACCOUNT",
+          "rows": [
+            [
+              "INV-100",
+              100,
+              "2027-01-01",
+              null
+            ],
+            [
+              "INV-101",
+              100,
+              "2027-01-01",
+              null
+            ]
+          ]
+        },
+        "case_index": 0,
+        "reason": "oracle/property/permutation"
+      },
+      "mutation": "reverse_fifo",
+      "public_errors": 0,
+      "public_failures": 1
+    },
+    {
+      "independent_witness": {
+        "case": {
+          "limit": 0,
+          "paid": 1,
+          "rate": null,
+          "reference": "ON ACCOUNT",
+          "rows": [
+            [
+              "INV-100",
+              100,
+              "2027-01-01",
+              null
+            ],
+            [
+              "INV-101",
+              100,
+              "2027-01-01",
+              null
+            ]
+          ]
+        },
+        "case_index": 0,
+        "reason": "oracle/property/permutation"
+      },
+      "mutation": "missing_tie_break",
+      "public_errors": 0,
+      "public_failures": 0
+    },
+    {
+      "independent_witness": {
+        "case": {
+          "limit": 0,
+          "paid": 199,
+          "rate": null,
+          "reference": "ON ACCOUNT",
+          "rows": [
+            [
+              "INV-100",
+              100,
+              "2027-01-01",
+              null
+            ],
+            [
+              "INV-101",
+              100,
+              "2027-01-01",
+              null
+            ]
+          ]
+        },
+        "case_index": 4,
+        "reason": "oracle/property/permutation"
+      },
+      "mutation": "overallocate_fifo",
+      "public_errors": 0,
+      "public_failures": 1
+    },
+    {
+      "independent_witness": {
+        "case": {
+          "limit": 0,
+          "paid": 201,
+          "rate": null,
+          "reference": "ON ACCOUNT",
+          "rows": [
+            [
+              "INV-100",
+              100,
+              "2027-01-01",
+              null
+            ],
+            [
+              "INV-101",
+              100,
+              "2027-01-01",
+              null
+            ]
+          ]
+        },
+        "case_index": 8,
+        "reason": "oracle/property/permutation"
+      },
+      "mutation": "drop_residual_cash",
+      "public_errors": 0,
+      "public_failures": 0
+    },
+    {
+      "independent_witness": {
+        "case": {
+          "limit": 0,
+          "paid": 1,
+          "rate": null,
+          "reference": "INV-100",
+          "rows": [
+            [
+              "INV-100",
+              100,
+              "2027-01-01",
+              null
+            ],
+            [
+              "INV-101",
+              100,
+              "2027-01-01",
+              null
+            ]
+          ]
+        },
+        "case_index": 1,
+        "reason": "oracle/property/permutation"
+      },
+      "mutation": "partial_becomes_unapplied",
+      "public_errors": 0,
+      "public_failures": 1
+    }
+  ],
+  "public_errors": 0,
+  "public_examples": 10,
+  "public_killed": 7,
+  "seeded_cases": 300
+}

@@ -1,0 +1,7 @@
+30-turn session, prefix 13,000, +2,500/turn; large model unless stated
+no cache                   GBP  6.150    +0% vs no cache  small-model calls 0
+stable prefix              GBP  1.224   -80% vs no cache  small-model calls 0
+timestamp in prefix        GBP  7.628   +24% vs no cache  small-model calls 0
+parked 20 min at turn 15   GBP  1.445   -77% vs no cache  small-model calls 0
+per-step switching         GBP  0.810   -87% vs no cache  small-model calls 15
+delegate to subagent       GBP  0.585   -90% vs no cache  small-model calls 15

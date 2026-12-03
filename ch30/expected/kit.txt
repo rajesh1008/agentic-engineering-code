@@ -1,0 +1,12 @@
+ch04/contract_lint.py       8 names  intent contract lint: seven sections, falsifiable criteria, tagged claims
+ch11/lint_posting_api.py   12 names  KL007: only posting/api.py may write adjustments
+ch20/evalkit.py            10 names  pass@k, pass^k, Wilson intervals
+ch22/telemetry.py          10 names  OpenTelemetry-shaped spans on a virtual clock
+ch23/effects.py            11 names  idempotent side effects keyed on business identity
+ch26/budget_guard.py        8 names  per-item budgets that throw
+ch26/prices.py              6 names  the price table and call_cost()
+ch27/depcheck.py           12 names  the new-dependency gate
+ch28/rulepack.py           12 names  org charter releases, pins and the cascade
+ch28/policy.py             13 names  policy as code with decision levels, deny overrides
+ch28/auditlog.py            7 names  the hash-chained audit trail
+ch29/supervise.py           9 names  personal parallel-agent limits

@@ -1,0 +1,38 @@
+A. reviewer agent: 64 defective PRs (33 already caught by deterministic gates, 31 not), 160 clean
+
+version        all defects (95% CI)         gate-missed defects        false flags on clean Tom min/100 PRs
+v3       35/64   54.7% [42.6- 66.3]  11/31   35.5% [21.1- 53.1]  13/160   8.1% [ 4.8- 13.4]              32
+v4       33/64   51.6% [39.6- 63.4]  16/31   51.6% [34.8- 68.0]   8/160   5.0% [ 2.6-  9.6]              20
+
+gate-missed defects by kind (v3 / v4 caught of present):
+  missing_idempotency       2/6   3/6
+  period_lock               1/2   1/2
+  test_asserts_wrong_thing  4/10   4/10
+  intent_mismatch           3/12   8/12
+  shared_surface            1/1   0/1
+paired on gate-missed: v3 only 5, v4 only 10, exact McNemar p = 0.302
+
+B. dispute checker (det+indep), February corpus: 150 seeded defects (30 per kind), 300 clean drafts
+
+kind          assumed (14.2)           measured (95% CI)  assumption stand-in latent
+misread_fact            0.80  23/30   76.7% [59.1- 88.2]  inside                0.62
+wrong_rule              0.75  21/30   70.0% [52.1- 83.3]  inside                0.80
+missing_item            1.00  30/30  100.0% [88.6-100.0]  inside                1.00
+unsupported             0.70  21/30   70.0% [52.1- 83.3]  inside                0.48
+arithmetic              1.00  30/30  100.0% [88.6-100.0]  inside                1.00
+false flags             0.06  32/300  10.7% [ 7.7- 14.7]  OUTSIDE               0.09
+
+escaped seeded defects: 25/150 = 16.7% (Listing 14.2 assumed 15.0%)
+cases per kind to pin a rate near 0.7 to +/-9 points: about 100
+
+B. dispute checker (det+indep), April corpus: 500 seeded defects (100 per kind), 600 clean drafts
+
+kind          assumed (14.2)           measured (95% CI)  assumption stand-in latent
+misread_fact            0.80  69/100  69.0% [59.4- 77.2]  OUTSIDE               0.62
+wrong_rule              0.75  72/100  72.0% [62.5- 79.9]  inside                0.80
+missing_item            1.00 100/100 100.0% [96.3-100.0]  inside                1.00
+unsupported             0.70  48/100  48.0% [38.5- 57.7]  OUTSIDE               0.48
+arithmetic              1.00 100/100 100.0% [96.3-100.0]  inside                1.00
+false flags             0.06  54/600   9.0% [ 7.0- 11.6]  OUTSIDE               0.09
+
+escaped seeded defects: 111/500 = 22.2% (Listing 14.2 assumed 15.0%)

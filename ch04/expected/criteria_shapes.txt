@@ -1,0 +1,40 @@
+samples/kes412_contract.md: 4 criteria
+  example     runnable
+              Importing tests/fixtures/hsbc_2026_07.csv yields exactly 212 transactions whose amounts sum 
+              -> test_example_importing_tests_fixtures_hsbc_2026
+  invariance  runnable
+              Importing tests/fixtures/hsbc_2025.csv still yields 180 transactions (test_hsbc_legacy passe
+              -> test_hsbc_legacy  (named in the criterion)
+  threshold   runnable
+              A 50,000-row synthetic statement imports in under 4 seconds on the CI runner (test_hsbc_larg
+              -> test_hsbc_large  (named in the criterion)
+  prohibition runnable
+              No test under tests/importers/ is skipped or deleted on this branch.
+              -> test_prohibition_test_under_tests_importers
+  4/4 can become a check without a person rewriting them
+
+samples/kes412_draft.md: 3 criteria
+  unshaped    missing: a value or condition that can fail
+              The importer works correctly with the new format.
+  unshaped    missing: a value or condition that can fail
+              Import is fast enough for large statements.
+  unshaped    missing: a value or condition that can fail
+              All tests pass.
+  0/3 can become a check without a person rewriting them
+
+samples/kes418_criteria.md: 5 criteria
+  event       runnable
+              When a file whose SHA-256 matches an upload from the same customer in the last 24 hours is u
+              -> test_duplicate_same_day  (named in the criterion)
+  unwanted    runnable
+              If the duplicate check cannot read the upload log, then the importer shall reject the upload
+              -> test_duplicate_log_unavailable  (named in the criterion)
+  invariance  runnable
+              Importing tests/fixtures/hsbc_2026_07.csv twice on different days still yields 212 transacti
+              -> test_duplicate_next_day  (named in the criterion)
+  threshold   missing: where measured
+              The duplicate check adds less than 50 ms to an upload.
+  unshaped    missing: a value or condition that can fail
+              The warning is clear to the user.
+  3/5 can become a check without a person rewriting them
+

@@ -1,0 +1,9 @@
+KL007 plant objects.create caught
+KL007 plant alias          caught
+KL007 plant import-as      caught
+KL007 plant manager alias  caught
+KL007 plant save           caught
+KL007 plant sql            caught
+KL007 plant getattr        MISSED
+fitness on an empty tree: exit 1: ROOT:0 [FF-EMPTY] found 0 project imports, expected at least 5. A fitness function with nothing to check must not pass: check the path and layers.json
+-- 1 plants missed; KL007 is weaker than its message claims

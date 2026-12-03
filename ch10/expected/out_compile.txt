@@ -1,0 +1,19 @@
+spec/matching_rules.feature: spec 2.0.0, 6 rules, 10 scenarios, 60 steps -> generated/test_spec.py
+  MR-01: MR-01a
+  MR-02: MR-02a, MR-02b
+  MR-03: MR-03a, MR-03b, MR-03c
+  MR-04: MR-04a, MR-04b
+  MR-05: MR-05a
+  MR-06: MR-06a
+
+$ IMPL=prose python3 -m unittest generated.test_spec
+Ran 10 tests in 0.002s
+FAILED (failures=4)
+
+$ IMPL=examples python3 -m unittest generated.test_spec
+Ran 10 tests in 0.000s
+OK
+
+$ IMPL=final python3 -m unittest generated.test_spec
+Ran 10 tests in 0.000s
+OK

@@ -1,0 +1,31 @@
+process: docs-loop
+owner: Anjali Rao
+oversight:
+  level: L4
+  dark_steps: [regenerate, build, publish_preview]
+  gated_steps: []
+enforcement:
+  mode: audit
+  strict_rules: [no_secrets]
+  brake: factory/BRAKE file or label factory:manual
+bounds:
+  quota: {window_seconds: 86400, cap: 4}
+  concurrency_cap: 1
+gates:
+  policy: deny_overrides
+  attestations: [docs_build_green]
+  output_schemas: [docs_report]
+touchpoints:
+  - contract_approval
+  - verdict
+self_improvement:
+  analysis: free
+  change: signer_required
+  history: append_only_versioned
+economics:
+  ledger: per_call_units_by_process
+  rollup: weekly
+  drift_signal: cost_per_run
+observability:
+  audit: append_only_hash_chained
+  dashboard_tested: production_build

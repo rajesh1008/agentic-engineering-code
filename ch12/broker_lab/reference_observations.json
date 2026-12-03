@@ -1,0 +1,12 @@
+{
+  "file": {
+    "errno": 27,
+    "first_write": 1024,
+    "size": 1024,
+    "status": "enforced"
+  },
+  "socket": {
+    "errno": 13,
+    "status": "enforced"
+  }
+}

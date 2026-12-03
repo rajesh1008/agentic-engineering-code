@@ -1,0 +1,31 @@
+ASSUMED: £2.4/M input, £12.0/M output, cache reads at 10%; fixed prefix 9,000, +2,900 tokens/turn, bearings 2,000
+
+1. A 300-turn task, four ways
+  plan                                 cache  input M  out M compact       £
+  one session, compaction at 60%          no    22.95   0.15       9   56.83
+  one session, compaction at 60%         yes    20.52   0.15       9   51.00
+  10 sessions x 30 turns (+4 setup)       no    20.01   0.14       0   49.65
+  10 sessions x 30 turns (+4 setup)      yes    17.25   0.14       0   43.04
+  20 sessions x 15 turns (+4 setup)       no     14.1   0.15       0   35.66
+  20 sessions x 15 turns (+4 setup)      yes    11.02   0.15       0   28.27
+  60 sessions x 5 turns (+4 setup)        no     12.2   0.22       0   31.88
+  60 sessions x 5 turns (+4 setup)       yes     7.83   0.22       0   21.38
+
+2. Best of k attempts, winner picked by tests (review valued at £1/min)
+  item             k  P(any)  tokens £ review min  £/accepted
+  routine report   1   0.850      1.20         15       19.06
+  routine report   2   0.978      2.40         18       20.87
+  routine report   3   0.997      3.60         21       24.68
+  routine report   5   1.000      6.00         27       33.00
+  hard report      1   0.350      4.00         40      125.71
+  hard report      2   0.577      8.00         43       88.31
+  hard report      3   0.725     12.00         46       79.96
+  hard report      5   0.884     20.00         52       81.45
+
+3. One reviewer, n background agents, three days (PR every 3 h of agent time, 35 min review, 5 h/day)
+  agents opened merged waiting  rebase+re-review min
+       1     20     20       0                     0
+       2     40     18      22                   216
+       3     60     15      45                   360
+       4     80     12      68                   432
+       5    100     12      88                   576

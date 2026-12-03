@@ -1,0 +1,9 @@
+2-13 July 2029, synthetic desk, same disputes and draws in every row
+case                           sessions  median    p90   429s    GBP
+as it happened                      143    5.29  13.73   19.2   1.00
+template fixed (no timestamp)       143    4.15   7.88   11.7   0.32
+page size 200 restored              143    4.17   7.87   10.0   0.56
+kbg back to nights                  143    4.39   8.17    0.6   1.00
+template + page size                143    3.54   5.28    7.2   0.26
+all three                           143    3.34   3.95    0.3   0.26
+minutes per session (median, p90); 429s = retries per session; GBP = model cost per session

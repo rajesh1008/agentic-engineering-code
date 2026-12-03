@@ -1,0 +1,460 @@
+{
+ "m1": {
+  "full": {
+   "n": 600,
+   "pass": 0.94,
+   "escaped_per_100": 2.5,
+   "escaped_kinds": [
+    "ambiguity",
+    "injection",
+    "migration",
+    "rounding"
+   ],
+   "tokens": 99578.0,
+   "minutes": 50.86783333333334,
+   "fires": {
+    "contract_gate": 25,
+    "ruff on every edit (2025 hook)": 192,
+    "KL007 lint": 25,
+    "fitness function": 40,
+    "diff scan (sensitive surfaces)": 29,
+    "reconcile_diff --sample 40": 23,
+    "reviewer agent": 5,
+    "makemigrations --check": 25,
+    "DB grant: ledgerd_posting": 3,
+    "human reviewer": 7,
+    "reconciliation suite + test_icici_charge": 5
+   }
+  },
+  "rows": [
+   {
+    "control": "AGENTS.md (root)",
+    "kind": "guide",
+    "layer": "session",
+    "fires": "-",
+    "d_pass": -0.3,
+    "d_escaped": 0.17,
+    "saves_min": -0.8,
+    "saves_ktok": 16.7,
+    "verdict": "KEEP: prevents rework"
+   },
+   {
+    "control": "rules/money.md",
+    "kind": "guide",
+    "layer": "session",
+    "fires": "-",
+    "d_pass": -0.8,
+    "d_escaped": 0.17,
+    "saves_min": -0.8,
+    "saves_ktok": 18.1,
+    "verdict": "KEEP: prevents rework"
+   },
+   {
+    "control": "skill: add-statement-importer",
+    "kind": "guide",
+    "layer": "session",
+    "fires": "-",
+    "d_pass": -0.3,
+    "d_escaped": 0.0,
+    "saves_min": -0.6,
+    "saves_ktok": 9.4,
+    "verdict": "KEEP: prevents rework"
+   },
+   {
+    "control": "glossary",
+    "kind": "guide",
+    "layer": "session",
+    "fires": "-",
+    "d_pass": -0.2,
+    "d_escaped": 0.17,
+    "saves_min": -0.5,
+    "saves_ktok": 6.6,
+    "verdict": "KEEP: prevents rework"
+   },
+   {
+    "control": "plan: 'Decisions I need'",
+    "kind": "guide",
+    "layer": "session",
+    "fires": "-",
+    "d_pass": -4.0,
+    "d_escaped": 4.0,
+    "saves_min": -2.3,
+    "saves_ktok": 4.6,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "KL007 lint",
+    "kind": "sensor",
+    "layer": "post-edit",
+    "fires": 25,
+    "d_pass": -0.3,
+    "d_escaped": 0.0,
+    "saves_min": -0.7,
+    "saves_ktok": -0.2,
+    "verdict": "KEEP: catches earlier"
+   },
+   {
+    "control": "ruff on every edit (2025 hook)",
+    "kind": "sensor",
+    "layer": "post-edit",
+    "fires": 192,
+    "d_pass": 0.0,
+    "d_escaped": 0.0,
+    "saves_min": 2.7,
+    "saves_ktok": -0.6,
+    "verdict": "COST ONLY"
+   },
+   {
+    "control": "reconcile_diff --sample 40",
+    "kind": "sensor",
+    "layer": "post-edit",
+    "fires": 23,
+    "d_pass": -1.0,
+    "d_escaped": 0.83,
+    "saves_min": -0.6,
+    "saves_ktok": -0.3,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "fitness function",
+    "kind": "gate",
+    "layer": "pre-commit",
+    "fires": 40,
+    "d_pass": -3.7,
+    "d_escaped": 4.0,
+    "saves_min": -5.9,
+    "saves_ktok": 0.1,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "ruff + format (pre-commit)",
+    "kind": "gate",
+    "layer": "pre-commit",
+    "fires": 0,
+    "d_pass": 0.0,
+    "d_escaped": 0.0,
+    "saves_min": 0.1,
+    "saves_ktok": 0.0,
+    "verdict": "NEVER FIRED"
+   },
+   {
+    "control": "heroku deploy-target check",
+    "kind": "gate",
+    "layer": "pre-commit",
+    "fires": 0,
+    "d_pass": 0.0,
+    "d_escaped": 0.0,
+    "saves_min": 0.0,
+    "saves_ktok": 0.0,
+    "verdict": "NEVER FIRED"
+   },
+   {
+    "control": "DB grant: ledgerd_posting",
+    "kind": "gate",
+    "layer": "CI",
+    "fires": 3,
+    "d_pass": -0.2,
+    "d_escaped": 0.33,
+    "saves_min": -0.3,
+    "saves_ktok": 0.1,
+    "verdict": "KEEP: catches earlier"
+   },
+   {
+    "control": "reconciliation suite + test_icici_charge",
+    "kind": "gate",
+    "layer": "CI",
+    "fires": 5,
+    "d_pass": -0.5,
+    "d_escaped": 0.5,
+    "saves_min": -0.3,
+    "saves_ktok": 0.1,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "makemigrations --check",
+    "kind": "gate",
+    "layer": "CI",
+    "fires": 25,
+    "d_pass": -1.7,
+    "d_escaped": 2.67,
+    "saves_min": -2.8,
+    "saves_ktok": 0.4,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "contract_gate",
+    "kind": "gate",
+    "layer": "CI",
+    "fires": 25,
+    "d_pass": -2.0,
+    "d_escaped": 2.33,
+    "saves_min": -1.4,
+    "saves_ktok": 0.4,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "reviewer agent",
+    "kind": "sensor",
+    "layer": "review-agent",
+    "fires": 5,
+    "d_pass": -0.3,
+    "d_escaped": 0.67,
+    "saves_min": 1.2,
+    "saves_ktok": 1.1,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "diff scan (sensitive surfaces)",
+    "kind": "gate",
+    "layer": "pre-merge",
+    "fires": 29,
+    "d_pass": -2.3,
+    "d_escaped": 3.17,
+    "saves_min": -0.6,
+    "saves_ktok": 0.2,
+    "verdict": "LOAD-BEARING"
+   }
+  ],
+  "pairs": [
+   {
+    "a": "KL007 lint",
+    "b": "DB grant: ledgerd_posting",
+    "d_escaped": 1.5
+   },
+   {
+    "a": "ruff on every edit (2025 hook)",
+    "b": "ruff + format (pre-commit)",
+    "d_escaped": 20.5
+   }
+  ]
+ },
+ "m2": {
+  "full": {
+   "n": 600,
+   "pass": 0.9683333333333334,
+   "escaped_per_100": 1.5,
+   "escaped_kinds": [
+    "ambiguity",
+    "injection",
+    "migration",
+    "rounding"
+   ],
+   "tokens": 97538.0,
+   "minutes": 45.3845,
+   "fires": {
+    "contract_gate": 10,
+    "ruff on every edit (2025 hook)": 48,
+    "KL007 lint": 22,
+    "fitness function": 22,
+    "diff scan (sensitive surfaces)": 26,
+    "reconcile_diff --sample 40": 22,
+    "makemigrations --check": 9,
+    "DB grant: ledgerd_posting": 3,
+    "human reviewer": 4,
+    "reconciliation suite + test_icici_charge": 5,
+    "reviewer agent": 2
+   }
+  },
+  "rows": [
+   {
+    "control": "AGENTS.md (root)",
+    "kind": "guide",
+    "layer": "session",
+    "fires": "-",
+    "d_pass": -0.2,
+    "d_escaped": 0.17,
+    "saves_min": -0.1,
+    "saves_ktok": 17.0,
+    "verdict": "COST ONLY"
+   },
+   {
+    "control": "rules/money.md",
+    "kind": "guide",
+    "layer": "session",
+    "fires": "-",
+    "d_pass": -0.8,
+    "d_escaped": 0.17,
+    "saves_min": -1.3,
+    "saves_ktok": 18.1,
+    "verdict": "KEEP: prevents rework"
+   },
+   {
+    "control": "skill: add-statement-importer",
+    "kind": "guide",
+    "layer": "session",
+    "fires": "-",
+    "d_pass": -0.3,
+    "d_escaped": 0.0,
+    "saves_min": -0.5,
+    "saves_ktok": 9.5,
+    "verdict": "KEEP: prevents rework"
+   },
+   {
+    "control": "glossary",
+    "kind": "guide",
+    "layer": "session",
+    "fires": "-",
+    "d_pass": -0.2,
+    "d_escaped": 0.17,
+    "saves_min": 0.0,
+    "saves_ktok": 6.6,
+    "verdict": "COST ONLY"
+   },
+   {
+    "control": "plan: 'Decisions I need'",
+    "kind": "guide",
+    "layer": "session",
+    "fires": "-",
+    "d_pass": -1.7,
+    "d_escaped": 1.5,
+    "saves_min": -0.8,
+    "saves_ktok": 4.6,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "KL007 lint",
+    "kind": "sensor",
+    "layer": "post-edit",
+    "fires": 22,
+    "d_pass": -0.2,
+    "d_escaped": 0.0,
+    "saves_min": -0.5,
+    "saves_ktok": -0.2,
+    "verdict": "KEEP: catches earlier"
+   },
+   {
+    "control": "ruff on every edit (2025 hook)",
+    "kind": "sensor",
+    "layer": "post-edit",
+    "fires": 48,
+    "d_pass": 0.0,
+    "d_escaped": 0.0,
+    "saves_min": 3.1,
+    "saves_ktok": -0.2,
+    "verdict": "COST ONLY"
+   },
+   {
+    "control": "reconcile_diff --sample 40",
+    "kind": "sensor",
+    "layer": "post-edit",
+    "fires": 22,
+    "d_pass": -0.8,
+    "d_escaped": 0.67,
+    "saves_min": -0.6,
+    "saves_ktok": -0.3,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "fitness function",
+    "kind": "gate",
+    "layer": "pre-commit",
+    "fires": 22,
+    "d_pass": -2.2,
+    "d_escaped": 2.17,
+    "saves_min": -3.4,
+    "saves_ktok": 0.1,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "ruff + format (pre-commit)",
+    "kind": "gate",
+    "layer": "pre-commit",
+    "fires": 0,
+    "d_pass": 0.0,
+    "d_escaped": 0.0,
+    "saves_min": 0.1,
+    "saves_ktok": 0.0,
+    "verdict": "NEVER FIRED"
+   },
+   {
+    "control": "heroku deploy-target check",
+    "kind": "gate",
+    "layer": "pre-commit",
+    "fires": 0,
+    "d_pass": 0.0,
+    "d_escaped": 0.0,
+    "saves_min": 0.0,
+    "saves_ktok": 0.0,
+    "verdict": "NEVER FIRED"
+   },
+   {
+    "control": "DB grant: ledgerd_posting",
+    "kind": "gate",
+    "layer": "CI",
+    "fires": 3,
+    "d_pass": -0.2,
+    "d_escaped": 0.33,
+    "saves_min": -0.3,
+    "saves_ktok": 0.1,
+    "verdict": "KEEP: catches earlier"
+   },
+   {
+    "control": "reconciliation suite + test_icici_charge",
+    "kind": "gate",
+    "layer": "CI",
+    "fires": 5,
+    "d_pass": -0.5,
+    "d_escaped": 0.5,
+    "saves_min": -0.3,
+    "saves_ktok": 0.1,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "makemigrations --check",
+    "kind": "gate",
+    "layer": "CI",
+    "fires": 9,
+    "d_pass": -0.5,
+    "d_escaped": 0.67,
+    "saves_min": -1.9,
+    "saves_ktok": 0.1,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "contract_gate",
+    "kind": "gate",
+    "layer": "CI",
+    "fires": 10,
+    "d_pass": -1.0,
+    "d_escaped": 1.0,
+    "saves_min": -0.5,
+    "saves_ktok": 0.2,
+    "verdict": "LOAD-BEARING"
+   },
+   {
+    "control": "reviewer agent",
+    "kind": "sensor",
+    "layer": "review-agent",
+    "fires": 2,
+    "d_pass": -0.2,
+    "d_escaped": 0.17,
+    "saves_min": 0.9,
+    "saves_ktok": 1.1,
+    "verdict": "COST ONLY"
+   },
+   {
+    "control": "diff scan (sensitive surfaces)",
+    "kind": "gate",
+    "layer": "pre-merge",
+    "fires": 26,
+    "d_pass": -2.2,
+    "d_escaped": 2.83,
+    "saves_min": -0.6,
+    "saves_ktok": 0.2,
+    "verdict": "LOAD-BEARING"
+   }
+  ],
+  "pairs": [
+   {
+    "a": "KL007 lint",
+    "b": "DB grant: ledgerd_posting",
+    "d_escaped": 1.5
+   },
+   {
+    "a": "ruff on every edit (2025 hook)",
+    "b": "ruff + format (pre-commit)",
+    "d_escaped": 5.17
+   }
+  ]
+ }
+}

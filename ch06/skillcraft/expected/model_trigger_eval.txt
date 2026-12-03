@@ -1,0 +1,8 @@
+model: claude-haiku-5-5 (default sampling)
+
+== original descriptions: 10/12 correct (7550 tokens) ==
+   MISS  Customer 4471 disputes their balance for October; reproduc wanted kestrel-helpers, got NONE
+   MISS  Fix the typo in the README run command                     wanted NONE, got kestrel-helpers
+
+== rewritten descriptions: 12/12 correct (7342 tokens) ==
+

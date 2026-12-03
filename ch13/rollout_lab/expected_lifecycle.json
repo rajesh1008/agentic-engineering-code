@@ -1,0 +1,12 @@
+{
+  "baseline_restored": true,
+  "candidate_was_active": true,
+  "epoch": 3,
+  "old_result_accepted": false,
+  "stages": [
+    "shadow",
+    "canary",
+    "promoted",
+    "rolled_back"
+  ]
+}

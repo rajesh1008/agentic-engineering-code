@@ -1,0 +1,20 @@
+59 controls found in fixture/  guide 16  guard 29  check 12  sensor 2  | computational 25, inferential 34
+
+layer-by-lever grid (count, then kinds present)
+           input                      output                     recovery                   
+personal   1 guide                    -- empty --                -- empty --                
+repo       25 check/guard/guide       12 check/guard             5 check/guide/sensor       
+policy     8 guard                    4 check/guard              -- empty --                
+contracts  1 check                    1 check                    1 guide                    
+
+when the control runs
+  session 37  on request 10  CI 6  pre-commit 3  review 1  monthly 1  weekly 1
+
+findings
+   1. empty cell: personal x output
+   2. empty cell: personal x recovery
+   3. empty cell: policy x recovery
+   4. personal layer loosens a repo guard: rahul: defaultMode=bypassPermissions (repo settings do not forbid it)
+   5. IRON rule enforced only by prose: money.md IRON: ICICI bank charges post as an adjustment to 78
+   6. fast check runs only in CI (feedback after commit): lint_task_request_id
+   7. no sensor reaches the agent during a session (every sensor is read by a person, weekly or monthly)

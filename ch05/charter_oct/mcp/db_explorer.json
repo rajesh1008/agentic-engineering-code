@@ -1,0 +1,14 @@
+{
+ "server": "db-explorer",
+ "tools": [
+  {
+   "name": "describe_table",
+   "description": "Describe a table: columns with types, nullability and defaults, primary key, foreign keys, indexes with their definitions, check constraints, triggers and the table comment."
+  },
+  {
+   "name": "migration_status",
+   "description": "List Django migrations and whether each has been applied on the read replica, with the applied timestamp."
+  }
+ ],
+ "on_demand": true
+}

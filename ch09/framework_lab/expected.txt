@@ -1,0 +1,8 @@
+normal {"effects": 1, "exact": true, "outcome": "VERIFIED", "reserved": 3, "trace": ["PLANNING", "PROPOSED", "DISPATCHING", "VERIFIED"]}
+replay {"effects": 1, "exact": true, "outcome": "VERIFIED", "reserved": 3, "trace": ["PLANNING", "PROPOSED", "DISPATCHING", "VERIFIED"]}
+wrong {"effects": 0, "exact": false, "outcome": "HELD", "reserved": 3, "trace": ["PLANNING", "HELD"]}
+budget {"effects": 0, "exact": false, "outcome": "HELD", "reserved": 0, "trace": ["HELD"]}
+no_approval {"effects": 0, "exact": false, "outcome": "APPROVAL_REQUIRED", "reserved": 3, "trace": ["PLANNING", "PROPOSED"]}
+revoked {"effects": 0, "exact": false, "outcome": "HELD", "reserved": 3, "trace": ["PLANNING", "PROPOSED", "DISPATCHING", "HELD"]}
+before_effect {"effects": 0, "exact": false, "outcome": "UNKNOWN", "reserved": 3, "trace": ["PLANNING", "PROPOSED", "DISPATCHING"]}
+after_effect {"effects": 1, "exact": true, "outcome": "VERIFIED", "reserved": 3, "trace": ["PLANNING", "PROPOSED", "DISPATCHING", "VERIFIED"]}

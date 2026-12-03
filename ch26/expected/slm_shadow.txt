@@ -1,0 +1,45 @@
+candidate on every slice:
+  accuracy large 98.7%  candidate 97.2%  (ratio 0.984)
+  cost for 3,000 lines: large GBP 42.00  candidate GBP 1.00  (98% cut)
+  mean latency large 2181 ms  candidate 392 ms  (82% cut)
+    single currency, clean ref     -0.3 points vs large (-6 of 1900 lines)
+    multi-currency                 -1.3 points vs large (-5 of 380 lines)
+    split pair (netted)            -9.6 points vs large (-23 of 240 lines)
+    18-char truncated ref          -1.9 points vs large (-6 of 310 lines)
+    cheque / manual                -3.5 points vs large (-6 of 170 lines)
+  [pass] overall accuracy >= 95% of baseline
+  [FAIL] no slice more than 3 points below baseline
+  [pass] cost cut >= 50%
+  [pass] latency cut >= 30%
+
+candidate with split pairs routed to the large model:
+  accuracy large 98.7%  candidate 98.0%  (ratio 0.992)
+  cost for 3,000 lines: large GBP 42.00  candidate GBP 4.28  (90% cut)
+  mean latency large 2181 ms  candidate 564 ms  (74% cut)
+    single currency, clean ref     -0.3 points vs large (-6 of 1900 lines)
+    multi-currency                 -1.3 points vs large (-5 of 380 lines)
+    split pair (netted)            +0.0 points vs large (+0 of 240 lines)  [routed to large]
+    18-char truncated ref          -1.9 points vs large (-6 of 310 lines)
+    cheque / manual                -3.5 points vs large (-6 of 170 lines)
+  [pass] overall accuracy >= 95% of baseline
+  [FAIL] no slice more than 3 points below baseline
+  [pass] cost cut >= 50%
+  [pass] latency cut >= 30%
+
+split pairs and cheques routed to the large model:
+  accuracy large 98.7%  candidate 98.2%  (ratio 0.994)
+  cost for 3,000 lines: large GBP 42.00  candidate GBP 6.60  (84% cut)
+  mean latency large 2181 ms  candidate 667 ms  (69% cut)
+    single currency, clean ref     -0.3 points vs large (-6 of 1900 lines)
+    multi-currency                 -1.3 points vs large (-5 of 380 lines)
+    split pair (netted)            +0.0 points vs large (+0 of 240 lines)  [routed to large]
+    18-char truncated ref          -1.9 points vs large (-6 of 310 lines)
+    cheque / manual                +0.0 points vs large (+0 of 170 lines)  [routed to large]
+  [pass] overall accuracy >= 95% of baseline
+  [pass] no slice more than 3 points below baseline
+  [pass] cost cut >= 50%
+  [pass] latency cut >= 30%
+
+self-hosting a small model at GBP 2,400/month (GPU, ops time) breaks even against:
+  the managed small model at 7,228,916 lines/month (GBP 0.332 per 1,000 lines)
+  the large model at 171,429 lines/month (GBP 14.00 per 1,000 lines)

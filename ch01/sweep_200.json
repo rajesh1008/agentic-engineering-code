@@ -1,0 +1,42 @@
+{
+ "L0": {
+  "merged_ok": 10.16,
+  "shipped_defects": 13.84,
+  "escalated": 0.0,
+  "calls": 24.0,
+  "tokens": 9600.0,
+  "review_min": 288.0
+ },
+ "L1": {
+  "merged_ok": 13.73,
+  "shipped_defects": 10.27,
+  "escalated": 0.0,
+  "calls": 24.0,
+  "tokens": 15600.0,
+  "review_min": 288.0
+ },
+ "L2": {
+  "merged_ok": 17.6,
+  "shipped_defects": 6.4,
+  "escalated": 0.0,
+  "calls": 24.0,
+  "tokens": 30000.0,
+  "review_min": 264.0
+ },
+ "L3": {
+  "merged_ok": 22.31,
+  "shipped_defects": 1.69,
+  "escalated": 0.0,
+  "calls": 29.62,
+  "tokens": 38883.75,
+  "review_min": 168.0
+ },
+ "L4": {
+  "merged_ok": 22.73,
+  "shipped_defects": 1.21,
+  "escalated": 0.07,
+  "calls": 30.11,
+  "tokens": 39688.0,
+  "review_min": 120.97
+ }
+}

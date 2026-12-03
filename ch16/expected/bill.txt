@@ -1,0 +1,14 @@
+Johnson's migration sweep: 200 files x 8 turns x 3 verifiers = 4,800 model turns
+Kestrel v1 night: 12 runs x 60 turns = 720 turns at most; 12 x 25 min / 3 lanes = 100 min of a 150-min window
+  per-run ceilings alone allow 12 x £4.00 = £48.00 a night; the night budget is £15.00
+
+Most a night can spend (runs up to £4.00, then the £0.40 integration run):
+  check assumes an average failing run       £16.00  OVER
+  check assumes the run ceiling              £15.40  OVER
+  check reserves ceiling + integration run   £15.00  within
+
+Which bound binds, by what the night's runs are like:
+  all patches pass           12 runs, £ 4.60  -> run cap (12)
+  all minors pass            12 runs, £10.00  -> run cap (12)
+  all majors pass             5 runs, £13.40  -> budget
+  all fail at the ceiling     3 runs, £12.40  -> budget

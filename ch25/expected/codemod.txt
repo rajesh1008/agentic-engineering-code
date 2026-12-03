@@ -1,0 +1,40 @@
+$ python3 codemod.py work_sample --write
+  links/tokens.py line 5: FLAG attribute use functional.cached_property (needs a person or an agent task)
+  matching/context.py line 1: rewrote import
+  posting/journal.py line 1: rewrote import
+  reports/aged_debt.py line 1: rewrote import
+scanned 5 files: 3 rewritten, 1 flagged
+
+$ python3 codemod.py work_sample --write   # second run
+  links/tokens.py line 5: FLAG attribute use functional.cached_property (needs a person or an agent task)
+scanned 5 files: 0 rewritten, 1 flagged
+
+$ diff -ru sample_ledgerd work_sample
+diff -ru sample_ledgerd/matching/context.py work_sample/matching/context.py
+--- sample_ledgerd/matching/context.py
++++ work_sample/matching/context.py
+@@ -1,4 +1,5 @@
+-from django.utils.functional import cached_property, lazy
++from functools import cached_property
++from django.utils.functional import lazy
+ 
+ _ = lazy(str, str)
+ 
+diff -ru sample_ledgerd/posting/journal.py work_sample/posting/journal.py
+--- sample_ledgerd/posting/journal.py
++++ work_sample/posting/journal.py
+@@ -1,4 +1,4 @@
+-from django.utils.functional import cached_property as memo
++from functools import cached_property as memo
+ 
+ 
+ class Journal:
+diff -ru sample_ledgerd/reports/aged_debt.py work_sample/reports/aged_debt.py
+--- sample_ledgerd/reports/aged_debt.py
++++ work_sample/reports/aged_debt.py
+@@ -1,4 +1,4 @@
+-from django.utils.functional import cached_property
++from functools import cached_property
+ 
+ 
+ class AgedDebtReport:

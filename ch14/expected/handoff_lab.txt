@@ -1,0 +1,12 @@
+300 disputes, 123 with a mid-thread second question
+design       correct  assumed  misread branch lost ktok/dispute
+chain          44.0%       73        0         123         14.0
+transcript     47.3%        0       64         123         29.5
+dynamic        75.7%       73        0           0         14.0
+state          97.3%        0        0           0         13.5
+
+error cascade over a 10-step handoff chain (each step right with probability p):
+  p=0.99   all ten right: 90.4%
+  p=0.95   all ten right: 59.9%
+  p=0.9    all ten right: 34.9%
+  p=0.886  all ten right: 29.8%

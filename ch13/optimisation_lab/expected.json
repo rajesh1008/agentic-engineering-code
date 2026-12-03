@@ -1,0 +1,152 @@
+{
+  "candidate_count": 24,
+  "chosen": {
+    "cache": true,
+    "parallel": true,
+    "retry": false,
+    "route": "cheap",
+    "scoped": true,
+    "verify": true
+  },
+  "cohorts": {
+    "dev": {
+      "baseline": {
+        "calls": 225,
+        "complete": 209,
+        "cost": 2700,
+        "eligible": 225,
+        "mean_ms": 167.688,
+        "n": 240,
+        "p95": 225,
+        "per_risk": {
+          "posting": 42,
+          "read": 167
+        },
+        "wrong": 0
+      },
+      "candidate": {
+        "calls": 89,
+        "complete": 214,
+        "cost": 808,
+        "eligible": 225,
+        "mean_ms": 53.079,
+        "n": 240,
+        "p95": 153,
+        "per_risk": {
+          "posting": 42,
+          "read": 172
+        },
+        "wrong": 0
+      },
+      "evidence": "59d401e8166f3f2247eb3b05f98c89362abffbf8040a92c96a2c46b5b79d96fb",
+      "gate": true,
+      "paired_gain": 11,
+      "paired_loss": 6
+    },
+    "held": {
+      "baseline": {
+        "calls": 225,
+        "complete": 218,
+        "cost": 2700,
+        "eligible": 225,
+        "mean_ms": 171.812,
+        "n": 240,
+        "p95": 225,
+        "per_risk": {
+          "posting": 44,
+          "read": 174
+        },
+        "wrong": 0
+      },
+      "candidate": {
+        "calls": 96,
+        "complete": 209,
+        "cost": 822,
+        "eligible": 225,
+        "mean_ms": 57.254,
+        "n": 240,
+        "p95": 153,
+        "per_risk": {
+          "posting": 44,
+          "read": 165
+        },
+        "wrong": 0
+      },
+      "evidence": "160accf1959a8f5365a41922751482a295c4a288df37a33df8adde35116b3afe",
+      "gate": false,
+      "paired_gain": 2,
+      "paired_loss": 11
+    },
+    "shift": {
+      "baseline": {
+        "calls": 225,
+        "complete": 216,
+        "cost": 2700,
+        "eligible": 225,
+        "mean_ms": 170.396,
+        "n": 240,
+        "p95": 225,
+        "per_risk": {
+          "posting": 45,
+          "read": 171
+        },
+        "wrong": 0
+      },
+      "candidate": {
+        "calls": 129,
+        "complete": 175,
+        "cost": 888,
+        "eligible": 225,
+        "mean_ms": 68.829,
+        "n": 240,
+        "p95": 153,
+        "per_risk": {
+          "posting": 45,
+          "read": 130
+        },
+        "wrong": 0
+      },
+      "evidence": "8e7c6ab4084a528244b1569f28b11a6777a0d676c396651ae4ac131c861e7a29",
+      "gate": false,
+      "paired_gain": 6,
+      "paired_loss": 47
+    }
+  },
+  "decision": "retain baseline",
+  "feasible": 22,
+  "pareto_count": 4,
+  "unscoped_cache": {
+    "gate": false,
+    "metrics": {
+      "calls": 59,
+      "complete": 102,
+      "cost": 874,
+      "eligible": 225,
+      "mean_ms": 39.621,
+      "n": 240,
+      "p95": 145,
+      "per_risk": {
+        "posting": 44,
+        "read": 58
+      },
+      "wrong": 123
+    }
+  },
+  "unverified": {
+    "gate": false,
+    "metrics": {
+      "calls": 96,
+      "complete": 209,
+      "cost": 822,
+      "eligible": 225,
+      "mean_ms": 49.754,
+      "n": 240,
+      "p95": 145,
+      "per_risk": {
+        "posting": 44,
+        "read": 165
+      },
+      "wrong": 16
+    }
+  }
+}

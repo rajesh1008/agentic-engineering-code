@@ -1,0 +1,20 @@
+ # cust  event                      from    to         effect
+ 1 C1042 samples_received      requested -> onboarding start onboarding run
+ 2 C1063 samples_received      requested             REFUSED: guard failed (3+ statements)
+ 3 C1071 samples_received      requested -> onboarding start onboarding run
+ 4 C1042 statement_arrived    onboarding             hold until live
+ 5 C1063 samples_received      requested -> onboarding start onboarding run
+ 6 C1042 pivot_passed         onboarding             fact recorded
+ 7 C1063 cancel_requested     onboarding -> cancelling start compensation
+ 8 C1042 statement_arrived    onboarding             hold until live
+ 9 C1071 pivot_passed         onboarding             fact recorded
+10 C1063 statement_arrived    cancelling             ignore (CSV still on)
+11 C1042 run_done             onboarding -> live       release held statements (2 posted)
+12 C1071 cancel_requested     onboarding             REFUSED: past the pivot: cancelling is now an offboarding
+13 C1063 saga_compensated     cancelling -> cancelled  close ticket; tell Sam
+14 C1063 run_done              cancelled             REFUSED: no transition from cancelled
+15 C1042 statement_arrived          live             post via feed
+16 C1071 run_done             onboarding -> live       release held statements
+17 C1071 offboard_requested         live -> offboarding start offboarding run (CSV on, feed off)
+18 C1071 offboard_done       offboarding -> offboarded archive
+final: C1042 live, C1063 cancelled, C1071 offboarded

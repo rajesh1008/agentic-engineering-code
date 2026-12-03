@@ -1,0 +1,21 @@
+trace 804a0f8f7c063f26e3ab684ab493d3ac  dispute D-4561  customer C1001  session 1  started Mon 09 Jul 12:25
+invoke_workflow dispute-desk                                                    824.0s
+  invoke_agent principal                                                          824.0s
+    chat [principal]  in 12.4k (cached 0.0k) out 780  429 x1 wait 1s                 20.4s
+    invoke_agent statement-reader                                                    29.2s
+      chat [statement-reader]  in 6.8k (cached 0.0k) out 440  429 x1 wait 1s           11.8s
+      execute_tool statement_fetch                                                      0.8s
+      chat [statement-reader]  in 8.6k (cached 0.0k) out 700                           16.6s
+    invoke_agent ledger-reader                                                      629.1s
+      chat [ledger-reader]  in 7.0k (cached 0.0k) out 390                              10.3s
+      32 ledger_lines pages + 31 chats, 584s, uncached in 911k, 429 x15
+      chat [ledger-reader]  in 51.1k (cached 0.0k) out 700  429 x1 wait 1s             34.7s
+    invoke_agent rules-explainer                                                     28.0s
+      chat [rules-explainer]  in 7.7k (cached 0.0k) out 390                            10.6s
+      execute_tool rules_lookup                                                         0.1s
+      chat [rules-explainer]  in 8.6k (cached 0.0k) out 710  429 x1 wait 1s            17.3s
+    chat [principal]  in 14.8k (cached 0.0k) out 3450                                69.0s
+    invoke_agent checker                                                             32.9s
+      execute_tool recompute_balance                                                    0.4s
+      chat [checker]  in 6.5k (cached 0.0k) out 1620                                   32.5s
+    chat [principal]  in 15.2k (cached 0.0k) out 420  429 x1 wait 1s                 15.4s

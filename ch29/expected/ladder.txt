@@ -1,0 +1,37 @@
+What each posting asks for (phrase hits per competency)
+   intent  review  verifi  harnes  traces  domain  govern  teachi  posting
+        2       2       3       4       2       0       3       2  Pydantic, Senior Harness Engineer (2026)
+        0       2       1       0       0       2       0       0  Kestrel, Software Engineer (2026 ladder)
+        2       2       1       3       3       4       3       2  Kestrel, Engineer (2031 ladder draft)
+
+Interview loop coverage (stages assessing each competency)
+  intent        2  contract exercise (45 min); harness change, paired
+  review        2  explain-back on a real agent PR; catch the agent being wrong
+  verification  2  explain-back on a real agent PR; catch the agent being wrong
+  harness       2  trace debugging; harness change, paired
+  traces        2  catch the agent being wrong; trace debugging
+  domain        2  contract exercise (45 min); explain-back on a real agent PR
+  governance    1  conversation with Meera and Sam
+  teaching      2  harness change, paired; conversation with Meera and Sam
+  competencies assessed by fewer than two stages: ['governance']
+
+Halo check: Cronbach's alpha across the eight dimensions, per interviewer
+  tom       alpha 0.82  ok
+  anjali    alpha 0.86  ok
+  visiting  alpha 0.97  HALO: scores move together; do not count this panel
+
+Gate, then score (gates need 3 of 5; score from the two independent interviewers)
+  C07  explain-back 5  catch-wrong 3  gates pass  score 4.23  offer
+  C04  explain-back 5  catch-wrong 4  gates pass  score 4.09  offer
+  C06  explain-back 4  catch-wrong 3  gates pass  score 3.59  offer
+  C09  explain-back 4  catch-wrong 3  gates pass  score 3.09  hold
+  C03  explain-back 5  catch-wrong 2  gates FAIL  score 3.68  no: gate
+  C11  explain-back 3  catch-wrong 2  gates FAIL  score 3.41  no: gate
+  C01  explain-back 4  catch-wrong 2  gates FAIL  score 3.14  no: gate
+  C10  explain-back 3  catch-wrong 2  gates FAIL  score 3.09  no: gate
+  C12  explain-back 2  catch-wrong 2  gates FAIL  score 3.09  no: gate
+  C05  explain-back 2  catch-wrong 2  gates FAIL  score 1.95  no: gate
+  C08  explain-back 1  catch-wrong 3  gates FAIL  score 1.95  no: gate
+  C02  explain-back 3  catch-wrong 2  gates FAIL  score 1.68  no: gate
+
+Candidates who would have scored an offer without the gates: 2

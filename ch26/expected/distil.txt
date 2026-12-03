@@ -1,0 +1,8 @@
+vendor small tier: GBP 0.280 per 1,000 calls; 160,000 calls/month now
+  volume  consume 24m  distil: build       run     total  cheaper
+     1x        1,075         21,403    73,440    94,843  consume
+     5x        5,376         21,403    73,440    94,843  consume
+    20x       21,504         21,403    73,440    94,843  consume
+    60x       64,512         21,403    73,440    94,843  consume
+   120x      129,024         21,403    73,440    94,843  distil
+re-distillation rounds in 24 months: 4; break-even at about 14,113,492 calls/month (88x today)

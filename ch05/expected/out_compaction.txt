@@ -1,0 +1,11 @@
+300 steps, 40 seeds, window 200,000, fixed load 30,500
+
+strategy                  peak   billed  facts ok  violations  events
+none (sliding window)     100%    7.88M       58%     25.3/36    19.4
+auto-compact at 90%        90%    3.57M       59%     18.6/36     2.0
+focused at 60% + pins      60%    2.85M       77%      4.3/36     4.8
++ mask every turn          60%    2.58M       87%      3.3/36     1.0
++ mask every 8 turns       60%    2.57M       86%      3.3/36     1.0
+reset + handoff/phase      50%    2.27M       86%      2.1/36     6.0
+
+billed = input-token cost in uncached-token equivalents (cached prefix at 0.1x)

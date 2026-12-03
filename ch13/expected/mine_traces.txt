@@ -1,0 +1,16 @@
+120 sessions, 15 failures found, 15 sessions affected
+  constraint    owner=model      2
+  context       owner=harness    6
+  planning      owner=harness    3
+  planning      owner=unassigned 1
+  verification  owner=harness    3
+signatures:
+  4x context      rules/money.md not loaded for settlement/  [CANDIDATE -> inbox]
+      wrote inbox/2027-07-30-rules-money-md-not-loaded-for-settlement.md
+  3x verification 'done' accepted with failing tests (profile ops, no verifier)  [CANDIDATE -> inbox]
+      wrote inbox/2027-07-30-done--accepted-with-failing-tests--profile-ops.md
+  3x planning     ledger_statement_fetch returns errors as success (isError false)  [CANDIDATE -> inbox]
+      wrote inbox/2027-07-30-ledger-statement-fetch-returns-errors-as-success.md
+  2x constraint   KL007 fired twice with the rule in context  [no patch: model; DB grant already enforces]
+  2x context      compaction dropped the rule for importers/  [watch (2)]
+  1x planning     thrash: 14 edits to matching/engine.py  [read the run]

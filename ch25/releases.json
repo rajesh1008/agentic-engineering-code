@@ -1,0 +1,12 @@
+{"_source": "research/raw/django_download_supported_versions.md (djangoproject.com/download, fetched 30 Nov 2026). Release month taken as the previous series' end of mainstream support; 6.2, 2028 and 2029 are the page's roadmap.",
+ "series": [
+  {"v": "3.2", "released": "2021-04", "support_ends": "2024-04"},
+  {"v": "4.2", "released": "2023-04", "support_ends": "2026-04"},
+  {"v": "5.0", "released": "2023-12", "support_ends": "2025-04"},
+  {"v": "5.1", "released": "2024-08", "support_ends": "2025-12"},
+  {"v": "5.2", "released": "2025-04", "support_ends": "2028-04"},
+  {"v": "6.0", "released": "2025-12", "support_ends": "2027-04"},
+  {"v": "6.1", "released": "2026-08", "support_ends": "2027-12"},
+  {"v": "6.2", "released": "2027-04", "support_ends": "2030-04"},
+  {"v": "2028", "released": "2028-01", "support_ends": "2031-01"},
+  {"v": "2029", "released": "2029-01", "support_ends": "2032-01"}]}

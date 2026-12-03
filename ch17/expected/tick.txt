@@ -1,0 +1,15 @@
+tick at 2028-04-25T09:01:00+01:00: 8 derivations, replay identical: True
+  vat_summary            close        mark done in PROGRESS.md
+  credit_note_register   merge        queue for merge gate
+  daily_cash             no_action    waiting on review
+  ar_ageing              dead_letter  3 attempts; Tom and Rahul read it Monday
+  bank_charges_7820      no_action    in flight as kbg-0412
+  tds_deductions         dispatch     fresh worktree, one report, bounded session
+  report_42              dispatch     fresh worktree, one report, bounded session
+  report_57              no_action    3 sessions already running
+dispatch, first tick:
+  launched tds_deductions         key KES-1204:tds_deductions:implementation:58f3
+  launched report_42              key KES-1204:report_42:implementation:406f
+dispatch, same snapshot again (a webhook retry, a second daemon, a restart):
+  refused  tds_deductions         dedup key KES-1204:tds_deductions:implementation:58f3 already in flight
+  refused  report_42              dedup key KES-1204:report_42:implementation:406f already in flight

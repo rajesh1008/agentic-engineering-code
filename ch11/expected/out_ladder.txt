@@ -1,0 +1,23 @@
+1. placement
+   post-edit   2 gates  sum     p95    4.0 s  budget    10 s
+   accepted: reconcile-diff --sample 40 (90 s, needs postgres): Chapter 9 sensor; runs only after edits to posting/ or matching/, about 90 s, chosen at steering on 5 Feb 2027
+   pre-commit  7 gates  sum     p95   29.6 s  budget    30 s
+   ci          5 gates  slowest p95  840.0 s  budget   900 s
+   pre-merge   2 gates  slowest p95  180.0 s  budget  1800 s
+   scheduled   1 gates  sum     p95   30.0 s  budget     -  
+   gates.json:makemigrations --check [LADDER-PLACE] needs postgres but runs at pre-commit. Fast layers run on the developer's or agent's machine without services; put it in CI unless the cost is deliberate and written down
+2. the fast layer, run on the fixture (pre-commit gates that have a command)
+   kl007-posting-api    exit 0      19 ms  0 finding lines
+   fitness-layers       exit 1      21 ms  2 finding lines
+3. ratchet: pre-commit p95 by week (synthetic log), budget 30 s
+   w/c 2027-02-15  commits 156  p95   5.5 s  largest share: ruff
+   w/c 2027-02-22  commits 172  p95   5.8 s  largest share: ruff
+   w/c 2027-03-01  commits 190  p95   5.1 s  largest share: ruff
+   w/c 2027-03-08  commits 156  p95   6.0 s  largest share: ruff
+   w/c 2027-03-15  commits 182  p95   7.1 s  largest share: ruff
+   w/c 2027-03-22  commits 183  p95  50.3 s  largest share: makemigrations-check  OVER
+   w/c 2027-03-29  commits 170  p95  51.1 s  largest share: makemigrations-check  OVER
+   w/c 2027-04-05  commits 183  p95   6.4 s  largest share: ruff
+   hook_timings.log:w/c 2027-03-22 [LADDER-RATCHET] pre-commit p95 50.3 s > 30 s; makemigrations-check takes the largest share. Take it out, scope it, or move it to CI this week
+   hook_timings.log:w/c 2027-03-29 [LADDER-RATCHET] pre-commit p95 51.1 s > 30 s; makemigrations-check takes the largest share. Take it out, scope it, or move it to CI this week
+-- 3 ladder findings

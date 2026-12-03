@@ -1,0 +1,13 @@
+test_backpressure_at_two_open_prs_means_no_new_runs (test_night.NightBounds.test_backpressure_at_two_open_prs_means_no_new_runs) ... ok
+test_budget_check_assumes_the_worst_run_not_the_average (test_night.NightBounds.test_budget_check_assumes_the_worst_run_not_the_average) ... ok
+test_budget_is_checked_before_the_run_that_could_cross_it (test_night.NightBounds.test_budget_is_checked_before_the_run_that_could_cross_it) ... ok
+test_half_the_runs_failing_pauses_the_loop (test_night.NightBounds.test_half_the_runs_failing_pauses_the_loop) ... ok
+test_item_goes_to_dead_letter_after_three_attempts (test_night.NightBounds.test_item_goes_to_dead_letter_after_three_attempts) ... ok
+test_mirror_hold_keeps_fresh_releases_out (test_night.NightBounds.test_mirror_hold_keeps_fresh_releases_out) ... ok
+test_pause_label_stops_before_any_run (test_night.NightBounds.test_pause_label_stops_before_any_run) ... ok
+test_redelivered_release_is_not_run_twice (test_night.NightBounds.test_redelivered_release_is_not_run_twice) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.000s
+
+OK

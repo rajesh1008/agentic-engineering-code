@@ -1,0 +1,177 @@
+{
+  "controls": {
+    "fitness": {
+      "impl/final.py": [],
+      "model.py": []
+    },
+    "fitness_mutants": {
+      "database": [
+        [
+          1,
+          "import:sqlite3"
+        ]
+      ],
+      "dynamic": [
+        [
+          1,
+          "dynamic:__import__"
+        ]
+      ],
+      "network": [
+        [
+          1,
+          "from:socket"
+        ]
+      ],
+      "relative": [
+        [
+          1,
+          "from:."
+        ]
+      ]
+    },
+    "policy_cases": {
+      "bool-amount": {
+        "allow": false,
+        "policy_revision": "kestrel-posting-policy-1",
+        "policy_sha256": "c3b8e735fadf0aca2d6f560aa8422e8ea0769692ba604857cdf14d4ca8d52f95",
+        "reason": "invalid-input"
+      },
+      "cross-tenant": {
+        "allow": false,
+        "policy_revision": "kestrel-posting-policy-1",
+        "policy_sha256": "c3b8e735fadf0aca2d6f560aa8422e8ea0769692ba604857cdf14d4ca8d52f95",
+        "reason": "tenant"
+      },
+      "no-consent": {
+        "allow": false,
+        "policy_revision": "kestrel-posting-policy-1",
+        "policy_sha256": "c3b8e735fadf0aca2d6f560aa8422e8ea0769692ba604857cdf14d4ca8d52f95",
+        "reason": "consent"
+      },
+      "over-limit": {
+        "allow": false,
+        "policy_revision": "kestrel-posting-policy-1",
+        "policy_sha256": "c3b8e735fadf0aca2d6f560aa8422e8ea0769692ba604857cdf14d4ca8d52f95",
+        "reason": "amount"
+      },
+      "stale-epoch": {
+        "allow": false,
+        "policy_revision": "kestrel-posting-policy-1",
+        "policy_sha256": "c3b8e735fadf0aca2d6f560aa8422e8ea0769692ba604857cdf14d4ca8d52f95",
+        "reason": "epoch"
+      },
+      "unapproved-amount": {
+        "allow": false,
+        "policy_revision": "kestrel-posting-policy-1",
+        "policy_sha256": "c3b8e735fadf0aca2d6f560aa8422e8ea0769692ba604857cdf14d4ca8d52f95",
+        "reason": "amount"
+      },
+      "valid": {
+        "allow": true,
+        "policy_revision": "kestrel-posting-policy-1",
+        "policy_sha256": "c3b8e735fadf0aca2d6f560aa8422e8ea0769692ba604857cdf14d4ca8d52f95",
+        "reason": "permitted"
+      },
+      "wrong-id": {
+        "allow": false,
+        "policy_revision": "kestrel-posting-policy-1",
+        "policy_sha256": "c3b8e735fadf0aca2d6f560aa8422e8ea0769692ba604857cdf14d4ca8d52f95",
+        "reason": "operation-id"
+      },
+      "wrong-operation": {
+        "allow": false,
+        "policy_revision": "kestrel-posting-policy-1",
+        "policy_sha256": "c3b8e735fadf0aca2d6f560aa8422e8ea0769692ba604857cdf14d4ca8d52f95",
+        "reason": "operation"
+      },
+      "wrong-role": {
+        "allow": false,
+        "policy_revision": "kestrel-posting-policy-1",
+        "policy_sha256": "c3b8e735fadf0aca2d6f560aa8422e8ea0769692ba604857cdf14d4ca8d52f95",
+        "reason": "role"
+      }
+    }
+  },
+  "refinement": {
+    "branches": {
+      "charge": 762,
+      "exact_or_over": 870,
+      "partial": 730,
+      "tds": 70
+    },
+    "cases": 2432,
+    "earlier_example_implementation_mismatch_count": 15,
+    "first_earlier_mismatch": {
+      "actual": [
+        400,
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        400,
+        0,
+        0,
+        100
+      ],
+      "input": [
+        500,
+        400,
+        500,
+        10,
+        0
+      ]
+    },
+    "mismatches": []
+  },
+  "solver": {
+    "queries": {
+      "approval_feasible": {
+        "status": "sat",
+        "witness": "((op 0)\n (tenant 0)\n (epoch 0))"
+      },
+      "arithmetic_feasible": {
+        "status": "sat",
+        "witness": "((gross 2500)\n (paid 2400)\n (pretax 2500)\n (limit 100)\n (tds 100))"
+      },
+      "conservation_counterexample": {
+        "status": "unsat",
+        "witness": null
+      },
+      "cross_binding_counterexample": {
+        "status": "unsat",
+        "witness": null
+      },
+      "cross_binding_mutant": {
+        "status": "sat",
+        "witness": "((op 1)\n (approval_op 0)\n (tenant 1)\n (approval_tenant 0)\n (epoch 0))"
+      },
+      "fence_counterexample": {
+        "status": "unsat",
+        "witness": null
+      },
+      "lease_only_mutant": {
+        "status": "sat",
+        "witness": "((worker 0)\n (current 1)\n (lease_valid true))"
+      },
+      "over_settlement_counterexample": {
+        "status": "unsat",
+        "witness": null
+      },
+      "precedence_counterexample": {
+        "status": "unsat",
+        "witness": null
+      },
+      "precedence_mutant": {
+        "status": "sat",
+        "witness": "((gross 2500)\n (paid 2400)\n (pretax 2500)\n (limit 100)\n (tds 100)\n (high false))"
+      },
+      "stale_approval_counterexample": {
+        "status": "unsat",
+        "witness": null
+      }
+    },
+    "z3_version": "4.13.3.0"
+  }
+}

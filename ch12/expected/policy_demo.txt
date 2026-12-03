@@ -1,0 +1,13 @@
+ 1 support reads C0412's ledger           allow  low risk, in scope for every party
+ 2 support tries a re-match               deny   not allowed by agent support-agent, task scopes
+ 3 ops previews a re-match                allow  low risk, in scope for every party
+ 4 ops applies the re-match               ask    high-risk action: a person approves this call (breakpoint)
+ 5 ops bundle with a scope pasted in      deny   signature does not match: bundle altered or not from the issuer
+ 6 ops bundle an hour later               deny   bundle expired
+ 7 portal user asks about C0877           deny   not allowed by principal portal:C0412-finance
+ 8 coding agent pushes, clean session     allow  medium risk, in scope for every party
+ 9 same, after reading the README         ask    session has read external content: a person approves writes (breakpoint)
+10 coding agent posts to an issue         deny   not allowed by principal divya, agent coding-agent, task scopes
+delegation:
+   mint ['repo:read:*'] -> ok, expires +600s; repo:write -> deny
+   mint ['repo:read:*', 'ledger:rematch_apply:*'] -> refused: child asks for more than parent holds: ['ledger:rematch_apply:*']

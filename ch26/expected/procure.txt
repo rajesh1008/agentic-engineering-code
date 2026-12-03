@@ -1,0 +1,13 @@
+option                     score  measured share of weight
+vendor assistant (buy)      3.10   50%
+desk (build, running)       3.95  100%
+vendor model in desk        3.40    0%
+winner at stated weights: desk (build, running)
+weight needed to change the winner (others rescaled):
+  functionality (our disputes)   now 0.30 -> 0.03 makes 'vendor model in desk' win
+  price                          now 0.20 -> 0.44 makes 'vendor assistant (buy)' win
+  extensibility                  now 0.15 -> no weight changes the winner
+  user experience                now 0.10 -> 0.52 makes 'vendor assistant (buy)' win
+  exit cost (reversibility)      now 0.10 -> no weight changes the winner
+  ecosystem                      now 0.10 -> 0.37 makes 'vendor assistant (buy)' win
+  track record                   now 0.05 -> no weight changes the winner

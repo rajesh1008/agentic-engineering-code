@@ -1,0 +1,16 @@
+# Lifted from ops-1's crontab on Sat 13 Oct 2029:  * * * * * flock -n /run/kflow.lock python -m kflow.tick
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: kflow-tick
+spec:
+  schedule: "* * * * *"
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          restartPolicy: OnFailure
+          containers:
+            - name: tick
+              image: registry.kestrel.internal/kflow:2029.10.2
+              command: [python, -m, kflow.tick]

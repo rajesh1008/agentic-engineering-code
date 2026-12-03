@@ -1,0 +1,11 @@
+{
+  "revision": "Kestrel-posting-v1",
+  "scope": "Two synthetic operations, fixed unit reservation, one monotonic revocation, atomic receiver effect and epoch check",
+  "requirements": [
+    {"id":"R-BUDGET","owner":"finance control","predicate":"active plus consumed units <= capacity","tests":["test_safe_capacities","test_overbook","test_reserve_competition"]},
+    {"id":"R-ONCE","owner":"ledger owner","predicate":"at most one effect per immutable operation","tests":["test_safe_capacities","test_duplicate","test_lost_ack"]},
+    {"id":"R-AUTH","owner":"security control","predicate":"approval epoch equals receiver epoch at commit","tests":["test_safe_capacities","test_stale","test_revocation_after_commit"]},
+    {"id":"R-VERIFY","owner":"reconciliation owner","predicate":"verified implies exactly one authoritative effect","tests":["test_safe_capacities","test_false_success","test_lost_ack","test_no_false_ack"]},
+    {"id":"R-CANCEL","owner":"operations","predicate":"cancelled implies zero effects","tests":["test_safe_capacities","test_cancel_release","test_unknown_not_cancelled"]}
+  ]
+}

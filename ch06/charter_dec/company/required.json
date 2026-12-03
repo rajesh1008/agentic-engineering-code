@@ -1,0 +1,1 @@
+{"required": ["owner", "money_paths", "deploy_target", "oncall_rotation"]}

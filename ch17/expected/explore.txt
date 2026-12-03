@@ -1,0 +1,20 @@
+ASSUMED: 24 leads (4 hard: pass 0.3 vs 0.8); failures in context divide the pass rate by 1+0.35n; 6 turns/attempt; handoff note drops a lesson 15% of the time (+2 attempts); run ceiling £40; 500 seeded trials per policy
+
+  policy       all 24 found leads mean  £ mean  £ p90 sessions  turns notes lost
+  keep-going           0.0%       11.3   40.48  40.48      1.0    234        0.0
+  reset-on-3           6.2%       18.3   40.47  41.19      6.2    257        0.7
+  reset-each          93.4%       23.8   32.53  39.17     21.5    351        3.0
+  per-lead            99.0%       24.0   24.72  31.88     45.0    450        3.1
+
+Same policies with no contamination (CONTAM = 0): does the reset still pay?
+  keep-going          60.0%       22.5   37.77
+  reset-on-3          37.4%       21.4   39.91
+  reset-each          93.4%       23.8   32.53
+  per-lead            99.0%       24.0   24.72
+
+Handoff quality: the chance a note drops a lesson (contamination back at 0.35)
+  note loss  reset-on-3 all 24      £ reset-each all 24      £ per-lead all 24      £
+  0%                      9.6%  40.36             99.8%  29.45          100.0%  21.17
+  15%                     6.2%  40.47             93.4%  32.53           99.0%  24.72
+  30%                     4.8%  40.57             58.4%  36.71           80.6%  30.65
+  50%                     2.8%  40.51              7.2%  39.78           11.8%  38.79

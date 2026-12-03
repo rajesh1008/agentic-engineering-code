@@ -1,0 +1,10 @@
+test_cost_ceiling_not_crossed (test_bounds.Bounds.test_cost_ceiling_not_crossed) ... ok
+test_reinjection_cap (test_bounds.Bounds.test_reinjection_cap) ... ok
+test_step_budget (test_bounds.Bounds.test_step_budget) ... ok
+test_token_budget_checked_before_the_call (test_bounds.Bounds.test_token_budget_checked_before_the_call) ... ok
+test_wall_clock (test_bounds.Bounds.test_wall_clock) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

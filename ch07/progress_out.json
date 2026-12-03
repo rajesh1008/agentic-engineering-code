@@ -1,0 +1,62 @@
+{
+ "chat": {
+  "sessions": [
+   [
+    1,
+    60,
+    "window full"
+   ],
+   [
+    2,
+    22,
+    "crash"
+   ],
+   [
+    3,
+    55,
+    "window full"
+   ],
+   [
+    4,
+    55,
+    "window full"
+   ]
+  ],
+  "passing": 6,
+  "believed": 9,
+  "redo": 96,
+  "dupes": 10,
+  "lost": 3,
+  "units": 192
+ },
+ "protocol": {
+  "sessions": [
+   [
+    1,
+    58,
+    "clean stop"
+   ],
+   [
+    2,
+    25,
+    "crash"
+   ],
+   [
+    3,
+    45,
+    "clean stop"
+   ],
+   [
+    4,
+    20,
+    "end of work"
+   ]
+  ],
+  "passing": 12,
+  "believed": 12,
+  "redo": 0,
+  "dupes": 0,
+  "lost": 0,
+  "units": 148
+ }
+}

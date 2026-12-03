@@ -1,0 +1,10 @@
+bare: 67 iterations, £30.15, stopped: someone came back from lunch
+  done 3, blocked 0, still open 3; progress.txt has 67 lines; last 3:
+   fix flaky test_settlement_window (needs the   attempt 61: failed; will retry
+   fix flaky test_settlement_window (needs the   attempt 62: failed; will retry
+   fix flaky test_settlement_window (needs the   attempt 63: failed; will retry
+bounded: 9 iterations, £4.05, stopped: plan exhausted
+  done 5, blocked 1, still open 0; progress.txt has 9 lines; last 3:
+   fix flaky test_settlement_window (needs the   attempt 3: BLOCKED after 3 attempts -> dead letter
+   rename MatchRule.weight to score              attempt 1: done
+   docstring pass on matching/rules.py           attempt 1: done

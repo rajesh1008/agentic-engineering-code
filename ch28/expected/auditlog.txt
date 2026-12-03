@@ -1,0 +1,18 @@
+Trail for KES-2741: 9 rows, anchors on ['2031-02-04', '2031-02-05']; verify: ok
+
+Evidence pack (what the auditor reads)
+   1 2031-02-04T09:12  divya                        ticket.accept   charter 3.1.0  contract KES-2741 v2 (Sam signed)
+   2 2031-02-04T09:14  agent:importer:7f3a for divya session.start   charter 3.1.0  kgate session 7f3a, model large@2030-04
+   3 2031-02-04T09:58  agent:importer:7f3a for divya policy.check    charter 3.1.0  write importers/pennant_camt.py: allow
+   4 2031-02-04T10:31  agent:importer:7f3a for divya pr.open         charter 3.1.0  PR #3102, 6 files, evidence template 6/6
+   5 2031-02-04T10:44  ci                           gates.pass      charter 3.1.0  CI run 88112: 2,011 tests, importer eval 0.79
+   6 2031-02-05T09:20  tom                          review.approve  charter 3.1.0  explain-back recorded, 14 min
+   7 2031-02-05T10:02  anjali                       review.approve  charter 3.1.0  path-owner approval, replay diff clean
+   8 2031-02-05T10:05  tom                          pr.merge        charter 3.1.0  merge commit 9c41e2d
+   9 2031-02-05T10:40  deploy                       deploy.prod     charter 3.1.0  release 2031.02.05-2
+  head 1be8fa89d1a01927...
+
+Someone edits row 6 to make Anjali the first approver
+  verify: (False, 6, 'row edited after it was written')
+Someone also recomputes every hash from row 6 onwards
+  verify: (False, None, 'anchored head for 2031-02-05 no longer in the trail')

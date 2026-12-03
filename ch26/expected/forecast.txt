@@ -1,0 +1,9 @@
+month    trend of invoices   units x unit cost
+  Dec          5,452              6,491
+  Jan          4,591              6,564
+  Feb          3,731              6,641
+  Mar          2,871              6,722
+Nov check: units x unit cost + other = 6,421 (invoice 6,420)
+commit GBP 6,000/month for 12 months at 20% off: mean saving   4,055  P(loses money) 26.2%  5th-95th pct -26,015 to  16,726
+commit GBP 5,000/month for 12 months at 15% off: mean saving   8,114  P(loses money) 12.6%  5th-95th pct -15,721 to  14,048
+commit GBP 7,000/month for 12 months at 25% off: mean saving  -7,110  P(loses money) 67.4%  5th-95th pct -38,015 to   9,664

@@ -1,0 +1,9 @@
+v0: 46 outdated, 9 held by the mirror (< 72 h), 37 agent runs, £29.40
+    PRs opened 37: 35 green, 2 red; packages in PRs 37; every PR touches requirements/lock.txt
+    diff scan: 37 PR(s) flagged 'dependency change' -> two approvals incl. Anjali or Rahul
+    day 1 review (5 slots): merged 1 PR(s); 36 of 36 still open now conflict on the lock file
+v1: 46 outdated, 9 held by the mirror (< 72 h), 9 agent runs, £5.80
+    PRs opened 2: 2 green, 0 red; packages in PRs 9; every PR touches requirements/lock.txt
+    diff scan: 2 PR(s) flagged 'dependency change' -> two approvals incl. Anjali or Rahul
+    day 1 review (5 slots): merged 1 PR(s); 1 of 1 still open now conflict on the lock file
+    loop_state.json: 9 done, 0 failed once (retry tomorrow), 28 not reached tonight

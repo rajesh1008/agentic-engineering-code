@@ -1,0 +1,5 @@
+{"number": 1207, "title": "Idempotency keys for adjustment postings", "author": "agent:codex", "generated_by": "agent",
+ "approvals": [{"user": "anjali.rao", "role": "code-owner:ledger"}],
+ "body": "Spec: specs/adjustment-idempotency.md. Rule: AGENTS.md#money-postings. Rationale: retries must be no-ops (incident INC-0112).",
+ "links": ["specs/adjustment-idempotency.md", "AGENTS.md#money-postings", "INC-0112"],
+ "checks": {"ci": "passed", "tests": "412 passed", "lint": "passed", "semgrep": "0 findings"}, "files_changed": 5, "lines_added": 188}

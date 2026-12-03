@@ -1,0 +1,7 @@
+candidate: spec_engine.py with spec.json as recovered
+  Jan-Feb 2030 sample                333 lines     0 differ (0.0%)
+  full archive Mar 2027-Feb 2030    5625 lines     0 differ (0.0%)
+candidate: spec_engine.py, calendar = full (the intended change)
+  Jan-Feb 2030 sample                333 lines     0 differ (0.0%)
+  full archive Mar 2027-Feb 2030    5625 lines     8 differ (0.1%)
+         8  holiday calendar

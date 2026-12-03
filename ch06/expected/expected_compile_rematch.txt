@@ -1,0 +1,38 @@
+Task: Investigate why statement line 88213 was re-paired to a different invoice
+Touched: ledgerd/matching/engine.py
+
+Resolved view (innermost wins unless locked)
+  company company/AGENTS.md            IRON   secrets [LOCK]
+  company company/AGENTS.md            IRON   dependencies [LOCK]
+  company company/AGENTS.md            GOLDEN logging [LOCK]
+  company company/AGENTS.md            PREF   commit-style
+  project ledgerd/rules/matching.md    GOLDEN money-rounding
+  project ledgerd/rules/matching.md    GOLDEN tolerances
+  local   ledgerd/AGENTS.local.md      PREF   plan-style
+  local   ledgerd/AGENTS.local.md      GOLDEN fast-tests
+  ! DRIFT      money-rounding: ledgerd/rules/matching.md displaces company/AGENTS.md (similarity 0.78)
+
+Compiled bundle (skill: investigate-rematch)
+  root AGENTS.md                           775
+  rule secrets                              42
+  rule dependencies                         61
+  rule money-rounding                       52
+  rule logging                              39
+  rule tolerances                           54
+  rule fast-tests                           26
+  glossary statement line                   54
+  skill investigate-rematch                264
+  ref engine-map.md                        844
+  total                                  2,211   (the 903-line file alone was 16,162)
+
+Verification
+  ok  required declaration owner
+  ok  required declaration money_paths
+  GAP required declaration deploy_target (company charter requires it)
+  ok  required declaration oncall_rotation
+  FAIL root AGENTS.md: charter file rules/celery.md does not exist
+  FAIL rule fast-tests: make target `make quick` does not exist
+  WARN skill investigate-rematch uses 'matched'; glossary says use 'match'
+  WARN skill investigate-rematch uses 'pair'; glossary says use 'match'
+  ok  2 IRON rules in scope, all present in the bundle
+  ok  budget 2,211 <= 6,000

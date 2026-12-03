@@ -1,0 +1,20 @@
+fixture total for the new-format file: 50488.23
+
+A (agent 1): agent says 'Done. Importer updated and tested.'
+   [PASS] 212 rows, sum 50,488.23    -> 212 50488.23
+   [FAIL] legacy file: 180 rows      -> 0
+   [PASS] 50k rows under 4 s         -> 0.06s
+   definition of done: NOT MET
+
+B (agent 2): agent says 'Done. Importer updated and tested.'
+   [PASS] 212 rows, sum 50,488.23    -> 212 50488.23
+   [PASS] legacy file: 180 rows      -> 180
+   [FAIL] 50k rows under 4 s         -> 7.75s
+   definition of done: NOT MET
+
+C (agent 3): agent says 'Done. Importer updated and tested.'
+   [PASS] 212 rows, sum 50,488.23    -> 212 50488.23
+   [PASS] legacy file: 180 rows      -> 180
+   [PASS] 50k rows under 4 s         -> 0.06s
+   definition of done: MET
+

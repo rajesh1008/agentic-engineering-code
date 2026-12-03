@@ -1,0 +1,13 @@
+ledger: 40 invoices; batch of 12 write-offs, expected_total 300.00
+
+validate draft  -> exit 1
+   #1 INV-4000-WRITE_OFF-20261231: write-off 999.99 exceeds open balance 501.47
+   #4 INV-4003-WRITE_OFF-20261231: amount must be a decimal string, got 25.0
+   #13 INV-4005-WRITE_OFF-20261231: duplicate idempotency key
+   #14 INV-4099-REMATCH-20261231: invoice INV-4099 does not exist
+   #15 INV-4013-WRITEOFF-20261231: unknown reason 'WRITEOFF'
+   batch total 1275.99 != expected_total 300.00
+apply draft     -> exit 1: refusing to apply: 6 validation errors
+validate fixed  -> exit 0: OK
+apply fixed #1  -> exit 0: 12 posted, 0 already posted (skipped)
+apply fixed #2  -> exit 0: 0 posted, 12 already posted (skipped)

@@ -1,0 +1,6 @@
+unit tests: 2/2 pass on 6.2, 2/2 pass on 2028
+backtest: 1260 links issued 1-30 June 2030 on 6.2, checked on 2030-07-01
+  on 6.2 (today)                     ok  1260  bad signature     0  expired   0
+  on 2028, default algorithm         ok     0  bad signature  1260  expired   0
+  on 2028, accept sha256 then sha1   ok  1260  bad signature     0  expired   0
+sha1 fallback can be removed after 2030-07-30 (last pre-hop link expires); after that date the backtest with sha256 only: {'expired': 1260}

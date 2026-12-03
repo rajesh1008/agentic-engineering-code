@@ -1,0 +1,14 @@
+head_views.py against base_views.py: 3 views added or changed
+
+  new      GET  proposal_bank_csv  (permission: none)
+    project  line  28  P1 Proposal.objects.get(id) is not scoped to request.customer
+
+  new      POST release_hold  (permission: none)
+    project  line  38  P2 POST view release_hold has no @permission_required
+
+  changed  GET  list_suppliers  (permission: none)
+    generic  line  50  G1 SQL built from strings: use parameters
+    project  line  52  P1 Supplier.objects.filter(id__in) is not scoped to request.customer
+
+findings: generic 1, project 3
+every new view also needs a test that calls it as a second customer and expects 404

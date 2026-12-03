@@ -1,0 +1,42 @@
+# nightly dependency upgrades, after night one (Fri 14 Jan 2028)
+loop:
+  trigger: "cron 01:00 Europe/London, GitHub Actions; kill switch label 'deps-loop:paused' on the tracking issue"
+  stop_condition:
+    kind: exhausted-list
+    detail: "tonight's eligible list only shrinks; an item that fails 3 nights goes to the dead letter, not back on the list"
+  progress_check: "eligible items remaining, written to loop_state.json after every item"
+  bounds:
+    max_iterations: 12        # agent runs per night; backstop, not a target
+    budget_ceiling: "GBP 15 per night, checked before each run"
+    wall_clock: "2h 30m"
+  fan_out:
+    concurrency_cap: 3
+    isolation: "worktree per package (work_<pkg>), one integration worktree for the batch"
+  per_iteration:
+    dispatch_to: "vendor agent, headless, kloop bounds (Ch 15): 60 turns, 25 min, GBP 4"
+    gate: "contract checks: suite green, pip check clean, lock regenerated with hashes"
+    verify: "single verifier: integration suite on the combined batch; diff scan; a person approves"
+  idempotency: "record-completed-work-for-safe-restart (loop_state.json)"
+  kill_switch:
+    on_spend_over: "GBP 15"
+    on_file_outside_allowlist: halt   # allowlist: requirements/, importers/, ledgerd/ non-sensitive paths
+  human_sample: "Tom reads one full agent transcript a week, chosen at random"
+queue:
+  work_source:
+    kind: exhausted-list
+  consumers:
+    concurrency_cap: 3
+    isolation: "worktree per consumer"
+    idempotent: "yes: a redelivered package@version finds its record and stops"
+  delivery:
+    semantics: at-least-once
+    dedup_key: "package@version"
+  dead_letter:
+    max_attempts: 3
+    on_exhausted: route-to-dlq
+    who_reads_the_dlq: "Rahul, Monday mornings; each item gets a ticket or a pin with a reason"
+  durability:
+    checkpoint: "loop_state.json committed to the deps-loop-state branch after every item"
+    resume: "a fresh run reads loop_state.json and skips items already done tonight"
+  backpressure:
+    max_open_prs: 2           # one batch PR and one major upgrade; at the cap, refresh only

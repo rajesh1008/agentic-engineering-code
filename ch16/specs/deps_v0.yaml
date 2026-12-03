@@ -1,0 +1,11 @@
+# nightly dependency upgrades, as first written (Mon 10 Jan 2028)
+loop:
+  trigger: "cron 01:00 Europe/London, GitHub Actions"
+  stop_condition:
+    kind: exhausted-list
+    detail: "every outdated package upgraded until its tests pass"
+  per_iteration:
+    dispatch_to: "vendor agent, headless, kloop bounds (Ch 15)"
+    gate: "done-gate: contract checks"
+  fan_out:
+    isolation: "worktree per package"

@@ -1,0 +1,54 @@
+{
+  "changed_candidate_allowed": false,
+  "changed_log_allowed": false,
+  "groups": {
+    "concurrent-replay": {
+      "errors": 0,
+      "executed": 2,
+      "expected": 2,
+      "expected_failures": 0,
+      "failures": 0,
+      "skipped": 0,
+      "unexpected_successes": 0
+    },
+    "consumer-contract": {
+      "errors": 0,
+      "executed": 6,
+      "expected": 6,
+      "expected_failures": 0,
+      "failures": 0,
+      "skipped": 0,
+      "unexpected_successes": 0
+    },
+    "lost-ack": {
+      "errors": 0,
+      "executed": 2,
+      "expected": 2,
+      "expected_failures": 0,
+      "failures": 0,
+      "skipped": 0,
+      "unexpected_successes": 0
+    },
+    "parser-negative": {
+      "errors": 0,
+      "executed": 2,
+      "expected": 2,
+      "expected_failures": 0,
+      "failures": 0,
+      "skipped": 0,
+      "unexpected_successes": 0
+    },
+    "state-model": {
+      "errors": 0,
+      "executed": 1,
+      "expected": 1,
+      "expected_failures": 0,
+      "failures": 0,
+      "skipped": 0,
+      "unexpected_successes": 0
+    }
+  },
+  "old_challenge_allowed": false,
+  "release_allowed": true,
+  "subject_sha256": "823ab9d547ee4c7fe5e5b890ec98c3b68ef83d3dc6081fc27580b06ac2db0f59"
+}

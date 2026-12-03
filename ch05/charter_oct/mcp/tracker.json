@@ -1,0 +1,8 @@
+{"server": "tracker", "tools": [
+ {"name": "get_issue", "description": "Fetch a tracker issue by key (for example KES-412). Returns title, description, status, assignee, labels, comments with authors and timestamps, linked pull requests and the full change history. Use this whenever the user mentions an issue key or when you need acceptance criteria."},
+ {"name": "search_issues", "description": "Search issues with the tracker query language. Supports filters on project, status, assignee, label, created and updated dates, text search over title and description, and ordering. Returns up to 50 issues with key, title, status and assignee."},
+ {"name": "add_comment", "description": "Add a comment to an issue. The comment body supports Markdown. Use this to report progress, ask questions or link a pull request. Comments are visible to everyone with access to the project."},
+ {"name": "transition_issue", "description": "Move an issue to another status, for example from To Do to In Progress or from In Review to Done. Valid transitions depend on the project's workflow; call list_transitions first if unsure."},
+ {"name": "list_transitions", "description": "List the workflow transitions available for an issue in its current status, with their ids and names."},
+ {"name": "add_label", "description": "Add one or more labels to an issue. Labels are case sensitive. Common labels include agent-ready, needs-contract, money-path and blocked."}
+]}

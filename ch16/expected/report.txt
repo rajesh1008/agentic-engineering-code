@@ -1,0 +1,32 @@
+deps loop, night 1
+  cleared the mirror 37, held (<72 h) 9; still to do after tonight 28
+  attempted 9: passed 9, failed 0
+  open PRs 2: batch(8), major(1) queued
+  dead letter tonight: none
+  cost £5.80 of £15.00; stopped: batch and major slots full
+  approvals waiting on reviewers: 2
+
+deps loop, night 6
+  cleared the mirror 49, held (<72 h) 7; still to do after tonight 1
+  attempted 7: passed 5, failed 2 [cryptography (1/3), celery (3/3)]
+  open PRs 3: batch(8), security(1), batch(4) queued
+  dead letter tonight: celery
+  cost £11.70 of £15.00; stopped: list exhausted
+  approvals waiting on reviewers: 4
+
+deps loop, night 7
+  cleared the mirror 53, held (<72 h) 6; still to do after tonight 5
+  attempted 0: passed 0, failed 0
+  open PRs 2: batch(8), batch(4) queued
+  dead letter tonight: none
+  cost £0.10 of £15.00; stopped: backpressure (2 open)
+  approvals waiting on reviewers: 2
+
+deps loop, night 13
+  cleared the mirror 69, held (<72 h) 3; still to do after tonight 0
+  attempted 0: passed 0, failed 0
+  open PRs 1: batch(5)
+  dead letter tonight: none
+  cost £0.05 of £15.00; stopped: list exhausted
+  approvals waiting on reviewers: 2
+

@@ -1,0 +1,25 @@
+$ git worktree list
+  work_pool/ledgerd  ad0c5ef [main]
+  work_pool/wt-a     576928b [attempt/a]
+  work_pool/wt-b     3af2502 [attempt/b]
+  work_pool/wt-c     9d73c84 [attempt/c]
+  work_pool/wt-d     13689bd [attempt/d]
+
+attempt a: fail                       1 file changed, 3 insertions(+), 2 deletions(-) tests: FAILED (failures=1)
+attempt b: pass                       1 file changed, 2 insertions(+), 2 deletions(-) tests: OK
+attempt c: DISQUALIFIED: edits tests/ 2 files changed, 4 insertions(+), 2 deletions(-) tests: OK (skipped=1)
+attempt d: pass                       1 file changed, 18 insertions(+), 7 deletions(-) tests: OK
+
+winner: attempt/b (passing, smallest diff); reviewer sees one diff, not 4
+$ git log --oneline --graph --all
+  * 576928b KES-1219 attempt a
+  | * 3af2502 KES-1219 attempt b
+  |/  
+  | * 9d73c84 KES-1219 attempt c
+  |/  
+  | * 13689bd KES-1219 attempt d
+  |/  
+  * ad0c5ef KES-1219: acceptance test for as_of
+  * dad265a reporting: ar_ageing as migrated by KES-1204
+$ git branch --list attempt/*
+    attempt/b

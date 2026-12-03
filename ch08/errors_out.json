@@ -1,0 +1,34 @@
+{
+ "swallow": {
+  "recovered": 0,
+  "gave_up": 0,
+  "silent_wrong": 40,
+  "calls": 40,
+  "error_tokens": 0,
+  "repeats": 0
+ },
+ "terse": {
+  "recovered": 18,
+  "gave_up": 22,
+  "silent_wrong": 0,
+  "calls": 120,
+  "error_tokens": 510,
+  "repeats": 62
+ },
+ "trace": {
+  "recovered": 40,
+  "gave_up": 0,
+  "silent_wrong": 0,
+  "calls": 80,
+  "error_tokens": 10580,
+  "repeats": 0
+ },
+ "friendly": {
+  "recovered": 40,
+  "gave_up": 0,
+  "silent_wrong": 0,
+  "calls": 80,
+  "error_tokens": 1469,
+  "repeats": 0
+ }
+}

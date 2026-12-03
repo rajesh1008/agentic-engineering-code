@@ -1,0 +1,6 @@
+recorded 40 golden exports on 4.2 (301 lines)
+replayed on 5.0: 104 differences in 35 of 40 statements, columns ['notes']
+    statement   0 line S000-0: notes '' -> 'None'
+    statement   0 line S000-1: notes '' -> 'None'
+    statement   0 line S000-2: notes '' -> 'None'
+replayed on 5.0 with an explicit default: 0 differences

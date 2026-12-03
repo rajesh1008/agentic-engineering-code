@@ -1,0 +1,2 @@
+KES-1462 Consolidate outstanding-balance helpers (Code Health: duplicated logic in payables/)
+expected scope: payables/balances.py payables/proposal.py payables/ageing.py

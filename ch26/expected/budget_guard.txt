@@ -1,0 +1,8 @@
+night of 24 items; median item GBP 0.28; poison flag at 3x median = GBP 0.83
+  KES-2414 hang   GBP  0.06 tokens   133,687 min   1.0 attempts 1  failed: minutes: 95.99 > cap 90
+  KES-2421 poison GBP  0.85 tokens 1,996,687 min   9.3 attempts 3  failed: tokens: 2,056,470.00 > cap 2,000,000  POISON
+  total GBP 7.54; 22 done, 2 failed with the cause attached
+
+reviewer agent, monthly budget GBP 185: reviewed 816, on mid tier 213, refused 0; spent GBP 183.98
+  day 19: alert to owner (Tom)
+  day 22: degrade large -> mid

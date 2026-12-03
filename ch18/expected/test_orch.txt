@@ -1,0 +1,8 @@
+test_compensation_runs_in_reverse_and_leaves_net_zero (test_orch.T.test_compensation_runs_in_reverse_and_leaves_net_zero) ... ok
+test_resume_after_kill_at_every_tenth_backfill_call_never_duplicates (test_orch.T.test_resume_after_kill_at_every_tenth_backfill_call_never_duplicates) ... ok
+test_v1_is_reducible_and_side_door_is_not (test_orch.T.test_v1_is_reducible_and_side_door_is_not) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 6.349s
+
+OK

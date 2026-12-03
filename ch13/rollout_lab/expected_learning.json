@@ -1,0 +1,52 @@
+{
+  "cohorts": {
+    "fresh": {
+      "baseline": {
+        "dr": 0.990625,
+        "ess": 429.45,
+        "ips": 0.990625,
+        "mean_cost": 0.45,
+        "n": 2400,
+        "simulator_truth": 0.9825
+      },
+      "candidate": {
+        "dr": 0.97394,
+        "ess": 2029.95,
+        "ips": 0.973032,
+        "mean_cost": 0.3015,
+        "n": 2400,
+        "simulator_truth": 0.969583
+      },
+      "simulator_gate": "accept"
+    },
+    "shift": {
+      "baseline": {
+        "dr": 0.965123,
+        "ess": 424.54,
+        "ips": 0.936979,
+        "mean_cost": 0.45,
+        "n": 2400,
+        "simulator_truth": 0.970833
+      },
+      "candidate": {
+        "dr": 0.791651,
+        "ess": 2036.93,
+        "ips": 0.793461,
+        "mean_cost": 0.3005,
+        "n": 2400,
+        "simulator_truth": 0.79125
+      },
+      "simulator_gate": "reject"
+    }
+  },
+  "policy": {
+    "complex": "strong",
+    "simple": "cheap"
+  },
+  "q": {
+    "complex/cheap": 0.504464,
+    "complex/strong": 0.982528,
+    "simple/cheap": 0.960802,
+    "simple/strong": 0.982456
+  }
+}

@@ -1,0 +1,14 @@
+Mean generator defect rate E[e] = 0.125
+[same-family reviewer agent] mean miss E[m] = 0.350  naive escape = 0.0437  exact escape = 0.0700  Cov(e,m) = +0.0262  simulated = 0.0706
+[independent property tests] mean miss E[m] = 0.435  naive escape = 0.0544  exact escape = 0.0517  Cov(e,m) = -0.0026  simulated = 0.0522
+[both verifiers] naive = 0.0190  exact = 0.0284  simulated = 0.0281
+
+Majority of 3, independent, q = 0.875: 0.9570
+Majority of 3, mixture (0.7 @ q=0.95, 0.3 @ q=0.70): 0.9301
+Single agent, same mixture: 0.8750
+
+tests for existing code                expected loss =       4.0  -> observer
+importer for a new bank format         expected loss =      60.0  -> observer
+change to matching on money paths      expected loss =    1200.0  -> approver
+ledger schema migration                expected loss =    2500.0  -> approver
+customer-reported 'odd totals' bug     expected loss =     500.0  -> collaborator

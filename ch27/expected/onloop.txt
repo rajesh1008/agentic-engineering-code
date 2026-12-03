@@ -1,0 +1,12 @@
+33 nights, denials per night: median 32, min 20, max 58; 3 December: 37
+
+volume    flagged  1 night(s); 3 December missed
+            Tue 19 Nov  58 denials
+novelty   flagged  5 night(s); 3 December FLAGGED
+            Tue 05 Nov  metrics.newpkg4.example
+            Tue 12 Nov  metrics.newpkg11.example
+            Sat 23 Nov  metrics.newpkg22.example
+            Thu 28 Nov  metrics.newpkg27.example
+            Tue 03 Dec  cdn-sync.camt-telemetry.example
+novelty+  flagged  1 night(s); 3 December FLAGGED
+            Tue 03 Dec  cdn-sync.camt-telemetry.example

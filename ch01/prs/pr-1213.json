@@ -1,0 +1,4 @@
+{"number": 1213, "title": "Faster statement import", "author": "agent:claude", "generated_by": "agent",
+ "approvals": [{"user": "divya.menon", "role": "member"}],
+ "body": "Speeds up import by batching inserts. Tests pass.", "links": [],
+ "checks": {"ci": "passed", "tests": "398 passed"}, "files_changed": 3, "lines_added": 96}

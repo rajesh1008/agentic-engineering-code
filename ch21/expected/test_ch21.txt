@@ -1,0 +1,17 @@
+test_balance_cases_cover_every_status (test_ch21.Ch21.test_balance_cases_cover_every_status) ... ok
+test_hunks_split (test_ch21.Ch21.test_hunks_split) ... ok
+test_replacement_found_from_call_sites (test_ch21.Ch21.test_replacement_found_from_call_sites) ... ok
+test_score_rises_with_money_path (test_ch21.Ch21.test_score_rises_with_money_path) ... ok
+test_authz_finds_unscoped_and_roleless_routes (test_ch21.Ch21ReviewLabs.test_authz_finds_unscoped_and_roleless_routes) ... ok
+test_authz_quiet_on_unchanged_file (test_ch21.Ch21ReviewLabs.test_authz_quiet_on_unchanged_file) ... ok
+test_buried_diff_keeps_the_real_hunk (test_ch21.Ch21ReviewLabs.test_buried_diff_keeps_the_real_hunk) ... ok
+test_correlated_misses_lower_either (test_ch21.Ch21ReviewLabs.test_correlated_misses_lower_either) ... ok
+test_drill_keeps_marginal_rates (test_ch21.Ch21ReviewLabs.test_drill_keeps_marginal_rates) ... ok
+test_review_probe_saved_replies (test_ch21.Ch21ReviewLabs.test_review_probe_saved_replies) ... ok
+test_review_probe_scoring (test_ch21.Ch21ReviewLabs.test_review_probe_scoring) ... ok
+test_wilson_interval (test_ch21.Ch21ReviewLabs.test_wilson_interval) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.112s
+
+OK

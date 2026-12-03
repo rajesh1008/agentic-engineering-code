@@ -1,0 +1,12 @@
+1012 agent changes, July-September 2031; 182 touched two areas
+
+areas changed together             changes  both owners approved  shared owner
+matching + payables                     29        11 (  38%)   -  <- seam nobody owns
+posting + reporting                     17         8 (  47%)   -  <- seam nobody owns
+format_registry + importers             64        38 (  59%)   Anjali
+desk + matching                         11         9 (  82%)   -
+importers + kflow                        9         8 (  89%)   Anjali
+payables + reporting                    14        13 (  93%)   Gareth
+matching + posting                      38        38 ( 100%)   Meera, Tom
+
+two-area changes missing an owner of one side: 57 of 182 (31%)

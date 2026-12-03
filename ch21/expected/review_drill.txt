@@ -1,0 +1,18 @@
+review drill, SYNTHETIC log: 72 seeded defects, 12 per class, shared difficulty 0.5
+  defect class                    owner   reviewer agent         either  both missed
+  deleted condition       3/12 0.09-0.53   9/12 0.47-0.91 10/12 0.55-0.95     2
+  changed default         4/12 0.14-0.61  10/12 0.55-0.95 11/12 0.65-0.99     1
+  unscoped lookup         9/12 0.47-0.91   8/12 0.39-0.86 10/12 0.55-0.95     2
+  date boundary           4/12 0.14-0.61   6/12 0.25-0.75  7/12 0.32-0.81     5
+  rounding                4/12 0.14-0.61   3/12 0.09-0.53  6/12 0.25-0.75     6
+  test pins current bug   4/12 0.14-0.61   3/12 0.09-0.53  5/12 0.19-0.68     7
+  all classes             28/72 0.28-0.50  39/72 0.43-0.65  49/72 0.57-0.78
+  assumed rates behind the log: owner 0.46, reviewer agent 0.56
+
+what correlated misses cost (mean 'either' rate over 200 synthetic drills of the same size):
+  shared difficulty 0.0: either catches 74.2%
+  shared difficulty 0.5: either catches 67.8%
+  shared difficulty 0.9: either catches 60.9%
+
+drills needed per class for a 95% interval of +/- h around a rate near 50%:
+  h=0.20: 25, h=0.15: 43, h=0.10: 97, h=0.05: 385

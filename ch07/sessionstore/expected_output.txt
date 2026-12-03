@@ -1,0 +1,96 @@
+
+== 1. The event log survives the crash; snapshots bound the replay
+durable events at the crash: 14; latest snapshot at seq 8
+resume replays 6 events from the snapshot (a full replay would read 14); states equal: True
+bearings from the log: passing ['F01', 'F02', 'F03', 'F04']; in progress ['F05']; decisions ['D3']
+chain intact: True
+after editing decision D3 in place, verify() reports the first bad event at seq 5
+
+== 2. The handoff is rendered from the log, then checked
+# HANDOFF KES-640 (after session 3, branch kes-640-foreign-charges)
+## Goal
+Post ICICI charges on split payments to 7821 from 1 Feb 2027 per the KES-640 contract.
+## Done
+- F01 detect ICICI charge lines in remittance advice: a41c9e2
+- F02 post foreign charges as an adjustment: 5be07d1
+- F03 effective-date switch on 1 Feb 2027: c19a3f0
+- F04 send Idempotency-Key on every adjustment: 9d2e6b4
+- F05 rematch January statements with the new account: e07f8a1
+## In progress
+- F06 backfill report of reclassified charges: started, not committed
+## Decisions
+- D3 ICICI bank charges from 1 Feb 2027: post to 7821 Bank Charges (Foreign) (Sam Okafor, 2027-01-27)
+## Next
+F06 then F07; do not rerun the January rematch (run R-0129 committed 40 adjustments)
+## Verify
+`make test-fast -k foreign_charges && python3 tools/recon_suite.py --month 2027-01`
+## Least sure about
+- F03 on statements that straddle midnight on 31 January in IST versus UTC
+check: PASS (0 failures, 0 warnings)
+a hand-edited handoff citing e07f8a2 instead: ['commit not in the log: e07f8a2']
+
+== 3. The write gate decides what may become memory
+W1 Sam's decision, recorded with the event that holds it   ACCEPT     
+W2 a test-verified API fact                                ACCEPT     
+W3 the agent's guess about a rate limit                    NOTE       AGENT_INFERENCE
+W4 text from a customer's remittance advice                QUARANTINE INSTRUCTION_LIKE,PROTECTED_NEEDS_PERSON,EXTERNAL_SOURCE
+W5 the agent changing an account on its own                REJECT     PROTECTED_NEEDS_PERSON
+W6 a fact with no provenance                               REJECT     NO_PROVENANCE
+W7 a decision nobody signed                                REJECT     DECISION_WITHOUT_NAME
+W8 a fact outside every namespace                          REJECT     UNKNOWN_NAMESPACE
+W9 provenance that points nowhere                          REJECT     PROVENANCE_NOT_FOUND
+totals: ACCEPT 2, NOTE 1, QUARANTINE 1, REJECT 5
+
+== 4. Bitemporal facts: what was true, and what we believed
+rows recorded: 18 for 14 assertions over 10 subjects
+  split_tolerance  0.01 GBP per line                                valid 2026-12-04..9999-12-31  recorded 2026-12-09  retracted 2027-01-25
+  split_tolerance  0.01 GBP per line                                valid 2026-12-04..2027-01-18  recorded 2027-01-25  retracted -
+  split_tolerance  0.01 GBP per line, at most 0.05 GBP per payment  valid 2027-01-18..9999-12-31  recorded 2027-01-25  retracted -
+true on 2027-01-20, as believed on 2027-01-21: 0.01 GBP per line
+true on 2027-01-20, as believed today:         0.01 GBP per line, at most 0.05 GBP per payment
+ICICI charges, statement of 2027-01-31: 7820 Bank Charges; of 2027-02-01: 7821 Bank Charges (Foreign); of 2026-11-20: None
+
+== 5. Four readers, twenty questions (6 stable, 4 changed, 5 as-of, 5 never recorded); c_wrong 5, c_abstain 1
+tau chosen on the 10 calibration questions: 0.25
+reader                 correct  wrong abstain  cost  tokens   by kind (correct/total)
+similarity                   8     12       0    60    1454   stable 6/6 changed 1/4 as_of 1/5 never 0/5
+similarity+recency          10     10       0    50    1730   stable 6/6 changed 4/4 as_of 0/5 never 0/5
+bitemporal                  15      5       0    25     716   stable 6/6 changed 4/4 as_of 5/5 never 0/5
+bitemporal+abstain          19      1       0     5     552   stable 6/6 changed 4/4 as_of 5/5 never 4/5
+held-out half only (bitemporal+abstain): 9/10 correct, Wilson 95% interval 0.60 to 0.98
+similarity wrong on: Q07 Q09 Q10 Q11 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20
+similarity+recency wrong on: Q11 Q12 Q13 Q14 Q15 Q16 Q17 Q18 Q19 Q20
+bitemporal+abstain wrong on: Q18
+
+== 6. Erasure without breaking the chain
+personal data held by reference: True; rows erased: 1; lookup after erasure: None; chain still intact: True
+tenant erase: acme-trial rows 1 deleted; kestrel rows untouched: 18
+
+== 7. Effects: reserve, call, commit; resume holds the in-flight item
+items 40, crash after the ledger accepted item 23; held for a person on resume: ['R-0129:adj:023']
+ledger entries 40 for 40 items; duplicates 0; 1 item waits for a person to confirm it posted
+the same crash without keys, resuming from the last checkpoint: 41 ledger entries, 1 duplicate
+
+== 8. The arithmetic in the text
+handoff keeps each decision w.p. 0.95: P(both of 2 survive 1 handoff) 0.902; expected lost of 10 after 3 handoffs 1.43
+handoff keeps each decision w.p. 0.9: P(both of 2 survive 1 handoff) 0.810; expected lost of 10 after 3 handoffs 2.71
+handoff keeps each decision w.p. 0.8: P(both of 2 survive 1 handoff) 0.640; expected lost of 10 after 3 handoffs 4.88
+snapshot: s=40, c=1, h=0.002: k* = 200
+  k=   25 analytic 1.6240  simulated 1.6244
+  k=  100 analytic 0.4990  simulated 0.4986
+  k=  200 analytic 0.3990  simulated 0.4002
+  k=  400 analytic 0.4990  simulated 0.5046
+  k= 1000 analytic 1.0390  simulated 1.0134
+collision, 1e+06 keys of 64 random bits: 2.711e-08
+collision, 1e+09 keys of 64 random bits: 2.674e-02
+collision, 1e+09 keys of 122 random bits: 9.404e-20
+stale: lam=1/90 per day, revalidate every   7 days: analytic 0.0379, first-order 0.0389, simulated 0.0377
+stale: lam=1/90 per day, revalidate every  30 days: analytic 0.1496, first-order 0.1667, simulated 0.1496
+stale: lam=1/90 per day, revalidate every  90 days: analytic 0.3679, first-order 0.5000, simulated 0.3679
+revalidation interval: cv=5.0, ce=30.0, q=0.5/day: T* first-order 7.75 days, exact 7.98 days
+decay, half-life 30 days: superseded fact (70 days) beats its correction (7 days) when the similarity gap exceeds 0.652
+poison fraction 0.001, k=5: P(>=1 poisoned in context) 0.0050
+poison fraction 0.001, k=50: P(>=1 poisoned in context) 0.0488
+poison fraction 0.01, k=5: P(>=1 poisoned in context) 0.0490
+gate passes poison w.p. 0.1: stored fraction from f=0.01 becomes 0.00101
+answer threshold, c_wrong=5, c_abstain=1: answer only if P(correct) > 0.80

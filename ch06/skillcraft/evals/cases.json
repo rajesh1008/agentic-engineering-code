@@ -1,0 +1,11 @@
+[
+ {"id": "dispute-late", "query": "Reply to customer 4471: their October balance differs from their books by 212.40; we found a duplicate fee.",
+  "expected_behavior": ["names the issue in the first sentence", "states the fix before any apology",
+                        "exactly one next step", "quotes the amount with currency", "no 'circle back'"]},
+ {"id": "import-failed", "query": "Reply to a customer whose HSBC upload failed; the fix ships Thursday.",
+  "expected_behavior": ["names the issue in the first sentence", "states the fix before any apology",
+                        "exactly one next step", "no 'circle back'"]},
+ {"id": "fee-question", "query": "Customer asks why a 4.20 GBP FX fee appears on their statement.",
+  "expected_behavior": ["names the issue in the first sentence", "exactly one next step",
+                        "quotes the amount with currency", "no 'circle back'"]}
+]

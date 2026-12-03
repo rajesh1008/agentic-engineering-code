@@ -1,0 +1,38 @@
+1. Cost per accepted change, independent attempts (application class)
+   attempt cost 74, human cost 303, break-even q* = 0.244
+    q     r=1    r=2    r=3    r=inf   agent share (r=3)
+   0.15    332    356    376      493      0.39
+   0.26    298    295    292      285      0.59
+   0.40    256    227    210      185      0.78
+   0.65    180    137    122      114      0.96
+   0.85    119     92     88       87      1.00
+
+2. Correlated difficulty: money-path class, q ~ Beta (mean 0.35)
+   attempt cost 151, human cost 520, threshold c_a/C_h = 0.290
+   conc   q after 0,1,2,3 failures      r*   E[cost] at r*  (sim)    E[cost] r=3
+     50   0.350 0.343 0.337 0.330     11     448.0      ( 447.9)     460.9
+      8   0.350 0.311 0.280 0.255      2     482.0      ( 482.4)     484.4
+      2   0.350 0.233 0.175 0.140      1     489.0      ( 489.5)     538.2
+
+3. Monthly token spend, application class (lambda = 260 attempts, median 9, gsd 2.5)
+   per attempt: median 9.0  mean 13.7  p95 40.6  CV 1.15
+   Poisson volume        E[S]   3561  sd   336  normal p95   4113  | sim mean   3558  sim p95   4131
+   bursty volume (k=8)   E[S]   3561  sd  1303  normal p95   5704  | sim mean   3536  sim p95   5913
+   cap at per-attempt p95 ( 40.6): mean 12.53 (-8.5%), attempts stopped 5.0%
+   cap at per-attempt p99 ( 75.8): mean 13.37 (-2.4%), attempts stopped 1.0%
+
+4. Kestrel task-class budgets (illustrative, October 2026; retry ceiling 3)
+   class            c_att     q*  r* cost/acc  agent acc/mo   p50   p95   cap tok/mo mo.p95
+   docs and config     17  0.282   3       19   1.00    134   2.0   6.3    10    381    447
+   application         74  0.243   3      132   0.93    161   9.0  40.6    76   3561   4113
+   importers           96  0.230   3      258   0.80     36  14.0  67.4   129   1768   2281
+   money path         151  0.291   1      489   0.35     21  22.0 119.7   241   2243   3052
+
+   showback of a 8,740 invoice (787 untagged, spread pro rata):
+   docs and config 419;  application 3,913;  importers 1,943;  money path 2,465
+
+5. Rebound: total spend after token prices fall to a fraction f
+   elasticity   f=0.5   f=0.1
+      0.5        0.71    0.32
+      1.0        1.00    1.00
+      1.5        1.41    3.16

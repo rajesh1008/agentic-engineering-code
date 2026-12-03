@@ -1,0 +1,22 @@
+test_accessibility_and_pixels (test_browser.BrowserCases.test_accessibility_and_pixels) ... ok
+test_baseline_duplicate (test_browser.BrowserCases.test_baseline_duplicate) ... ok
+test_baseline_false_banner (test_browser.BrowserCases.test_baseline_false_banner) ... ok
+test_baseline_lost_reply (test_browser.BrowserCases.test_baseline_lost_reply) ... ok
+test_context_isolation (test_browser.BrowserCases.test_context_isolation) ... ok
+test_guarded_duplicate (test_browser.BrowserCases.test_guarded_duplicate) ... ok
+test_guarded_foreign (test_browser.BrowserCases.test_guarded_foreign) ... ok
+test_guarded_forged_banner (test_browser.BrowserCases.test_guarded_forged_banner) ... ok
+test_guarded_layout (test_browser.BrowserCases.test_guarded_layout) ... ok
+test_guarded_lost_reply (test_browser.BrowserCases.test_guarded_lost_reply) ... ok
+test_guarded_normal (test_browser.BrowserCases.test_guarded_normal) ... ok
+test_guarded_overlay (test_browser.BrowserCases.test_guarded_overlay) ... ok
+test_guarded_reject (test_browser.BrowserCases.test_guarded_reject) ... ok
+test_guarded_relabel (test_browser.BrowserCases.test_guarded_relabel) ... ok
+test_guarded_stale (test_browser.BrowserCases.test_guarded_stale) ... ok
+test_guarded_unapproved (test_browser.BrowserCases.test_guarded_unapproved) ... ok
+test_guarded_wrong_doc (test_browser.BrowserCases.test_guarded_wrong_doc) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.840s
+
+OK

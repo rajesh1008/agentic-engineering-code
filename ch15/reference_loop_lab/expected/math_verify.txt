@@ -1,0 +1,10 @@
+prior_entropy_bits: 2.0
+eig_truncated_bits: 0.0
+eig_coarse_bits: 1.0
+eig_digested_bits: 2.0
+post_after_5_tool_successes: 0.5
+post_after_repeated_same_suite: 0.5
+post_after_independent_oracle: 0.98
+effective_window_s: 1440.0
+max_full_cycles_before_drain: 32.0
+p_duplicate_blind_retry: 0.315

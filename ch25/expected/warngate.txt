@@ -1,0 +1,13 @@
+29 Jul 2030, existing code:
+  allowed  api_a() is deprecated (synthetic) (owner Priyanka, 2030 rung)
+  allowed  api_b() is deprecated (synthetic) (owner Divya, 2030 rung)
+  -> PASS (2 warnings, 0 failing)
+29 Jul 2030, a pull request adds a new call site:
+  allowed  api_a() is deprecated (synthetic) (owner Priyanka, 2030 rung)
+  allowed  api_b() is deprecated (synthetic) (owner Divya, 2030 rung)
+  FAIL     NEW      api_c() is deprecated (synthetic)
+  -> FAIL (3 warnings, 1 failing)
+1 Oct 2030, nobody has revisited the api_b entry:
+  allowed  api_a() is deprecated (synthetic) (owner Priyanka, 2030 rung)
+  FAIL     EXPIRED  api_b() is deprecated (synthetic) (owner Divya, review by 2030-09-30)
+  -> FAIL (2 warnings, 1 failing)

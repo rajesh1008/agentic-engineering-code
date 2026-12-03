@@ -1,0 +1,7 @@
+legacy against itself (two runs, different ids and clock):
+  legacy_post (rerun)    raw log differs 120/120   after scrub+shape   0/120
+agent refactors against the legacy effect log:
+  tidy                   raw log differs 120/120   after scrub+shape   0/120
+  notify_after_commit    raw log differs 120/120   after scrub+shape 120/120   [same effects, moved across a commit: 120]
+  round_half_up          raw log differs 120/120   after scrub+shape  60/120   [different effects: 60]
+example, line L1 (gross 1,037p): legacy VAT 172 p; round_half_up VAT 173 p

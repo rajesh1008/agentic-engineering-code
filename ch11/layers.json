@@ -1,0 +1,37 @@
+{
+ "_doc": "Kestrel's layer and seam rules for ledgerd (Listing 11.4). A module may import its own layer or an inner one, and may cross into another context only through that context's seams.",
+ "layers": [
+  "domain",
+  "service",
+  "adapter"
+ ],
+ "modules": {
+  "matching.rules": "domain",
+  "posting.money": "domain",
+  "matching.engine": "service",
+  "posting.api": "service",
+  "posting.models": "service",
+  "importers.*": "adapter",
+  "web.*": "adapter",
+  "admin.*": "adapter"
+ },
+ "contexts": {
+  "matching": "matching",
+  "posting": "posting",
+  "importers": "edge",
+  "web": "edge",
+  "admin": "edge"
+ },
+ "seams": {
+  "posting": [
+   "posting.api",
+   "posting.money"
+  ],
+  "matching": [
+   "matching.rules",
+   "matching.engine"
+  ]
+ },
+ "max_function_lines": 120,
+ "min_imports": 5
+}

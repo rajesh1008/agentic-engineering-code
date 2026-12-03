@@ -1,0 +1,18 @@
+routing tests: one constructed state per branch, no model, no network
+  case                                     expected         route_v1         route           
+  both samples reconcile                   open_pr          open_pr          open_pr         
+  a sample fails to reconcile              retry            retry            retry           
+  third attempt still failing              to_engineer      to_engineer      to_engineer     
+  third attempt passes                     open_pr          to_engineer  FAIL open_pr         
+  verify timed out, no failures recorded   retry            open_pr  FAIL    retry           
+  ticket came with one sample              ask_for_samples  open_pr  FAIL    ask_for_samples 
+  ticket came with no samples              ask_for_samples  open_pr  FAIL    ask_for_samples 
+  failing, budget nearly spent             to_engineer      retry  FAIL      to_engineer     
+  failures: route_v1 5 of 8, route 0 of 8
+  eval tickets with fewer than two samples: 1 of 48
+
+trace scorer over the Listing 20.1 trials: strict pass rate (trials) by how the trial worked
+  current   verified 0.80 ( 90)  not verified 0.73 (150)  fallback 0.74 ( 86)  no fallback 0.76 (154)
+            escapes (samples pass, strict fails): 9, with fallback 4; a no-fallback trace rule would also stop 63 right answers
+  candidate verified 0.88 ( 89)  not verified 0.73 (151)  fallback 0.78 ( 87)  no fallback 0.78 (153)
+            escapes (samples pass, strict fails): 5, with fallback 1; a no-fallback trace rule would also stop 66 right answers

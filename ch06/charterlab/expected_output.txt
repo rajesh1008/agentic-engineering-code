@@ -1,0 +1,94 @@
+1. The always-on bill (per week; uncached tokens and cached uncached-equivalents)
+   November file  F = 16,162  uncached  116.37M   cached  12.75M
+   December root  F =    775  uncached    5.58M   cached   0.61M
+   ratio of the two loads: 20.9x; caching changes the price, not the ratio
+
+2. Progressive disclosure on the seven December skills (activation rates from the twelve tasks)
+   add-statement-importer   meta  48  body  542  p = 0.167  breakeven p* = 0.911
+   change-money-path        meta  57  body  276  p = 0.083  breakeven p* = 0.793
+   django-upgrade-step      meta  47  body  164  p = 0.083  breakeven p* = 0.713
+   investigate-rematch      meta  57  body  264  p = 0.167  breakeven p* = 0.784
+   kestrel-helpers          meta  41  body  193  p = 0.167  breakeven p* = 0.788
+   session-handoff          meta  48  body  119  p = 0.083  breakeven p* = 0.597
+   write-migration          meta  51  body  264  p = 0.083  breakeven p* = 0.807
+   expected skill tokens per task 584 vs 1,822 pasted (68% less); every p is below its p*: True
+
+3. Instruction density (stylized a(N) = 0.99 e^(-N/1331), anchored at a(500) = 0.68)
+   N =  16  a(N) = 0.978  honored =   15.7  P(3 IRON rules all hold) = 0.936
+   N =  48  a(N) = 0.955  honored =   45.8  P(3 IRON rules all hold) = 0.871
+   N = 150  a(N) = 0.884  honored =  132.7  P(3 IRON rules all hold) = 0.692
+   N = 289  a(N) = 0.797  honored =  230.3  P(3 IRON rules all hold) = 0.506
+   N = 600  a(N) = 0.631  honored =  378.5  P(3 IRON rules all hold) = 0.251
+   honored instructions would peak only at N = N0 = 1331; the must-hold rules fail long before that
+   largest N keeping P( 1 must-hold rules all hold) >= 0.9: 126
+   largest N keeping P( 3 must-hold rules all hold) >= 0.9: 33
+   largest N keeping P(10 must-hold rules all hold) >= 0.9: 0
+
+4. Staleness and audit cadence (illustrative hazard 0.01 per line per week)
+   November file              L = 903  tau* =  0.67 weeks (square-root law  0.67)  cost  180.1 min/week
+   December root + 15 rules   L =  63  tau* =  2.54 weeks (square-root law  2.52)  cost   47.4 min/week
+   with the CI audit (80% of staling from code changes, 75% caught): hazard 0.0040, tau* = 4.01 weeks, cost 30.0 min/week
+   audit recall 100%, monthly (4.33 weeks): stale fraction left just after an audit 0.000
+   audit recall 50%, monthly (4.33 weeks): stale fraction left just after an audit 0.017
+
+5. The cascade, resolved (company charter v1.3.0)
+   ledgerd/importers/lloyds_2026_11.py
+     dependencies        C1    ticket + platform reviewer
+       ! LOCK HELD   P1 tried to displace locked C1; kept C1
+     fast-tests          L2    make quick
+       ! DISPLACES   L2 displaces P4
+     money-rounding      P0    Decimal pence, once per line, money.quantize()
+       ! DISPLACES   P0 displaces C2
+     statement-encoding  NONE  -
+       ! AMBIGUOUS   ['X1', 'X2'] tie at precedence (2, 2) with different values
+     test-coverage       P3    (85, 100)
+       ! LOCK HELD   L1 tried to displace locked C3; kept C3
+       ! REFINES     P3 (85, 100) lies inside locked C3 (70, 100)
+   ledgerd/matching/engine.py
+     dependencies        C1    ticket + platform reviewer
+     fast-tests          L2    make quick
+       ! DISPLACES   L2 displaces P4
+     money-rounding      P2    Decimal, half-up once at the invoice total
+       ! DISPLACES   P2 displaces C2
+       ! DRIFT       P2 is a copy of kestrel-charter@1.1; kestrel-charter is now 1.3.0
+     test-coverage       P3    (85, 100)
+       ! LOCK HELD   L1 tried to displace locked C3; kept C3
+       ! REFINES     P3 (85, 100) lies inside locked C3 (70, 100)
+   ledgerd/posting/post.py
+     dependencies        C1    ticket + platform reviewer
+     fast-tests          L2    make quick
+       ! DISPLACES   L2 displaces P4
+     money-rounding      P0    Decimal pence, once per line, money.quantize()
+       ! DISPLACES   P0 displaces C2
+     test-coverage       S1    (95, 100)
+       ! LOCK HELD   L1 tried to displace locked C3; kept C3
+       ! REFINES     P3 (85, 100) lies inside locked C3 (70, 100)
+       ! REFINES     S1 (95, 100) lies inside locked C3 (70, 100)
+   required declarations missing: ['deploy_target']
+
+6. The router as a classifier (December descriptions)
+   tuning set (12)    correct 12/12  (95% Wilson 0.76-1.00)  miss 0  wrong 0  false fire 0  expected cost 0.0 min/task (illustrative costs)
+   held-out set (20)  correct 16/20  (95% Wilson 0.58-0.92)  miss 4  wrong 0  false fire 0  expected cost 6.0 min/task (illustrative costs)
+     add-statement-importer   precision 1.00  recall 0.67
+     change-money-path        precision 1.00  recall 1.00
+     django-upgrade-step      precision 1.00  recall 1.00
+     investigate-rematch      precision 1.00  recall 1.00
+     kestrel-helpers          precision 1.00  recall 1.00
+     session-handoff          precision 1.00  recall 1.00
+     write-migration          precision  nan  recall 0.00
+   held-out misroutes:
+     Write the importer for Starling's new JSON export              wanted add-statement-importer, got -
+     Add an index on posted_at with a migration                     wanted write-migration, got -
+     Backfill the new currency column on old Adjustment rows        wanted write-migration, got -
+     Drop the unused legacy_ref column safely                       wanted write-migration, got -
+
+7. Description overlap and library growth
+   Jaccard 0.06  investigate-rematch / kestrel-helpers
+   Jaccard 0.05  change-money-path / investigate-rematch
+   Jaccard 0.04  add-statement-importer / kestrel-helpers
+   pairs with Jaccard >= 0.10: 0 of 21
+   growth, if each new pair overlaps with probability q (illustrative):
+   n =   7  pairs    21   q=0.005: E   0.1, P 0.10  q=0.02: E   0.4, P 0.35
+   n =  20  pairs   190   q=0.005: E   1.0, P 0.61  q=0.02: E   3.8, P 0.98
+   n =  50  pairs 1,225   q=0.005: E   6.1, P 1.00  q=0.02: E  24.5, P 1.00
+   n = 100  pairs 4,950   q=0.005: E  24.8, P 1.00  q=0.02: E  99.0, P 1.00

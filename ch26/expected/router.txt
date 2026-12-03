@@ -1,0 +1,12 @@
+policy           correct  GBP/dispute  GBP/correct  silent fails  escalations  calls s/m/l
+all large          93.2%       0.2959       0.3175            30            0  0/0/16000
+all small          57.6%       0.0070       0.0121           264            0  16000/0/0
+static table       78.0%       0.1308       0.1678            59            0  10000/2000/4000
+table + ladder     94.8%       0.1345       0.1419            60          419  10000/2316/4103
+large + retry      98.4%       0.2985       0.3033            32          115  0/0/16115
+kestrel v2         97.6%       0.1416       0.1451            48          452  8000/4292/4160
+all small       vs all large: cost -98%, correct -35.6 points
+static table    vs all large: cost -56%, correct -15.3 points
+table + ladder  vs all large: cost -55%, correct +1.6 points
+large + retry   vs all large: cost +1%, correct +5.2 points
+kestrel v2      vs all large: cost -52%, correct +4.4 points

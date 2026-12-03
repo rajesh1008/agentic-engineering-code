@@ -1,0 +1,26 @@
+deps-loop.yaml         deps-loop              L2  ready: inner cycle may run dark at L2, gated steps wait on a signer
+docs-loop.yaml         docs-loop              L4  NOT READY: runs attended (L0) until every line is filled
+                          - missing bounds.external_call_timeout
+                          - missing sandbox.profile
+                          - missing sandbox.fail_closed
+                          - touchpoints lack gate_escalation, interrupt_resolution
+                          - L4 needs enforcement.mode strict (default-deny)
+importer-line.yaml     importer-line          L2  ready: inner cycle may run dark at L2, gated steps wait on a signer
+meera-plan-oct.yaml    lights-off-importers   L4  NOT READY: runs attended (L0) until every line is filled
+                          - missing enforcement.strict_rules
+                          - missing enforcement.brake
+                          - missing bounds.quota
+                          - missing bounds.external_call_timeout
+                          - missing gates.policy
+                          - missing gates.output_schemas
+                          - missing self_improvement.change
+                          - missing self_improvement.history
+                          - missing economics.rollup
+                          - missing economics.drift_signal
+                          - missing observability.audit
+                          - missing observability.dashboard_tested
+                          - missing sandbox.profile
+                          - missing sandbox.fail_closed
+                          - touchpoints lack gate_escalation, verdict
+                          - L4 needs enforcement.mode strict (default-deny)
+money-path.yaml        kbg-money-path         L1  attended by design: every transition waits on a person

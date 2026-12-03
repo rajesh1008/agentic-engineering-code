@@ -1,0 +1,6 @@
+gate                   direct 1st lint fired attempts fb tokens stuck clean  reached review
+none / -                        9          0       12         0     0     3  direct 9
+narrow / terse                  9          9       21        90     0     5  alias 2, bulk 3, save 2
+broad / terse                   9         24       32       254     4     8  none
+broad / pointer                 9          9       30       387     0    12  none
+broad / instructive             9          9       21      1008     0    12  none

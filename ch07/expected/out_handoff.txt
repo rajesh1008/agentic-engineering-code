@@ -1,0 +1,7 @@
+handoffs/friday_chat.md: FAIL (5)
+   - missing sections: Goal, Done, In progress, Decisions, Next, Verify, Least sure about
+   - claim without evidence: 'A few'
+   - claim without evidence: 'Good progress'
+   - claim without evidence: 'most tests'
+   - claim without evidence: 'nearly'
+handoffs/HANDOFF.md: PASS

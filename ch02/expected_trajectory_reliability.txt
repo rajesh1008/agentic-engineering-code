@@ -1,0 +1,27 @@
+1. Correlated step success (mean p = 0.95)
+   n   independent  Beta conc=50  Beta conc=10  (sim conc=10)
+   1       0.950        0.950        0.950   
+   5       0.774        0.781        0.806   
+  10       0.599        0.624        0.693      0.695
+  20       0.358        0.420        0.562   
+  50       0.077        0.169        0.395      0.394
+
+2. 20-step run, p = 0.95, checker catch c, one retry
+   c     p_retry   success  silent  escalated   (simulated)
+  0.00    0.95     0.358   0.642    0.000     (0.354 0.646 0.000)
+  0.50    0.95     0.587   0.400    0.012     (0.584 0.403 0.012)
+  0.80    0.95     0.785   0.183    0.032     (0.786 0.182 0.032)
+  0.80    0.70     0.641   0.184    0.175     (0.641 0.183 0.176)
+  0.95    0.95     0.907   0.049    0.044     (0.906 0.049 0.045)
+  0.95    0.70     0.713   0.048    0.239     (0.712 0.048 0.239)
+
+3. Expected step executions for a 50-step run, crash rate h per step
+   h      none    k=10    k=5     k=1    (sim k=5)
+  0.005    57.0    51.4    50.8    50.3   (  50.8)
+  0.020    87.3    56.0    53.1    51.0   (  53.1)
+  0.050   239.9    67.0    58.5    52.6   (  58.4)
+
+4. Residual inconsistency, P(fail after external effect) = 0.04
+   compensation success 0.00 -> 0.0400
+   compensation success 0.90 -> 0.0040
+   compensation success 0.99 -> 0.0004

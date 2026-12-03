@@ -1,0 +1,8 @@
+kes412_plan_a.md: SEND BACK
+   - plan touches scope-out path matching/rules.py
+   - plan does not restate the acceptance criteria
+   - plan states no assumptions (every plan has some)
+kes412_plan_b.md: APPROVE for human review
+
+Open contracts:
+   - KES-412 and KES-415 both have importers/registry.py in scope-in

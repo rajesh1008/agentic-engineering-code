@@ -1,0 +1,8 @@
+{
+  "version": "matching-core 1.0 (recovered March 2030)",
+  "identify": {"by_payer_name": true, "habits": true},
+  "reference": {"strip_prefix": "INV", "field_limit": 18, "tolerance_p": 1},
+  "payer_day_group": {"enabled": true, "order": "due, number", "tolerance_p_per_line": 1},
+  "year_end_hold_days": 3,
+  "amount_only": {"window_business_days": 7, "calendar": "fossil-2019", "tolerance_p": 1, "more_than_one": "hold"}
+}

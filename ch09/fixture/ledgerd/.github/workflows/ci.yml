@@ -1,0 +1,6 @@
+jobs:
+  lint:            {run: "ruff check . && python tools/lint_no_float_money.py && python tools/lint_task_request_id.py"}
+  unit:            {run: "make test"}            # 38 min, ~6% flaky
+  reconciliation:  {run: "make reconcile-suite"} # 1,140 anonymised statements
+  charter-audit:   {run: "python tools/audit_charter.py"}
+  tool-eval:       {run: "python tools/tool_eval.py --profile support"}

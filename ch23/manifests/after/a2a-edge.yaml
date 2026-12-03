@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: a2a-edge
+  annotations:
+    kestrel.io/max-turn-seconds: "5"
+spec:
+  replicas: 2
+  template:
+    metadata:
+      labels:
+        app: a2a-edge
+    spec:
+      terminationGracePeriodSeconds: 30
+      containers:
+        - name: edge
+          image: registry.kestrel.internal/a2a-edge:2029.12.1
+          readinessProbe:
+            httpGet:
+              path: /healthz/ready
+              port: 8443
+          livenessProbe:
+            httpGet:
+              path: /healthz/live
+              port: 8443
+          lifecycle:
+            preStop:
+              exec:
+                command: [a2a-edge, drain]
+          resources:
+            requests:
+              cpu: 250m
+              memory: 512Mi
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: a2a-edge-egress
+spec:
+  podSelector:
+    matchLabels:
+      app: a2a-edge
+  policyTypes: [Egress]

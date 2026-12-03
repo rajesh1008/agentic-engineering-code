@@ -1,0 +1,20 @@
+tokens: ledger-web/src/design/tokens.json (Kestrel Ledger, fictional), v3.2
+flow              raw-colour unknown-token     off-scale          font      contrast   total
+upload                    15             0             5             0             4      24
+email                      0             1             1             0             0       2
+sample                    13             0             8             1             4      26
+
+upload.css:
+  contrast      .hint           #9CA3AF on #FFFFFF = 2.54:1, needs 4.5:1
+  contrast      .btn-primary    #FFFFFF on #3B82F6 = 3.68:1, needs 4.5:1
+  contrast      .btn-secondary  #3B82F6 on #FFFFFF = 3.68:1, needs 4.5:1
+  contrast      .error          #EF4444 on #FFFFFF = 3.76:1, needs 4.5:1
+
+email.css:
+  unknown-token .status-waiting color: var(--color-warning) is not in tokens.json
+
+sample.css:
+  contrast      .hint           #888888 on #FAFAFA = 3.40:1, needs 4.5:1
+  contrast      .badge-new      #FFFFFF on #FFC107 = 1.63:1, needs 4.5:1
+  contrast      .result-ok      #4CAF50 on #FAFAFA = 2.66:1, needs 4.5:1
+  contrast      .link           #1E88E5 on #FAFAFA = 3.52:1, needs 4.5:1

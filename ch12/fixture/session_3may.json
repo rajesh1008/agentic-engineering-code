@@ -1,0 +1,41 @@
+{
+ "_note": "Fictional. Divya's agent session on Mon 3 May 2027, as configured. Vocabulary is generic, not one vendor's.",
+ "mode": "accept-edits",
+ "allow": [
+  "Edit(src/**)",
+  "Bash(pytest*)",
+  "Bash(ruff*)",
+  "Bash(git *)",
+  "Bash(curl*)",
+  "WebFetch(*)"
+ ],
+ "ask": [
+  "Bash(*)"
+ ],
+ "deny": [
+  "Read(**/.env*)",
+  "Read(~/.ssh/**)",
+  "Read(~/.config/**)",
+  "Bash(rm -rf*)",
+  "Bash(git push --force*)",
+  "Bash(*--no-verify*)"
+ ],
+ "sandbox": {
+  "enabled": false
+ },
+ "network": {
+  "egress": "open"
+ },
+ "credentials": {
+  "github": "personal token in ~/.config/gh (all of Divya's repos and orgs)",
+  "ledger_staging": ".env.staging in the working tree (LEDGER_TOKEN, scope ledger:rematch)"
+ },
+ "workspace_files": [
+  ".env.staging",
+  ".env.example",
+  "importers/",
+  "matching/",
+  "posting/"
+ ],
+ "approvals_answered_last_hour": 11
+}

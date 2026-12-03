@@ -1,0 +1,5 @@
+sessions 1250  spend GBP 5,779  mean GBP 4.62  median GBP 3.23
+  top   1% of sessions (  12):  7.2% of spend, median 111 turns,  58% compacted
+  top   5% of sessions (  62): 21.6% of spend, median 79 turns,  11% compacted
+  top  20% of sessions ( 250): 49.6% of spend, median 52 turns,   3% compacted
+soft cap GBP 12 with hand-off: spend GBP 5,430 (-6.1%); sessions affected 76

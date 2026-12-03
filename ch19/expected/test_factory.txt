@@ -1,0 +1,11 @@
+test_brake_drops_every_level_to_manual (test_factory.Factory.test_brake_drops_every_level_to_manual) ... ok
+test_dark_never_waits_and_l2_waits_only_on_gated_steps (test_factory.Factory.test_dark_never_waits_and_l2_waits_only_on_gated_steps) ... ok
+test_one_person_cannot_fill_two_slots (test_factory.Factory.test_one_person_cannot_fill_two_slots) ... ok
+test_shared_surface_refuses_dark_merge (test_factory.Factory.test_shared_surface_refuses_dark_merge) ... ok
+test_silence_is_denial (test_factory.Factory.test_silence_is_denial) ... ok
+test_unsandboxed_runner_fails_closed_before_any_other_gate (test_factory.Factory.test_unsandboxed_runner_fails_closed_before_any_other_gate) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

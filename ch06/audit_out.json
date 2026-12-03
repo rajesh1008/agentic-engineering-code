@@ -1,0 +1,1552 @@
+{
+ "unfalsifiable (no check could fail it)": [
+  [
+   7,
+   "Overview",
+   "Follow best practices for Django."
+  ],
+  [
+   19,
+   "Overview",
+   "Be careful when touching matching."
+  ],
+  [
+   155,
+   "Testing",
+   "Be careful when touching matching."
+  ],
+  [
+   173,
+   "Testing",
+   "Make sure the code is readable."
+  ],
+  [
+   187,
+   "Testing",
+   "Make sure the code is readable."
+  ],
+  [
+   222,
+   "Money",
+   "Be careful with money."
+  ],
+  [
+   272,
+   "Money",
+   "Follow best practices for Django."
+  ],
+  [
+   284,
+   "Money",
+   "Be careful when touching matching."
+  ],
+  [
+   315,
+   "Matching",
+   "Be careful with money."
+  ],
+  [
+   383,
+   "Importers",
+   "Follow best practices for Django."
+  ],
+  [
+   418,
+   "Importers",
+   "Be careful with migrations."
+  ],
+  [
+   499,
+   "Celery",
+   "Try to keep things clean."
+  ],
+  [
+   510,
+   "API",
+   "Write good tests where possible."
+  ],
+  [
+   550,
+   "API",
+   "Think about performance."
+  ],
+  [
+   553,
+   "API",
+   "Think about performance."
+  ],
+  [
+   571,
+   "Front end",
+   "Think about performance."
+  ],
+  [
+   580,
+   "Front end",
+   "Be careful with money."
+  ],
+  [
+   589,
+   "Front end",
+   "Be careful with migrations."
+  ],
+  [
+   664,
+   "Migrations",
+   "Try to keep things clean."
+  ],
+  [
+   675,
+   "Migrations",
+   "Write good tests where possible."
+  ],
+  [
+   707,
+   "Migrations",
+   "Be careful with migrations."
+  ],
+  [
+   724,
+   "Reviews",
+   "Try to keep things clean."
+  ],
+  [
+   743,
+   "Reviews",
+   "Make sure the code is readable."
+  ],
+  [
+   789,
+   "History",
+   "Write good tests where possible."
+  ]
+ ],
+ "history, not instruction": [
+  [
+   10,
+   "Overview",
+   "Note (Jul 2025): import broke because of an unpinned depen"
+  ],
+  [
+   13,
+   "Overview",
+   "Context: in Apr 2025 we had an incident with a timezone in"
+  ],
+  [
+   17,
+   "Overview",
+   "Context: in Jan 2025 we had an incident with an unpinned d"
+  ],
+  [
+   21,
+   "Overview",
+   "Note (Apr 2025): posting broke because of float rounding; "
+  ],
+  [
+   25,
+   "Overview",
+   "Note (Oct 2025): posting broke because of a slow query in "
+  ],
+  [
+   28,
+   "Overview",
+   "Context: in Apr 2025 we had an incident with a duplicated "
+  ],
+  [
+   32,
+   "Overview",
+   "Context: in Apr 2025 we had an incident with an unpinned d"
+  ],
+  [
+   34,
+   "Overview",
+   "Note (May 2025): posting broke because of a slow query in "
+  ],
+  [
+   41,
+   "Overview",
+   "Context: in Nov 2025 we had an incident with a slow query "
+  ],
+  [
+   46,
+   "Overview",
+   "Note (Dec 2025): import broke because of a Celery retry; f"
+  ],
+  [
+   48,
+   "Overview",
+   "Context: in Feb 2025 we had an incident with a slow query "
+  ],
+  [
+   49,
+   "Overview",
+   "Note (Nov 2025): posting broke because of a duplicated web"
+  ],
+  [
+   56,
+   "Overview",
+   "Note (Oct 2025): posting broke because of float rounding; "
+  ],
+  [
+   58,
+   "Overview",
+   "Note (Dec 2025): rematch broke because of a Celery retry; "
+  ],
+  [
+   61,
+   "Overview",
+   "Note (Sep 2025): rematch broke because of a slow query in "
+  ],
+  [
+   75,
+   "Setup",
+   "Context: in May 2025 we had an incident with an unpinned d"
+  ],
+  [
+   77,
+   "Setup",
+   "Context: in Jan 2025 we had an incident with a slow query "
+  ],
+  [
+   82,
+   "Setup",
+   "Note (Mar 2025): a nightly job broke because of a duplicat"
+  ],
+  [
+   85,
+   "Setup",
+   "Context: in Jun 2025 we had an incident with float roundin"
+  ],
+  [
+   86,
+   "Setup",
+   "Context: in Aug 2025 we had an incident with a slow query "
+  ],
+  [
+   89,
+   "Setup",
+   "Note (May 2025): a nightly job broke because of float roun"
+  ],
+  [
+   97,
+   "Setup",
+   "Note (Sep 2025): rematch broke because of a renamed regist"
+  ],
+  [
+   100,
+   "Setup",
+   "Note (Sep 2025): a nightly job broke because of a duplicat"
+  ],
+  [
+   102,
+   "Setup",
+   "Context: in May 2025 we had an incident with a timezone in"
+  ],
+  [
+   104,
+   "Setup",
+   "Note (Nov 2025): import broke because of an unpinned depen"
+  ],
+  [
+   107,
+   "Setup",
+   "Context: in Jul 2025 we had an incident with a Celery retr"
+  ],
+  [
+   116,
+   "Setup",
+   "Context: in Jul 2025 we had an incident with an unpinned d"
+  ],
+  [
+   120,
+   "Setup",
+   "Note (Apr 2025): rematch broke because of a renamed regist"
+  ],
+  [
+   127,
+   "Setup",
+   "Context: in Aug 2025 we had an incident with a timezone in"
+  ],
+  [
+   130,
+   "Setup",
+   "Context: in Feb 2025 we had an incident with an unpinned d"
+  ],
+  [
+   132,
+   "Setup",
+   "Context: in Apr 2025 we had an incident with a slow query "
+  ],
+  [
+   133,
+   "Setup",
+   "Note (Nov 2025): posting broke because of float rounding; "
+  ],
+  [
+   144,
+   "Testing",
+   "Note (Feb 2025): rematch broke because of a slow query in "
+  ],
+  [
+   149,
+   "Testing",
+   "Context: in Feb 2025 we had an incident with a timezone in"
+  ],
+  [
+   165,
+   "Testing",
+   "Context: in Jun 2025 we had an incident with a Celery retr"
+  ],
+  [
+   167,
+   "Testing",
+   "Context: in Nov 2025 we had an incident with a timezone in"
+  ],
+  [
+   168,
+   "Testing",
+   "Note (Apr 2025): import broke because of a Celery retry; f"
+  ],
+  [
+   176,
+   "Testing",
+   "Note (Nov 2025): rematch broke because of a timezone in a "
+  ],
+  [
+   179,
+   "Testing",
+   "Context: in Nov 2025 we had an incident with a Celery retr"
+  ],
+  [
+   186,
+   "Testing",
+   "Note (Aug 2025): rematch broke because of a slow query in "
+  ],
+  [
+   191,
+   "Testing",
+   "Context: in Nov 2025 we had an incident with float roundin"
+  ],
+  [
+   196,
+   "Testing",
+   "Context: in Nov 2025 we had an incident with a timezone in"
+  ],
+  [
+   201,
+   "Testing",
+   "Note (Nov 2025): import broke because of a slow query in r"
+  ],
+  [
+   207,
+   "Testing",
+   "Context: in Apr 2025 we had an incident with float roundin"
+  ],
+  [
+   210,
+   "Testing",
+   "Context: in Apr 2025 we had an incident with a duplicated "
+  ],
+  [
+   216,
+   "Money",
+   "Note (Aug 2025): import broke because of a renamed registr"
+  ],
+  [
+   219,
+   "Money",
+   "Note (Jul 2025): import broke because of a renamed registr"
+  ],
+  [
+   228,
+   "Money",
+   "Note (Feb 2025): import broke because of a renamed registr"
+  ],
+  [
+   233,
+   "Money",
+   "Context: in Nov 2025 we had an incident with a Celery retr"
+  ],
+  [
+   246,
+   "Money",
+   "Note (Dec 2025): rematch broke because of an unpinned depe"
+  ],
+  [
+   253,
+   "Money",
+   "Note (Apr 2025): a nightly job broke because of a renamed "
+  ],
+  [
+   257,
+   "Money",
+   "Context: in Mar 2025 we had an incident with a Celery retr"
+  ],
+  [
+   279,
+   "Money",
+   "Note (Feb 2025): import broke because of a timezone in a s"
+  ],
+  [
+   281,
+   "Money",
+   "Note (Jan 2025): import broke because of a slow query in r"
+  ],
+  [
+   288,
+   "Matching",
+   "Note (Nov 2025): import broke because of float rounding; f"
+  ],
+  [
+   292,
+   "Matching",
+   "Note (Jun 2025): rematch broke because of a Celery retry; "
+  ],
+  [
+   295,
+   "Matching",
+   "Note (Jul 2025): rematch broke because of a slow query in "
+  ],
+  [
+   298,
+   "Matching",
+   "Context: in Jun 2025 we had an incident with a slow query "
+  ],
+  [
+   305,
+   "Matching",
+   "Context: in Dec 2025 we had an incident with a slow query "
+  ],
+  [
+   310,
+   "Matching",
+   "Context: in Mar 2025 we had an incident with a Celery retr"
+  ],
+  [
+   317,
+   "Matching",
+   "Note (Apr 2025): posting broke because of a Celery retry; "
+  ],
+  [
+   321,
+   "Matching",
+   "Context: in Aug 2025 we had an incident with a renamed reg"
+  ],
+  [
+   323,
+   "Matching",
+   "Context: in May 2025 we had an incident with a duplicated "
+  ],
+  [
+   326,
+   "Matching",
+   "Context: in Jun 2025 we had an incident with a timezone in"
+  ],
+  [
+   330,
+   "Matching",
+   "Context: in Jun 2025 we had an incident with a timezone in"
+  ],
+  [
+   332,
+   "Matching",
+   "Context: in Jul 2025 we had an incident with float roundin"
+  ],
+  [
+   337,
+   "Matching",
+   "Context: in Aug 2025 we had an incident with an unpinned d"
+  ],
+  [
+   339,
+   "Matching",
+   "Note (Sep 2025): rematch broke because of an unpinned depe"
+  ],
+  [
+   345,
+   "Matching",
+   "Context: in Jul 2025 we had an incident with a Celery retr"
+  ],
+  [
+   346,
+   "Matching",
+   "Context: in Jun 2025 we had an incident with float roundin"
+  ],
+  [
+   348,
+   "Matching",
+   "Context: in Aug 2025 we had an incident with a Celery retr"
+  ],
+  [
+   350,
+   "Matching",
+   "Note (Mar 2025): posting broke because of an unpinned depe"
+  ],
+  [
+   353,
+   "Matching",
+   "Note (Aug 2025): a nightly job broke because of a duplicat"
+  ],
+  [
+   358,
+   "Importers",
+   "Context: in Oct 2025 we had an incident with float roundin"
+  ],
+  [
+   360,
+   "Importers",
+   "Context: in May 2025 we had an incident with float roundin"
+  ],
+  [
+   363,
+   "Importers",
+   "Note (Aug 2025): rematch broke because of a duplicated web"
+  ],
+  [
+   366,
+   "Importers",
+   "Context: in Aug 2025 we had an incident with a duplicated "
+  ],
+  [
+   371,
+   "Importers",
+   "Note (Oct 2025): posting broke because of a renamed regist"
+  ],
+  [
+   379,
+   "Importers",
+   "Note (Jun 2025): a nightly job broke because of an unpinne"
+  ],
+  [
+   395,
+   "Importers",
+   "Context: in Sep 2025 we had an incident with a renamed reg"
+  ],
+  [
+   405,
+   "Importers",
+   "Note (Jun 2025): a nightly job broke because of a Celery r"
+  ],
+  [
+   409,
+   "Importers",
+   "Note (Jul 2025): rematch broke because of a timezone in a "
+  ],
+  [
+   413,
+   "Importers",
+   "Context: in Mar 2025 we had an incident with float roundin"
+  ],
+  [
+   415,
+   "Importers",
+   "Context: in Sep 2025 we had an incident with a Celery retr"
+  ],
+  [
+   425,
+   "Importers",
+   "Note (Oct 2025): posting broke because of float rounding; "
+  ],
+  [
+   428,
+   "Importers",
+   "Context: in May 2025 we had an incident with float roundin"
+  ],
+  [
+   448,
+   "Celery",
+   "Note (Sep 2025): import broke because of a slow query in r"
+  ],
+  [
+   450,
+   "Celery",
+   "Note (Oct 2025): import broke because of an unpinned depen"
+  ],
+  [
+   457,
+   "Celery",
+   "Note (Nov 2025): rematch broke because of a duplicated web"
+  ],
+  [
+   461,
+   "Celery",
+   "Note (Nov 2025): import broke because of a Celery retry; f"
+  ],
+  [
+   464,
+   "Celery",
+   "Context: in Feb 2025 we had an incident with an unpinned d"
+  ],
+  [
+   474,
+   "Celery",
+   "Note (Oct 2025): import broke because of a Celery retry; f"
+  ],
+  [
+   477,
+   "Celery",
+   "Context: in May 2025 we had an incident with an unpinned d"
+  ],
+  [
+   479,
+   "Celery",
+   "Note (Aug 2025): posting broke because of a renamed regist"
+  ],
+  [
+   481,
+   "Celery",
+   "Context: in Aug 2025 we had an incident with float roundin"
+  ],
+  [
+   483,
+   "Celery",
+   "Note (Jan 2025): rematch broke because of an unpinned depe"
+  ],
+  [
+   495,
+   "Celery",
+   "Note (Jul 2025): posting broke because of a renamed regist"
+  ],
+  [
+   496,
+   "Celery",
+   "Note (Dec 2025): import broke because of a renamed registr"
+  ],
+  [
+   502,
+   "Celery",
+   "Context: in Feb 2025 we had an incident with a timezone in"
+  ],
+  [
+   516,
+   "API",
+   "Context: in Nov 2025 we had an incident with a timezone in"
+  ],
+  [
+   520,
+   "API",
+   "Note (Dec 2025): import broke because of float rounding; f"
+  ],
+  [
+   522,
+   "API",
+   "Note (Jan 2025): a nightly job broke because of float roun"
+  ],
+  [
+   524,
+   "API",
+   "Context: in Jun 2025 we had an incident with an unpinned d"
+  ],
+  [
+   533,
+   "API",
+   "Note (Apr 2025): posting broke because of a timezone in a "
+  ],
+  [
+   539,
+   "API",
+   "Context: in Dec 2025 we had an incident with a Celery retr"
+  ],
+  [
+   540,
+   "API",
+   "Note (May 2025): posting broke because of a duplicated web"
+  ],
+  [
+   551,
+   "API",
+   "Note (Feb 2025): rematch broke because of a duplicated web"
+  ],
+  [
+   556,
+   "API",
+   "Context: in Mar 2025 we had an incident with a renamed reg"
+  ],
+  [
+   561,
+   "API",
+   "Note (Oct 2025): import broke because of a slow query in r"
+  ],
+  [
+   578,
+   "Front end",
+   "Context: in Feb 2025 we had an incident with a timezone in"
+  ],
+  [
+   585,
+   "Front end",
+   "Context: in Aug 2025 we had an incident with an unpinned d"
+  ],
+  [
+   592,
+   "Front end",
+   "Context: in Jun 2025 we had an incident with a renamed reg"
+  ],
+  [
+   594,
+   "Front end",
+   "Context: in Nov 2025 we had an incident with a renamed reg"
+  ],
+  [
+   596,
+   "Front end",
+   "Context: in Sep 2025 we had an incident with float roundin"
+  ],
+  [
+   611,
+   "Front end",
+   "Note (Aug 2025): posting broke because of a Celery retry; "
+  ],
+  [
+   614,
+   "Front end",
+   "Note (Mar 2025): rematch broke because of an unpinned depe"
+  ],
+  [
+   623,
+   "Front end",
+   "Note (Apr 2025): a nightly job broke because of a duplicat"
+  ],
+  [
+   625,
+   "Front end",
+   "Note (Apr 2025): rematch broke because of a Celery retry; "
+  ],
+  [
+   636,
+   "Front end",
+   "Context: in Apr 2025 we had an incident with a slow query "
+  ],
+  [
+   642,
+   "Front end",
+   "Context: in Aug 2025 we had an incident with a slow query "
+  ],
+  [
+   649,
+   "Migrations",
+   "Note (Oct 2025): rematch broke because of an unpinned depe"
+  ],
+  [
+   653,
+   "Migrations",
+   "Note (Sep 2025): a nightly job broke because of a Celery r"
+  ],
+  [
+   659,
+   "Migrations",
+   "Note (Mar 2025): rematch broke because of float rounding; "
+  ],
+  [
+   669,
+   "Migrations",
+   "Note (Sep 2025): posting broke because of a Celery retry; "
+  ],
+  [
+   673,
+   "Migrations",
+   "Context: in Oct 2025 we had an incident with a timezone in"
+  ],
+  [
+   676,
+   "Migrations",
+   "Note (Aug 2025): posting broke because of a duplicated web"
+  ],
+  [
+   679,
+   "Migrations",
+   "Note (Nov 2025): rematch broke because of a slow query in "
+  ],
+  [
+   681,
+   "Migrations",
+   "Note (Jul 2025): a nightly job broke because of a renamed "
+  ],
+  [
+   686,
+   "Migrations",
+   "Context: in Jun 2025 we had an incident with a renamed reg"
+  ],
+  [
+   687,
+   "Migrations",
+   "Note (Jul 2025): rematch broke because of an unpinned depe"
+  ],
+  [
+   691,
+   "Migrations",
+   "Note (Jan 2025): import broke because of a duplicated webh"
+  ],
+  [
+   692,
+   "Migrations",
+   "Context: in Feb 2025 we had an incident with an unpinned d"
+  ],
+  [
+   695,
+   "Migrations",
+   "Note (Jan 2025): posting broke because of a renamed regist"
+  ],
+  [
+   701,
+   "Migrations",
+   "Context: in Sep 2025 we had an incident with float roundin"
+  ],
+  [
+   704,
+   "Migrations",
+   "Context: in Mar 2025 we had an incident with float roundin"
+  ],
+  [
+   710,
+   "Migrations",
+   "Context: in Jun 2025 we had an incident with a duplicated "
+  ],
+  [
+   715,
+   "Migrations",
+   "Context: in Jan 2025 we had an incident with a duplicated "
+  ],
+  [
+   721,
+   "Reviews",
+   "Context: in Mar 2025 we had an incident with a slow query "
+  ],
+  [
+   722,
+   "Reviews",
+   "Note (Feb 2025): a nightly job broke because of a duplicat"
+  ],
+  [
+   729,
+   "Reviews",
+   "Note (Feb 2025): posting broke because of a Celery retry; "
+  ],
+  [
+   731,
+   "Reviews",
+   "Note (Oct 2025): a nightly job broke because of a Celery r"
+  ],
+  [
+   740,
+   "Reviews",
+   "Context: in Oct 2025 we had an incident with a Celery retr"
+  ],
+  [
+   746,
+   "Reviews",
+   "Context: in Feb 2025 we had an incident with an unpinned d"
+  ],
+  [
+   762,
+   "Reviews",
+   "Note (Mar 2025): rematch broke because of a slow query in "
+  ],
+  [
+   767,
+   "Reviews",
+   "Context: in Aug 2025 we had an incident with a slow query "
+  ],
+  [
+   770,
+   "Reviews",
+   "Note (Jun 2025): posting broke because of a renamed regist"
+  ],
+  [
+   773,
+   "Reviews",
+   "Note (Nov 2025): a nightly job broke because of a Celery r"
+  ],
+  [
+   774,
+   "Reviews",
+   "Context: in Aug 2025 we had an incident with a duplicated "
+  ],
+  [
+   781,
+   "Reviews",
+   "Note (Jul 2025): import broke because of a renamed registr"
+  ],
+  [
+   784,
+   "Reviews",
+   "Context: in Nov 2025 we had an incident with a timezone in"
+  ],
+  [
+   792,
+   "History",
+   "Note (Sep 2025): import broke because of a renamed registr"
+  ],
+  [
+   800,
+   "History",
+   "Note (Sep 2025): a nightly job broke because of an unpinne"
+  ],
+  [
+   803,
+   "History",
+   "Context: in Feb 2025 we had an incident with float roundin"
+  ],
+  [
+   819,
+   "History",
+   "Context: in Apr 2025 we had an incident with a duplicated "
+  ],
+  [
+   822,
+   "History",
+   "Context: in Jan 2025 we had an incident with a slow query "
+  ],
+  [
+   827,
+   "History",
+   "Note (Oct 2025): a nightly job broke because of a timezone"
+  ],
+  [
+   835,
+   "History",
+   "Context: in Jun 2025 we had an incident with a slow query "
+  ],
+  [
+   837,
+   "History",
+   "Note (Dec 2025): import broke because of a renamed registr"
+  ],
+  [
+   839,
+   "History",
+   "Context: in Nov 2025 we had an incident with a duplicated "
+  ],
+  [
+   842,
+   "History",
+   "Context: in Apr 2025 we had an incident with a duplicated "
+  ],
+  [
+   847,
+   "History",
+   "Context: in May 2025 we had an incident with a Celery retr"
+  ],
+  [
+   849,
+   "History",
+   "Note (Nov 2025): import broke because of a slow query in r"
+  ],
+  [
+   851,
+   "History",
+   "Context: in Jun 2025 we had an incident with a Celery retr"
+  ],
+  [
+   855,
+   "History",
+   "Note (Apr 2025): rematch broke because of a duplicated web"
+  ],
+  [
+   864,
+   "Misc",
+   "Note (Apr 2025): rematch broke because of a Celery retry; "
+  ],
+  [
+   866,
+   "Misc",
+   "Note (Feb 2025): a nightly job broke because of a Celery r"
+  ],
+  [
+   868,
+   "Misc",
+   "Context: in Feb 2025 we had an incident with a duplicated "
+  ],
+  [
+   872,
+   "Misc",
+   "Context: in Aug 2025 we had an incident with an unpinned d"
+  ],
+  [
+   883,
+   "Misc",
+   "Context: in May 2025 we had an incident with a timezone in"
+  ],
+  [
+   889,
+   "Misc",
+   "Context: in Mar 2025 we had an incident with a duplicated "
+  ],
+  [
+   892,
+   "Misc",
+   "Note (Oct 2025): import broke because of float rounding; f"
+  ],
+  [
+   894,
+   "Misc",
+   "Note (Jan 2025): import broke because of a timezone in a s"
+  ],
+  [
+   898,
+   "Misc",
+   "Note (Oct 2025): a nightly job broke because of a renamed "
+  ]
+ ],
+ "describes what the code already shows": [
+  [
+   52,
+   "Overview",
+   "`ledgerd/posting/` contains the posting code."
+  ],
+  [
+   110,
+   "Setup",
+   "`tests/` is where test lives."
+  ],
+  [
+   122,
+   "Setup",
+   "`scripts/` is where script lives."
+  ],
+  [
+   181,
+   "Testing",
+   "The `ledgerd/posting/` directory holds posting modules."
+  ],
+  [
+   204,
+   "Testing",
+   "The `ledgerd/api/` directory holds API modules."
+  ],
+  [
+   225,
+   "Money",
+   "`ledgerd/api/` contains the API code."
+  ],
+  [
+   267,
+   "Money",
+   "`ledgerd/api/` is where API lives."
+  ],
+  [
+   269,
+   "Money",
+   "`ledgerd/importers/` is where importer lives."
+  ],
+  [
+   283,
+   "Money",
+   "The `ledgerd/importers/` directory holds importer modules."
+  ],
+  [
+   303,
+   "Matching",
+   "`ledgerd/matching/` contains the matching code."
+  ],
+  [
+   343,
+   "Matching",
+   "`ledgerd/importers/` is where importer lives."
+  ],
+  [
+   375,
+   "Importers",
+   "`tests/` contains the test code."
+  ],
+  [
+   444,
+   "Celery",
+   "The `ledgerd/importers/` directory holds importer modules."
+  ],
+  [
+   487,
+   "Celery",
+   "`ledgerd/matching/` is where matching lives."
+  ],
+  [
+   515,
+   "API",
+   "`scripts/` is where script lives."
+  ],
+  [
+   519,
+   "API",
+   "`ledgerd/api/` is where API lives."
+  ],
+  [
+   557,
+   "API",
+   "The `ledgerd/tasks/` directory holds Celery modules."
+  ],
+  [
+   616,
+   "Front end",
+   "`tests/` is where test lives."
+  ],
+  [
+   633,
+   "Front end",
+   "`ledgerd/matching/` contains the matching code."
+  ],
+  [
+   639,
+   "Front end",
+   "The `ledgerd/tasks/` directory holds Celery modules."
+  ],
+  [
+   752,
+   "Reviews",
+   "`ledgerd/matching/` contains the matching code."
+  ],
+  [
+   754,
+   "Reviews",
+   "`ledgerd/tasks/` contains the Celery code."
+  ],
+  [
+   758,
+   "Reviews",
+   "`tests/` contains the test code."
+  ],
+  [
+   811,
+   "History",
+   "`ledgerd/posting/` is where posting lives."
+  ],
+  [
+   816,
+   "History",
+   "The `ledgerd/tasks/` directory holds Celery modules."
+  ],
+  [
+   823,
+   "History",
+   "`scripts/` is where script lives."
+  ],
+  [
+   831,
+   "History",
+   "The `ledgerd/posting/` directory holds posting modules."
+  ],
+  [
+   877,
+   "Misc",
+   "`scripts/` is where script lives."
+  ]
+ ],
+ "belongs to another repository": [
+  [
+   67,
+   "Overview",
+   "ledger-web: run `npm run storybook` to check a component."
+  ],
+  [
+   94,
+   "Setup",
+   "React components in ledger-web use CSS modules, not styled"
+  ],
+  [
+   135,
+   "Setup",
+   "React components in ledger-web use CSS modules, not styled"
+  ],
+  [
+   146,
+   "Testing",
+   "ledger-web: run `npm run storybook` to check a component."
+  ],
+  [
+   251,
+   "Money",
+   "In `ledger-web`, use the `useLedgerQuery` hook for data fe"
+  ],
+  [
+   388,
+   "Importers",
+   "In `ledger-web`, use the `useLedgerQuery` hook for data fe"
+  ],
+  [
+   491,
+   "Celery",
+   "React components in ledger-web use CSS modules, not styled"
+  ],
+  [
+   497,
+   "Celery",
+   "ledger-web: run `npm run storybook` to check a component."
+  ],
+  [
+   535,
+   "API",
+   "ledger-web: run `npm run storybook` to check a component."
+  ],
+  [
+   619,
+   "Front end",
+   "In `ledger-web`, use the `useLedgerQuery` hook for data fe"
+  ],
+  [
+   806,
+   "History",
+   "React components in ledger-web use CSS modules, not styled"
+  ],
+  [
+   881,
+   "Misc",
+   "In `ledger-web`, use the `useLedgerQuery` hook for data fe"
+  ]
+ ],
+ "make target that does not exist": [
+  [
+   72,
+   "Setup",
+   "make quick"
+  ],
+  [
+   529,
+   "API",
+   "make quick"
+  ]
+ ],
+ "path that does not exist": [
+  [
+   230,
+   "Money",
+   "tests/fixtures/statements/"
+  ],
+  [
+   262,
+   "Money",
+   "deploy/heroku.yml"
+  ],
+  [
+   308,
+   "Matching",
+   "docs/importers/ONBOARDING.md"
+  ],
+  [
+   390,
+   "Importers",
+   "docs/matching/README.md"
+  ],
+  [
+   440,
+   "Celery",
+   "ledgerd/importers/lloyds.py"
+  ],
+  [
+   542,
+   "API",
+   "docs/importers/ONBOARDING.md"
+  ],
+  [
+   546,
+   "API",
+   "ledgerd/importers/__init__.py"
+  ],
+  [
+   564,
+   "API",
+   "docs/matching/README.md"
+  ],
+  [
+   574,
+   "Front end",
+   "deploy/heroku.yml"
+  ],
+  [
+   684,
+   "Migrations",
+   "tests/fixtures/statements/"
+  ],
+  [
+   750,
+   "Reviews",
+   "ledgerd/importers/lloyds.py"
+  ],
+  [
+   756,
+   "Reviews",
+   "ledgerd/importers/__init__.py"
+  ]
+ ],
+ "package not in requirements.txt": [
+  [
+   237,
+   "Money",
+   "black"
+  ],
+  [
+   242,
+   "Money",
+   "kmoney"
+  ],
+  [
+   276,
+   "Money",
+   "kmoney"
+  ],
+  [
+   808,
+   "History",
+   "black"
+  ]
+ ],
+ "aspirational (repo does not do this)": [
+  [
+   114,
+   "",
+   "1 of 4 importers untested"
+  ],
+  [
+   231,
+   "",
+   "1 of 4 importers untested"
+  ]
+ ],
+ "exact duplicate": [
+  [
+   7,
+   "",
+   "lines 7, 272, 383: Follow best practices for Django."
+  ],
+  [
+   19,
+   "",
+   "lines 19, 155, 284: Be careful when touching matching."
+  ],
+  [
+   31,
+   "",
+   "lines 31, 470: Celery tasks must be safe to retry: derive an id"
+  ],
+  [
+   38,
+   "",
+   "lines 38, 468: Fill in the PR template's Contract field and \"le"
+  ],
+  [
+   44,
+   "",
+   "lines 44, 64: `ledgerd/matching/tolerances.py` changes only wi"
+  ],
+  [
+   67,
+   "",
+   "lines 67, 146, 497, 535: ledger-web: run `npm run storybook` to check a c"
+  ],
+  [
+   72,
+   "",
+   "lines 72, 529: Run `make quick` for the fast suite."
+  ],
+  [
+   94,
+   "",
+   "lines 94, 135, 491, 806: React components in ledger-web use CSS modules, "
+  ],
+  [
+   110,
+   "",
+   "lines 110, 616: `tests/` is where test lives."
+  ],
+  [
+   114,
+   "",
+   "lines 114, 231: Every importer has a test under `tests/importers"
+  ],
+  [
+   122,
+   "",
+   "lines 122, 515, 823, 877: `scripts/` is where script lives."
+  ],
+  [
+   140,
+   "",
+   "lines 140, 152: Known flaky: `test_rematch_tolerance`. Re-run on"
+  ],
+  [
+   158,
+   "",
+   "lines 158, 545: Posted journal lines are immutable. Corrections "
+  ],
+  [
+   161,
+   "",
+   "lines 161, 887: Never edit a file listed in `MIGRATIONS_APPLIED."
+  ],
+  [
+   173,
+   "",
+   "lines 173, 187, 743: Make sure the code is readable."
+  ],
+  [
+   181,
+   "",
+   "lines 181, 831: The `ledgerd/posting/` directory holds posting m"
+  ],
+  [
+   222,
+   "",
+   "lines 222, 315, 580: Be careful with money."
+  ],
+  [
+   230,
+   "",
+   "lines 230, 684: Statement fixtures live in `tests/fixtures/state"
+  ],
+  [
+   237,
+   "",
+   "lines 237, 808: Use `black` to format; CI rejects unformatted fi"
+  ],
+  [
+   242,
+   "",
+   "lines 242, 276: For currency arithmetic use `kmoney.Amount`; it "
+  ],
+  [
+   251,
+   "",
+   "lines 251, 388, 619, 881: In `ledger-web`, use the `useLedgerQuery` hook f"
+  ],
+  [
+   262,
+   "",
+   "lines 262, 574: Deploys go out from `deploy/heroku.yml`."
+  ],
+  [
+   267,
+   "",
+   "lines 267, 519: `ledgerd/api/` is where API lives."
+  ],
+  [
+   269,
+   "",
+   "lines 269, 343: `ledgerd/importers/` is where importer lives."
+  ],
+  [
+   283,
+   "",
+   "lines 283, 444: The `ledgerd/importers/` directory holds importe"
+  ],
+  [
+   303,
+   "",
+   "lines 303, 633, 752: `ledgerd/matching/` contains the matching code."
+  ],
+  [
+   308,
+   "",
+   "lines 308, 542: Format onboarding steps are in `docs/importers/O"
+  ],
+  [
+   375,
+   "",
+   "lines 375, 758: `tests/` contains the test code."
+  ],
+  [
+   390,
+   "",
+   "lines 390, 564: Before touching matching, read `docs/matching/RE"
+  ],
+  [
+   397,
+   "",
+   "lines 397, 601: We keep functions under 30 lines."
+  ],
+  [
+   400,
+   "",
+   "lines 400, 698: Agent PRs on `ledgerd/matching/` and `ledgerd/po"
+  ],
+  [
+   402,
+   "",
+   "lines 402, 436: Type-check posting and matching with `make typec"
+  ],
+  [
+   411,
+   "",
+   "lines 411, 605: Never comment out a test. Delete it or fix it, a"
+  ],
+  [
+   418,
+   "",
+   "lines 418, 589, 707: Be careful with migrations."
+  ],
+  [
+   420,
+   "",
+   "lines 420, 628: All views have integration tests."
+  ],
+  [
+   440,
+   "",
+   "lines 440, 750: Lloyds files go through `ledgerd/importers/lloyd"
+  ],
+  [
+   453,
+   "",
+   "lines 453, 609: A match is the engine's pairing of a statement l"
+  ],
+  [
+   499,
+   "",
+   "lines 499, 664, 724: Try to keep things clean."
+  ],
+  [
+   510,
+   "",
+   "lines 510, 675, 789: Write good tests where possible."
+  ],
+  [
+   528,
+   "",
+   "lines 528, 796: Importers: one module per format version under `"
+  ],
+  [
+   546,
+   "",
+   "lines 546, 756: The importer registry is `ledgerd/importers/__in"
+  ],
+  [
+   550,
+   "",
+   "lines 550, 553, 571: Think about performance."
+  ],
+  [
+   557,
+   "",
+   "lines 557, 639, 816: The `ledgerd/tasks/` directory holds Celery modu"
+  ],
+  [
+   655,
+   "",
+   "lines 655, 814: Money amounts are Decimal; round once per line w"
+  ],
+  [
+   735,
+   "",
+   "lines 735, 777: Run `make test-fast` before every commit; `make "
+  ],
+  [
+   765,
+   "",
+   "lines 765, 861: Use `ruff` for lint; `make lint` runs it."
+  ]
+ ],
+ "conflict (same topic, different answers)": [
+  [
+   242,
+   "money arithmetic",
+   "kmoney @ [242, 276]; money.quantize @ [655, 814]"
+  ],
+  [
+   72,
+   "fast test command",
+   "make quick @ [72, 529]; make test-fast @ [735, 777]"
+  ],
+  [
+   237,
+   "formatter",
+   "black @ [237, 808]; ruff @ [765, 861]"
+  ]
+ ]
+}

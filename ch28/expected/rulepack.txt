@@ -1,0 +1,28 @@
+Which charter release governed a change on a given day
+  ledgerd    2030-03-14  -> kestrel-charter 2.9.0  (inferred from charter history (unpinned))
+  ledgerd    2030-12-20  -> kestrel-charter 3.0.0  (inferred from charter history (unpinned))
+  kflow      2031-02-05  -> kestrel-charter 3.1.0  (inferred from charter history (unpinned))
+  ledgerd    2031-02-12  -> kestrel-charter 3.1.0  (pinned)
+
+Resolve ledgerd against 3.1.0 (org outside, repo inside)
+  secrets-vault          org  IRON   locked applies to importers/camt053.py: yes
+  no-verify              org  IRON   locked applies to importers/camt053.py: yes
+  money-two-approvals    org  IRON   locked applies to importers/camt053.py: yes
+  deps-introduce         org  IRON   locked applies to importers/camt053.py: yes
+  egress-allowlist       org  IRON   locked applies to importers/camt053.py: yes
+  launcher-not-approver  org  IRON   locked applies to importers/camt053.py: yes
+  config-is-change       org  IRON   locked applies to importers/camt053.py: yes
+  money-quantize         repo IRON          applies to importers/camt053.py: no
+  duplicates of org rules in the repo layer (delete the copy): ['secrets-vault']
+
+Resolve kflow against 3.1.0
+  REFUSED no-verify: project PREF would weaken org IRON (locked)
+
+Rule of three across the six repo charters
+  secrets-vault: carried by 3 repos ['ledgerd', 'ledger-web', 'kloop'] -> already org-locked; demote the copies
+
+Upgrade 3.0.0 -> 3.1.0, diff and ask
+  ledger-web updated clean: ['money-two-approvals']  added: ['launcher-not-approver', 'config-is-change']
+             conflicts (three-way merge, install stops): []  project-owned files touched: 0
+  ledgerd    updated clean: []  added: ['launcher-not-approver', 'config-is-change']
+             conflicts (three-way merge, install stops): ['money-two-approvals']  project-owned files touched: 0

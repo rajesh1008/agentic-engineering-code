@@ -1,0 +1,21 @@
+# The 29 September proposal, written as a policy after the fact so it could be checked.
+process: lights-off-importers
+owner: Meera Iyer
+oversight:
+  level: L4
+  dark_steps: [contract_draft, build, verify, merge, deploy]
+  gated_steps: []
+enforcement:
+  mode: audit
+bounds:
+  concurrency_cap: 3
+  session: Ch15 bounds (60 turns, 25 min, GBP 4)
+gates:
+  attestations: [ci_green]
+touchpoints:
+  - contract_approval
+  - interrupt_resolution
+self_improvement:
+  analysis: free
+economics:
+  ledger: vendor_invoice

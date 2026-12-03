@@ -1,0 +1,8 @@
+test_kill_after_comment (test_resume.ResumeDoesNotRepeat.test_kill_after_comment) ... ok
+test_kill_after_open_pr (test_resume.ResumeDoesNotRepeat.test_kill_after_open_pr) ... ok
+test_kill_on_last_item (test_resume.ResumeDoesNotRepeat.test_kill_on_last_item) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.300s
+
+OK

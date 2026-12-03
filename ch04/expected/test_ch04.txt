@@ -1,0 +1,13 @@
+test_contract_criteria_all_shaped (test_ch04.Ch04.test_contract_criteria_all_shaped) ... ok
+test_contract_has_seven_sections (test_ch04.Ch04.test_contract_has_seven_sections) ... ok
+test_draft_criteria_unshaped (test_ch04.Ch04.test_draft_criteria_unshaped) ... ok
+test_ears_patterns (test_ch04.Ch04.test_ears_patterns) ... ok
+test_plan_a_sent_back_plan_b_approved (test_ch04.Ch04.test_plan_a_sent_back_plan_b_approved) ... ok
+test_probe_scoring_offline (test_ch04.Ch04.test_probe_scoring_offline) ... ok
+test_shipped_branch1_fails_on_deleted_legacy_test (test_ch04.Ch04.test_shipped_branch1_fails_on_deleted_legacy_test) ... ok
+test_shipped_merged_package_matches (test_ch04.Ch04.test_shipped_merged_package_matches) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

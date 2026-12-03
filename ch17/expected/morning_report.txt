@@ -1,0 +1,31 @@
+kbg morning report, KES-1204 slice C (from events.jsonl only)
+  item                        £ x median  status         PR  flag
+  ar_ageing                5.99      4.3  dead letter     -  POISON: needs a person
+  unmatched_lines          2.19      1.6  PR open        #9  
+  bank_charges_7820        2.07      1.5  PR open        #8  
+  report_57                2.07      1.5  PR open       #11  
+  remittance_groups        1.96      1.4  PR open        #1  
+  supplier_statement       1.54      1.1  PR open        #5  
+  customer_statement       1.26      0.9  PR open        #4  
+  tds_deductions           1.17      0.8  PR open        #3  
+  credit_note_register     0.92      0.7  PR open        #2  
+  vat_summary              0.92      0.7  PR open        #7  
+  report_42                0.92      0.7  PR open       #10  
+  daily_cash               0.33      0.2  PR open        #6  
+  spent £21.36 of £40.00 (53%; alert at 80%); 11 finished, 1 dead letter; cost per finished item £1.94 (dead letter included)
+
+weekly cost per finished item (illustrative); baseline £3.29 = median of weeks 1-4; flag at £4.11, two weeks running
+  week of  £/item turns  note
+  1 May      3.31    21  
+  8 May      3.18    20  
+  15 May     3.40    22  
+  22 May     3.26    21  
+  29 May     3.47    22  
+  5 Jun      3.71    24  rising, under the limit
+  12 Jun     3.95    26  rising, under the limit
+  19 Jun     4.21    28  above limit
+  26 Jun     4.38    29  FLAG: drift, look upstream
+  3 Jul      3.52    22  
+  10 Jul     3.29    21  
+  17 Jul     3.34    21  
+  first week above +10%: 5 Jun; flagged: week of 26 Jun; weeks of drift before the flag: 3

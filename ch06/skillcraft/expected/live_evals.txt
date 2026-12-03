@@ -1,0 +1,20 @@
+model: claude-haiku-5-5
+
+== baseline ==
+  dispute-late   3/5  failed: exactly one next step; quotes the amount with currency
+     | Subject: Re: October balance discrepancy (Account 4471)  Hello [Customer Name],  Thank you for flagging the difference between your October balance an...
+  import-failed  2/4  failed: states the fix before any apology; exactly one next step
+     | Subject: Re: HSBC statement upload failure  Hi [Customer name],  Thank you for reporting this, and I'm sorry the HSBC upload is failing and holding up...
+  fee-question   2/4  failed: names the issue in the first sentence; exactly one next step
+     | Hi there,  Thanks for getting in touch about the 4.20 GBP FX fee on your statement. I'm sorry for the confusion.  FX fees on our statements are normal...
+  baseline pass rate: 7/13 = 54%
+
+== skill ==
+  dispute-late   4/5  failed: states the fix before any apology
+     | Your October balance in Kestrel differs from your books by 212.40 GBP because a fee was charged twice.  We have identified the duplicate fee and are r...
+  import-failed  3/4  failed: states the fix before any apology
+     | Your HSBC statement upload failed to import, so those transactions aren't yet matched in your reconciliation workspace. We're shipping a fix for the H...
+  fee-question   4/4
+     | The 4.20 GBP FX fee on your statement is a charge for converting a payment from one currency to another. We will pull the transactions behind this fee...
+  skill pass rate: 11/13 = 85%
+

@@ -1,0 +1,62 @@
+1. The quadratic bill (Tom's synthetic session, one model call per assistant turn)
+   calls 212; fixed load 30,500; mean window 99,408 tokens; peak 179,925
+   input read over the session: 21.07M tokens uncached
+   with a warm prefix cache (read 0.1x, write 1.25x): 2.45M uncached-token equivalents (12%); history rewrites: 1
+   the fixed load alone: 6.47M tokens read (31% of all input)
+   linear model F + g(t-1) with g = 953/call to the compaction: sum = 15.47M vs actual 15.64M (calls 1-151)
+   always-on 30,500 x 200 calls x 12 long sessions a month = 73.2M tokens read
+   always-on 13,000 x 200 calls x 12 long sessions a month = 31.2M tokens read
+
+2. When compaction pays (the turn-152 compaction in the same session)
+   window before 179,925; after 56,728
+   warm cache, summary free                         break-even after 6 calls; saving over 20 calls   181,157
+   warm cache, summary = one cached read of W       break-even after 7 calls; saving over 20 calls   163,164
+   1-hour cache writes (2x), summary = cached read  break-even after 11 calls; saving over 20 calls   120,618
+   no caching                                       break-even after 1 calls; saving over 20 calls 2,463,940
+
+3. Attention dilution in a stylized softmax (one relevant token, n - 1 equal distractors)
+        n   weight at margin 8   margin for weight 0.5   SSMax-style weight (s = 1, margin 1.2)
+       1,000               0.749                    6.91          0.799
+       8,000               0.271                    8.99          0.858
+      32,000               0.085                   10.37          0.888
+     128,000               0.023                   11.76          0.913
+     200,000               0.015                   12.21          0.920
+   1,000,000               0.003                   13.82          0.941
+   doubling n costs ln 2 = 0.694 nats of margin
+
+4. Survival of rules under repeated compaction (two money rules)
+   keep rate r   1 compaction   2   3   (P both survive)   expected rules lost after 3
+         0.60   0.36   0.13   0.05                    1.57
+         0.80   0.64   0.41   0.26                    0.98
+         0.95   0.90   0.81   0.74                    0.29
+         1.00   1.00   1.00   1.00                    0.00
+
+5. What to load for KES-436 (14 candidate items, 24,000-token budget for task material)
+   everything: 52,300 tokens, value 79
+   by relevance (value only)      value   54  tokens 23,400  items 7
+   by value per token (Dantzig)   value   57  tokens 20,900  items 9
+   modified greedy                value   57  tokens 20,900  items 9
+   optimum (dynamic programming)  value   60  tokens 23,900  items 9
+   optimum leaves out: Django 4.2 deprecation notes; AGENTS.md (all 540 lines); wiki: matching tolerances; last pytest matching/ output; mcp: db-explorer (31 tools)
+   relevance-only loads but the optimum does not: Django 4.2 deprecation notes
+
+6. Retrieval with redundancy (one question, 2,400-token budget, fact weights 12 in total)
+   top-k by retriever score    covers  8/12  tokens 2,350  facts ABC
+      wiki: Matching tolerances explained
+      wiki: Support runbook (copy of tolerances)
+      code: matching/tolerances.py
+   MMR, lambda 0.5             covers 11/12  tokens 1,850  facts ABCDF
+      wiki: Matching tolerances explained
+      AGENTS.md: flaky tests section
+      code: matching/rematch.py (excerpt)
+   coverage greedy per token   covers 12/12  tokens 2,350  facts ABCDEF
+      code: matching/tolerances.py
+      AGENTS.md: flaky tests section
+      wiki: batch-rounding incident note
+      code: matching/rematch.py (excerpt)
+
+7. How many chunks to retrieve (rank of the needed chunk geometric with parameter q)
+   q      P(found) at k = 1, 3, 8      k* when a hit is worth 40 chunks of reading
+   0.6    0.60, 0.94, 1.00            4
+   0.35   0.35, 0.73, 0.97            7
+   0.15   0.15, 0.39, 0.73            12
